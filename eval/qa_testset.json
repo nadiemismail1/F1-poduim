@@ -1,0 +1,2150 @@
+{
+ "meta": {
+  "built": "2026-11-27T00:18:40",
+  "n_items": 50,
+  "note": "gold_rows = expected template run with the expected parameters at build time"
+ },
+ "items": [
+  {
+   "session": "S01",
+   "question": "How many wins did Lewis Hamilton have at Silverstone before 2020?",
+   "kind": "answer",
+   "intent": "driver_performance",
+   "template": "driver_stats",
+   "slots": {
+    "driver": {
+     "id": 1,
+     "name": "Lewis Hamilton"
+    },
+    "circuit": {
+     "id": 9,
+     "name": "Silverstone Circuit"
+    },
+    "year_to": 2019
+   },
+   "tags": [
+    "follow-up session start"
+   ],
+   "id": "Q01",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "wins"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "driver": "Lewis Hamilton",
+     "starts": 13,
+     "wins": 6,
+     "podiums": 9,
+     "points": 206.0,
+     "starts_from_pole": 6,
+     "avg_finish_position": 3.46,
+     "best_finish": 1,
+     "classified_finishes": 13,
+     "first_season_in_filter": 2007,
+     "last_season_in_filter": 2019
+    }
+   ],
+   "gold_facts": [
+    6
+   ]
+  },
+  {
+   "session": "S01",
+   "question": "What about Max Verstappen?",
+   "kind": "answer",
+   "intent": "driver_performance",
+   "template": "driver_stats",
+   "slots": {
+    "driver": {
+     "id": 830,
+     "name": "Max Verstappen"
+    },
+    "circuit": {
+     "id": 9,
+     "name": "Silverstone Circuit"
+    },
+    "year_to": 2019
+   },
+   "tags": [
+    "follow-up: new driver, cached circuit + season"
+   ],
+   "id": "Q02",
+   "turn": 2,
+   "facts_spec": [
+    [
+     0,
+     "wins"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "driver": "Max Verstappen",
+     "starts": 5,
+     "wins": 0,
+     "podiums": 1,
+     "points": 40.0,
+     "starts_from_pole": 0,
+     "avg_finish_position": 8.4,
+     "best_finish": 2,
+     "classified_finishes": 3,
+     "first_season_in_filter": 2015,
+     "last_season_in_filter": 2019
+    }
+   ],
+   "gold_facts": [
+    0
+   ]
+  },
+  {
+   "session": "S01",
+   "question": "And in 2021?",
+   "kind": "answer",
+   "intent": "driver_performance",
+   "template": "driver_stats",
+   "slots": {
+    "driver": {
+     "id": 830,
+     "name": "Max Verstappen"
+    },
+    "circuit": {
+     "id": 9,
+     "name": "Silverstone Circuit"
+    },
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "tags": [
+    "follow-up: new season only"
+   ],
+   "id": "Q03",
+   "turn": 3,
+   "facts_spec": [
+    [
+     0,
+     "wins"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "driver": "Max Verstappen",
+     "starts": 1,
+     "wins": 0,
+     "podiums": 0,
+     "points": 0.0,
+     "starts_from_pole": 1,
+     "avg_finish_position": 20.0,
+     "best_finish": null,
+     "classified_finishes": 0,
+     "first_season_in_filter": 2021,
+     "last_season_in_filter": 2021
+    }
+   ],
+   "gold_facts": [
+    0
+   ]
+  },
+  {
+   "session": "S01",
+   "question": "How many poles did he get?",
+   "kind": "answer",
+   "intent": "qualifying_grid",
+   "template": "driver_qualifying",
+   "slots": {
+    "driver": {
+     "id": 830,
+     "name": "Max Verstappen"
+    },
+    "circuit": {
+     "id": 9,
+     "name": "Silverstone Circuit"
+    },
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "tags": [
+    "follow-up: pronoun, new intent"
+   ],
+   "id": "Q04",
+   "turn": 4,
+   "facts_spec": [
+    [
+     0,
+     "pole_positions"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "driver": "Max Verstappen",
+     "qualifying_sessions": 1,
+     "pole_positions": 0,
+     "front_row_qualifying": 1,
+     "q3_appearances": 1,
+     "avg_qualifying_position": 2.0,
+     "best_qualifying_position": 2,
+     "first_season_in_filter": 2021,
+     "last_season_in_filter": 2021
+    }
+   ],
+   "gold_facts": [
+    0
+   ]
+  },
+  {
+   "session": "S02",
+   "question": "How many podiums did Schumacher get?",
+   "kind": "clarify",
+   "intent": "driver_performance",
+   "template": null,
+   "slots": {},
+   "tags": [
+    "ambiguous name"
+   ],
+   "id": "Q05",
+   "turn": 1,
+   "facts_spec": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S02",
+   "question": "Michael",
+   "kind": "answer",
+   "intent": "driver_performance",
+   "template": "driver_stats",
+   "slots": {
+    "driver": {
+     "id": 30,
+     "name": "Michael Schumacher"
+    }
+   },
+   "tags": [
+    "answer to clarification"
+   ],
+   "id": "Q06",
+   "turn": 2,
+   "facts_spec": [
+    [
+     0,
+     "podiums"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "driver": "Michael Schumacher",
+     "starts": 308,
+     "wins": 91,
+     "podiums": 155,
+     "points": 1566.0,
+     "starts_from_pole": 68,
+     "avg_finish_position": 6.88,
+     "best_finish": 1,
+     "classified_finishes": 238,
+     "first_season_in_filter": 1991,
+     "last_season_in_filter": 2012
+    }
+   ],
+   "gold_facts": [
+    155
+   ]
+  },
+  {
+   "session": "S03",
+   "question": "How many points did Ferrari score in 2018?",
+   "kind": "answer",
+   "intent": "constructor_performance",
+   "template": "constructor_stats",
+   "slots": {
+    "constructor": {
+     "id": 6,
+     "name": "Ferrari"
+    },
+    "year_from": 2018,
+    "year_to": 2018
+   },
+   "id": "Q07",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "points"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "constructor": "Ferrari",
+     "races": 21,
+     "car_starts": 42,
+     "wins": 6,
+     "podiums": 24,
+     "one_two_finishes": 0,
+     "points": 571.0,
+     "first_season_in_filter": 2018,
+     "last_season_in_filter": 2018
+    }
+   ],
+   "gold_facts": [
+    571.0
+   ]
+  },
+  {
+   "session": "S03",
+   "question": "What about their reliability?",
+   "kind": "answer",
+   "intent": "constructor_performance",
+   "template": "constructor_reliability",
+   "slots": {
+    "constructor": {
+     "id": 6,
+     "name": "Ferrari"
+    },
+    "year_from": 2018,
+    "year_to": 2018
+   },
+   "tags": [
+    "follow-up: pronoun \"their\""
+   ],
+   "id": "Q08",
+   "turn": 2,
+   "facts_spec": [
+    [
+     0,
+     "reliability"
+    ],
+    [
+     0,
+     "car_starts"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "constructor": "Ferrari",
+     "first_season_in_filter": 2018,
+     "last_season_in_filter": 2018,
+     "car_starts": 42,
+     "classified_finishes": 37,
+     "reliability": 0.881,
+     "mechanical_dnfs": 3,
+     "mechanical_dnf_rate": 0.071,
+     "top_retirement_causes": [
+      "Power loss (1)",
+      "Brakes (1)",
+      "Wheel (1)"
+     ]
+    }
+   ],
+   "gold_facts": [
+    0.881,
+    42
+   ]
+  },
+  {
+   "session": "S03",
+   "question": "And McLaren?",
+   "kind": "answer",
+   "intent": "constructor_performance",
+   "template": "constructor_reliability",
+   "slots": {
+    "constructor": {
+     "id": 1,
+     "name": "McLaren"
+    },
+    "year_from": 2018,
+    "year_to": 2018
+   },
+   "tags": [
+    "follow-up: new team, same question"
+   ],
+   "id": "Q09",
+   "turn": 3,
+   "facts_spec": [
+    [
+     0,
+     "reliability"
+    ],
+    [
+     0,
+     "car_starts"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "constructor": "McLaren",
+     "first_season_in_filter": 2018,
+     "last_season_in_filter": 2018,
+     "car_starts": 42,
+     "classified_finishes": 31,
+     "reliability": 0.738,
+     "mechanical_dnfs": 6,
+     "mechanical_dnf_rate": 0.143,
+     "top_retirement_causes": [
+      "Gearbox (3)",
+      "Engine (2)",
+      "Collision (1)"
+     ]
+    }
+   ],
+   "gold_facts": [
+    0.738,
+    42
+   ]
+  },
+  {
+   "session": "S04",
+   "question": "How many one-two finishes did Mercedes have in 2015?",
+   "kind": "answer",
+   "intent": "constructor_performance",
+   "template": "constructor_stats",
+   "slots": {
+    "constructor": {
+     "id": 131,
+     "name": "Mercedes"
+    },
+    "year_from": 2015,
+    "year_to": 2015
+   },
+   "id": "Q10",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "one_two_finishes"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "constructor": "Mercedes",
+     "races": 19,
+     "car_starts": 38,
+     "wins": 16,
+     "podiums": 32,
+     "one_two_finishes": 12,
+     "points": 703.0,
+     "first_season_in_filter": 2015,
+     "last_season_in_filter": 2015
+    }
+   ],
+   "gold_facts": [
+    12
+   ]
+  },
+  {
+   "session": "S05",
+   "question": "What made Haas cars retire in 2019?",
+   "kind": "answer",
+   "intent": "constructor_performance",
+   "template": "constructor_reliability",
+   "slots": {
+    "constructor": {
+     "id": 210,
+     "name": "Haas F1 Team"
+    },
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "id": "Q11",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "top_retirement_causes"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "constructor": "Haas F1 Team",
+     "first_season_in_filter": 2019,
+     "last_season_in_filter": 2019,
+     "car_starts": 42,
+     "classified_finishes": 32,
+     "reliability": 0.762,
+     "mechanical_dnfs": 4,
+     "mechanical_dnf_rate": 0.095,
+     "top_retirement_causes": [
+      "Collision (3)",
+      "Brakes (2)",
+      "Retired (2)"
+     ]
+    }
+   ],
+   "gold_facts": [
+    "Collision",
+    "Brakes",
+    "Retired"
+   ]
+  },
+  {
+   "session": "S06",
+   "question": "Vettel or Leclerc - who finished ahead more often in 2019?",
+   "kind": "answer",
+   "intent": "head_to_head",
+   "template": "h2h_teammates",
+   "slots": {
+    "driver": {
+     "id": 20,
+     "name": "Sebastian Vettel"
+    },
+    "driver_b": {
+     "id": 844,
+     "name": "Charles Leclerc"
+    },
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "id": "Q12",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver_a_ahead"
+    ],
+    [
+     0,
+     "driver_b_ahead"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver_a": "Sebastian Vettel",
+     "driver_b": "Charles Leclerc",
+     "constructor": "Ferrari",
+     "first_season": 2019,
+     "last_season": 2019,
+     "shared_races": 21,
+     "driver_a_ahead": 12,
+     "driver_b_ahead": 9,
+     "driver_a_points": 240.0,
+     "driver_b_points": 264.0
+    }
+   ],
+   "gold_facts": [
+    12,
+    9
+   ]
+  },
+  {
+   "session": "S07",
+   "question": "Hamilton vs Rosberg head to head",
+   "kind": "answer",
+   "intent": "head_to_head",
+   "template": "h2h_teammates",
+   "slots": {
+    "driver": {
+     "id": 1,
+     "name": "Lewis Hamilton"
+    },
+    "driver_b": {
+     "id": 3,
+     "name": "Nico Rosberg"
+    }
+   },
+   "id": "Q13",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver_a_ahead"
+    ],
+    [
+     0,
+     "driver_b_ahead"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver_a": "Lewis Hamilton",
+     "driver_b": "Nico Rosberg",
+     "constructor": "Mercedes",
+     "first_season": 2013,
+     "last_season": 2016,
+     "shared_races": 78,
+     "driver_a_ahead": 45,
+     "driver_b_ahead": 33,
+     "driver_a_points": 1334.0,
+     "driver_b_points": 1195.0
+    }
+   ],
+   "gold_facts": [
+    45,
+    33
+   ]
+  },
+  {
+   "session": "S08",
+   "question": "Who finished ahead more often, Norris or Ricciardo at McLaren?",
+   "kind": "answer",
+   "intent": "head_to_head",
+   "template": "h2h_teammates",
+   "slots": {
+    "driver": {
+     "id": 846,
+     "name": "Lando Norris"
+    },
+    "driver_b": {
+     "id": 817,
+     "name": "Daniel Ricciardo"
+    },
+    "constructor": {
+     "id": 1,
+     "name": "McLaren"
+    }
+   },
+   "id": "Q14",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver_a_ahead"
+    ],
+    [
+     0,
+     "driver_b_ahead"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver_a": "Lando Norris",
+     "driver_b": "Daniel Ricciardo",
+     "constructor": "McLaren",
+     "first_season": 2021,
+     "last_season": 2022,
+     "shared_races": 44,
+     "driver_a_ahead": 32,
+     "driver_b_ahead": 12,
+     "driver_a_points": 276.0,
+     "driver_b_points": 148.0
+    }
+   ],
+   "gold_facts": [
+    32,
+    12
+   ]
+  },
+  {
+   "session": "S09",
+   "question": "Hamilton vs Alonso in 2015",
+   "kind": "answer",
+   "intent": "head_to_head",
+   "template": "h2h_all_races",
+   "slots": {
+    "driver": {
+     "id": 1,
+     "name": "Lewis Hamilton"
+    },
+    "driver_b": {
+     "id": 4,
+     "name": "Fernando Alonso"
+    },
+    "year_from": 2015,
+    "year_to": 2015
+   },
+   "tags": [
+    "never team-mates -> all-races fallback"
+   ],
+   "id": "Q15",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver_a_ahead"
+    ],
+    [
+     0,
+     "driver_b_ahead"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "driver_a": "Lewis Hamilton",
+     "driver_b": "Fernando Alonso",
+     "first_season": 2015,
+     "last_season": 2015,
+     "shared_races": 18,
+     "driver_a_ahead": 16,
+     "driver_b_ahead": 2,
+     "driver_a_points": 356.0,
+     "driver_b_points": 11.0
+    }
+   ],
+   "gold_facts": [
+    16,
+    2
+   ]
+  },
+  {
+   "session": "S10",
+   "question": "Ayrton Senna versus Max Verstappen",
+   "kind": "empty",
+   "intent": "head_to_head",
+   "template": "h2h_all_races",
+   "slots": {
+    "driver": {
+     "id": 102,
+     "name": "Ayrton Senna"
+    },
+    "driver_b": {
+     "id": 830,
+     "name": "Max Verstappen"
+    }
+   },
+   "tags": [
+    "empty result: never raced together"
+   ],
+   "id": "Q16",
+   "turn": 1,
+   "facts_spec": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S11",
+   "question": "Who won the 2019 German Grand Prix?",
+   "kind": "answer",
+   "intent": "race_facts",
+   "template": "race_podium",
+   "slots": {
+    "gp_name": "German Grand Prix",
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "id": "Q17",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "race": "German Grand Prix",
+     "season": 2019,
+     "date": "2019-07-28",
+     "circuit": "Hockenheimring",
+     "position": 1,
+     "driver": "Max Verstappen",
+     "constructor": "Red Bull",
+     "grid": 2,
+     "race_time": "1:44:31.275",
+     "points": 26.0
+    },
+    {
+     "race": "German Grand Prix",
+     "season": 2019,
+     "date": "2019-07-28",
+     "circuit": "Hockenheimring",
+     "position": 2,
+     "driver": "Sebastian Vettel",
+     "constructor": "Ferrari",
+     "grid": 20,
+     "race_time": "+7.333",
+     "points": 18.0
+    },
+    {
+     "race": "German Grand Prix",
+     "season": 2019,
+     "date": "2019-07-28",
+     "circuit": "Hockenheimring",
+     "position": 3,
+     "driver": "Daniil Kvyat",
+     "constructor": "Toro Rosso",
+     "grid": 14,
+     "race_time": "+8.305",
+     "points": 15.0
+    }
+   ],
+   "gold_facts": [
+    "Max Verstappen"
+   ]
+  },
+  {
+   "session": "S12",
+   "question": "Which country is Suzuka in?",
+   "kind": "answer",
+   "intent": "race_facts",
+   "template": "circuit_profile",
+   "slots": {
+    "circuit": {
+     "id": 22,
+     "name": "Suzuka Circuit"
+    }
+   },
+   "id": "Q18",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "country"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "circuit": "Suzuka Circuit",
+     "location": "Suzuka",
+     "country": "Japan",
+     "latitude": 34.8431,
+     "longitude": 136.541,
+     "races_held": 34,
+     "first_season": 1987,
+     "last_season": 2024,
+     "latest_race_name": "Japanese Grand Prix",
+     "last_5_races": [
+      "2018 Japanese Grand Prix",
+      "2019 Japanese Grand Prix",
+      "2022 Japanese Grand Prix",
+      "2023 Japanese Grand Prix",
+      "2024 Japanese Grand Prix"
+     ]
+    }
+   ],
+   "gold_facts": [
+    "Japan"
+   ]
+  },
+  {
+   "session": "S13",
+   "question": "Who has won the most races at Hockenheim?",
+   "kind": "answer",
+   "intent": "race_facts",
+   "template": "circuit_winners",
+   "slots": {
+    "circuit": {
+     "id": 10,
+     "name": "Hockenheimring"
+    }
+   },
+   "id": "Q19",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver"
+    ],
+    [
+     0,
+     "wins"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "circuit": "Hockenheimring",
+     "driver": "Michael Schumacher",
+     "wins": 4,
+     "winning_seasons": [
+      1995,
+      2002,
+      2004,
+      2006
+     ]
+    },
+    {
+     "circuit": "Hockenheimring",
+     "driver": "Ayrton Senna",
+     "wins": 3,
+     "winning_seasons": [
+      1988,
+      1989,
+      1990
+     ]
+    },
+    {
+     "circuit": "Hockenheimring",
+     "driver": "Fernando Alonso",
+     "wins": 3,
+     "winning_seasons": [
+      2005,
+      2010,
+      2012
+     ]
+    },
+    {
+     "circuit": "Hockenheimring",
+     "driver": "Lewis Hamilton",
+     "wins": 3,
+     "winning_seasons": [
+      2008,
+      2016,
+      2018
+     ]
+    },
+    {
+     "circuit": "Hockenheimring",
+     "driver": "Nelson Piquet",
+     "wins": 3,
+     "winning_seasons": [
+      1981,
+      1986,
+      1987
+     ]
+    }
+   ],
+   "gold_facts": [
+    "Michael Schumacher",
+    4
+   ]
+  },
+  {
+   "session": "S14",
+   "question": "Who was on the podium at the 2021 Abu Dhabi Grand Prix?",
+   "kind": "answer",
+   "intent": "race_facts",
+   "template": "race_podium",
+   "slots": {
+    "gp_name": "Abu Dhabi Grand Prix",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "id": "Q20",
+   "turn": 1,
+   "facts_spec": [
+    [
+     "*",
+     "driver"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "race": "Abu Dhabi Grand Prix",
+     "season": 2021,
+     "date": "2021-12-12",
+     "circuit": "Yas Marina Circuit",
+     "position": 1,
+     "driver": "Max Verstappen",
+     "constructor": "Red Bull",
+     "grid": 1,
+     "race_time": "1:30:17.345",
+     "points": 26.0
+    },
+    {
+     "race": "Abu Dhabi Grand Prix",
+     "season": 2021,
+     "date": "2021-12-12",
+     "circuit": "Yas Marina Circuit",
+     "position": 2,
+     "driver": "Lewis Hamilton",
+     "constructor": "Mercedes",
+     "grid": 2,
+     "race_time": "+2.256",
+     "points": 18.0
+    },
+    {
+     "race": "Abu Dhabi Grand Prix",
+     "season": 2021,
+     "date": "2021-12-12",
+     "circuit": "Yas Marina Circuit",
+     "position": 3,
+     "driver": "Carlos Sainz",
+     "constructor": "Ferrari",
+     "grid": 5,
+     "race_time": "+5.173",
+     "points": 15.0
+    }
+   ],
+   "gold_facts": [
+    "Max Verstappen",
+    "Lewis Hamilton",
+    "Carlos Sainz"
+   ]
+  },
+  {
+   "session": "S15",
+   "question": "Who won the race?",
+   "kind": "clarify",
+   "intent": "race_facts",
+   "template": "race_podium",
+   "slots": {},
+   "tags": [
+    "missing slot -> ask"
+   ],
+   "id": "Q21",
+   "turn": 1,
+   "facts_spec": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S15",
+   "question": "The 2021 Monaco Grand Prix",
+   "kind": "answer",
+   "intent": "race_facts",
+   "template": "race_podium",
+   "slots": {
+    "gp_name": "Monaco Grand Prix",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "tags": [
+    "follow-up fills the missing slot"
+   ],
+   "id": "Q22",
+   "turn": 2,
+   "facts_spec": [
+    [
+     0,
+     "driver"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "race": "Monaco Grand Prix",
+     "season": 2021,
+     "date": "2021-05-23",
+     "circuit": "Circuit de Monaco",
+     "position": 1,
+     "driver": "Max Verstappen",
+     "constructor": "Red Bull",
+     "grid": 2,
+     "race_time": "1:38:56.820",
+     "points": 25.0
+    },
+    {
+     "race": "Monaco Grand Prix",
+     "season": 2021,
+     "date": "2021-05-23",
+     "circuit": "Circuit de Monaco",
+     "position": 2,
+     "driver": "Carlos Sainz",
+     "constructor": "Ferrari",
+     "grid": 4,
+     "race_time": "+8.968",
+     "points": 18.0
+    },
+    {
+     "race": "Monaco Grand Prix",
+     "season": 2021,
+     "date": "2021-05-23",
+     "circuit": "Circuit de Monaco",
+     "position": 3,
+     "driver": "Lando Norris",
+     "constructor": "McLaren",
+     "grid": 5,
+     "race_time": "+19.427",
+     "points": 15.0
+    }
+   ],
+   "gold_facts": [
+    "Max Verstappen"
+   ]
+  },
+  {
+   "session": "S16",
+   "question": "Which driver started from pole at the 2018 Mexican Grand Prix?",
+   "kind": "answer",
+   "intent": "qualifying_grid",
+   "template": "race_qualifying",
+   "slots": {
+    "gp_name": "Mexican Grand Prix",
+    "year_from": 2018,
+    "year_to": 2018
+   },
+   "id": "Q23",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "race": "Mexican Grand Prix",
+     "season": 2018,
+     "round": 19,
+     "qualifying_position": 1,
+     "driver": "Daniel Ricciardo",
+     "constructor": "Red Bull",
+     "q1": "1:15.866",
+     "q2": "1:15.845",
+     "q3": "1:14.759"
+    },
+    {
+     "race": "Mexican Grand Prix",
+     "season": 2018,
+     "round": 19,
+     "qualifying_position": 2,
+     "driver": "Max Verstappen",
+     "constructor": "Red Bull",
+     "q1": "1:15.756",
+     "q2": "1:15.640",
+     "q3": "1:14.785"
+    },
+    {
+     "race": "Mexican Grand Prix",
+     "season": 2018,
+     "round": 19,
+     "qualifying_position": 3,
+     "driver": "Lewis Hamilton",
+     "constructor": "Mercedes",
+     "q1": "1:15.673",
+     "q2": "1:15.644",
+     "q3": "1:14.894"
+    }
+   ],
+   "gold_facts": [
+    "Daniel Ricciardo"
+   ]
+  },
+  {
+   "session": "S17",
+   "question": "How many pole positions did Hamilton get in 2019?",
+   "kind": "answer",
+   "intent": "qualifying_grid",
+   "template": "driver_qualifying",
+   "slots": {
+    "driver": {
+     "id": 1,
+     "name": "Lewis Hamilton"
+    },
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "id": "Q24",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "pole_positions"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver": "Lewis Hamilton",
+     "qualifying_sessions": 21,
+     "pole_positions": 5,
+     "front_row_qualifying": 14,
+     "q3_appearances": 21,
+     "avg_qualifying_position": 2.29,
+     "best_qualifying_position": 1,
+     "first_season_in_filter": 2019,
+     "last_season_in_filter": 2019
+    }
+   ],
+   "gold_facts": [
+    5
+   ]
+  },
+  {
+   "session": "S18",
+   "question": "Who had the most poles in 2023?",
+   "kind": "answer",
+   "intent": "qualifying_grid",
+   "template": "season_poles",
+   "slots": {
+    "year_from": 2023,
+    "year_to": 2023
+   },
+   "id": "Q25",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver"
+    ],
+    [
+     0,
+     "pole_positions"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver": "Max Verstappen",
+     "pole_positions": 13,
+     "first_season": 2023,
+     "last_season": 2023
+    },
+    {
+     "driver": "Charles Leclerc",
+     "pole_positions": 4,
+     "first_season": 2023,
+     "last_season": 2023
+    },
+    {
+     "driver": "Carlos Sainz",
+     "pole_positions": 2,
+     "first_season": 2023,
+     "last_season": 2023
+    },
+    {
+     "driver": "Sergio Pérez",
+     "pole_positions": 2,
+     "first_season": 2023,
+     "last_season": 2023
+    },
+    {
+     "driver": "Lewis Hamilton",
+     "pole_positions": 1,
+     "first_season": 2023,
+     "last_season": 2023
+    }
+   ],
+   "gold_facts": [
+    "Max Verstappen",
+    13
+   ]
+  },
+  {
+   "session": "S19",
+   "question": "Which driver gained the most places from the grid at the 2023 Miami Grand Prix?",
+   "kind": "answer",
+   "intent": "qualifying_grid",
+   "template": "grid_gains",
+   "slots": {
+    "gp_name": "Miami Grand Prix",
+    "year_from": 2023,
+    "year_to": 2023
+   },
+   "id": "Q26",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver"
+    ],
+    [
+     0,
+     "places_gained"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "race": "Miami Grand Prix",
+     "season": 2023,
+     "driver": "Max Verstappen",
+     "constructor": "Red Bull",
+     "grid": 9,
+     "finish_position": 1,
+     "places_gained": 8
+    },
+    {
+     "race": "Miami Grand Prix",
+     "season": 2023,
+     "driver": "Lewis Hamilton",
+     "constructor": "Mercedes",
+     "grid": 13,
+     "finish_position": 6,
+     "places_gained": 7
+    },
+    {
+     "race": "Miami Grand Prix",
+     "season": 2023,
+     "driver": "Yuki Tsunoda",
+     "constructor": "AlphaTauri",
+     "grid": 17,
+     "finish_position": 11,
+     "places_gained": 6
+    },
+    {
+     "race": "Miami Grand Prix",
+     "season": 2023,
+     "driver": "Lance Stroll",
+     "constructor": "Aston Martin",
+     "grid": 18,
+     "finish_position": 12,
+     "places_gained": 6
+    },
+    {
+     "race": "Miami Grand Prix",
+     "season": 2023,
+     "driver": "George Russell",
+     "constructor": "Mercedes",
+     "grid": 6,
+     "finish_position": 4,
+     "places_gained": 2
+    }
+   ],
+   "gold_facts": [
+    "Max Verstappen",
+    8
+   ]
+  },
+  {
+   "session": "S20",
+   "question": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+   "kind": "answer",
+   "intent": "pit_stops",
+   "template": "race_fastest_pitstops",
+   "slots": {
+    "gp_name": "Qatar Grand Prix",
+    "year_from": 2023,
+    "year_to": 2023
+   },
+   "id": "Q27",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver"
+    ],
+    [
+     0,
+     "duration_seconds"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "race": "Qatar Grand Prix",
+     "season": 2023,
+     "driver": "Oscar Piastri",
+     "lap": 43,
+     "stop_number": 3,
+     "duration_seconds": 27.489
+    },
+    {
+     "race": "Qatar Grand Prix",
+     "season": 2023,
+     "driver": "Charles Leclerc",
+     "lap": 43,
+     "stop_number": 3,
+     "duration_seconds": 27.513
+    },
+    {
+     "race": "Qatar Grand Prix",
+     "season": 2023,
+     "driver": "Yuki Tsunoda",
+     "lap": 22,
+     "stop_number": 2,
+     "duration_seconds": 27.596
+    },
+    {
+     "race": "Qatar Grand Prix",
+     "season": 2023,
+     "driver": "Lando Norris",
+     "lap": 27,
+     "stop_number": 2,
+     "duration_seconds": 27.611
+    },
+    {
+     "race": "Qatar Grand Prix",
+     "season": 2023,
+     "driver": "Lando Norris",
+     "lap": 44,
+     "stop_number": 3,
+     "duration_seconds": 27.677
+    }
+   ],
+   "gold_facts": [
+    "Oscar Piastri",
+    27.489
+   ]
+  },
+  {
+   "session": "S21",
+   "question": "How many stops did Leclerc make on average per race in 2022?",
+   "kind": "answer",
+   "intent": "pit_stops",
+   "template": "driver_pitstops",
+   "slots": {
+    "driver": {
+     "id": 844,
+     "name": "Charles Leclerc"
+    },
+    "year_from": 2022,
+    "year_to": 2022
+   },
+   "id": "Q28",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "avg_stops_per_race"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver": "Charles Leclerc",
+     "races_with_stops": 21,
+     "total_stops": 43,
+     "avg_stops_per_race": 2.05,
+     "avg_duration_seconds": 23.881,
+     "fastest_stop_seconds": 14.008,
+     "first_season_in_filter": 2022,
+     "last_season_in_filter": 2022
+    }
+   ],
+   "gold_facts": [
+    2.05
+   ]
+  },
+  {
+   "session": "S22",
+   "question": "Which team had the quickest pit stops in 2021?",
+   "kind": "answer",
+   "intent": "pit_stops",
+   "template": "season_team_pitstops",
+   "slots": {
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "id": "Q29",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "constructor"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "constructor": "Red Bull",
+     "stops": 78,
+     "avg_pit_lane_seconds": 23.978,
+     "fastest_seconds": 15.277
+    },
+    {
+     "constructor": "Mercedes",
+     "stops": 75,
+     "avg_pit_lane_seconds": 24.118,
+     "fastest_seconds": 15.432
+    },
+    {
+     "constructor": "Ferrari",
+     "stops": 63,
+     "avg_pit_lane_seconds": 24.302,
+     "fastest_seconds": 15.092
+    },
+    {
+     "constructor": "McLaren",
+     "stops": 66,
+     "avg_pit_lane_seconds": 24.527,
+     "fastest_seconds": 14.994
+    },
+    {
+     "constructor": "Williams",
+     "stops": 67,
+     "avg_pit_lane_seconds": 24.937,
+     "fastest_seconds": 18.153
+    },
+    {
+     "constructor": "Aston Martin",
+     "stops": 67,
+     "avg_pit_lane_seconds": 25.206,
+     "fastest_seconds": 14.945
+    },
+    {
+     "constructor": "Alfa Romeo",
+     "stops": 69,
+     "avg_pit_lane_seconds": 25.434,
+     "fastest_seconds": 14.881
+    },
+    {
+     "constructor": "AlphaTauri",
+     "stops": 69,
+     "avg_pit_lane_seconds": 25.66,
+     "fastest_seconds": 14.943
+    },
+    {
+     "constructor": "Alpine F1 Team",
+     "stops": 63,
+     "avg_pit_lane_seconds": 26.005,
+     "fastest_seconds": 15.432
+    },
+    {
+     "constructor": "Haas F1 Team",
+     "stops": 71,
+     "avg_pit_lane_seconds": 26.123,
+     "fastest_seconds": 15.054
+    }
+   ],
+   "gold_facts": [
+    "Red Bull"
+   ]
+  },
+  {
+   "session": "S23",
+   "question": "Average number of stops per driver at the 2019 Monaco Grand Prix",
+   "kind": "answer",
+   "intent": "pit_stops",
+   "template": "race_pitstop_summary",
+   "slots": {
+    "gp_name": "Monaco Grand Prix",
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "id": "Q30",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "avg_stops_per_driver"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "race": "Monaco Grand Prix",
+     "season": 2019,
+     "drivers_who_stopped": 20,
+     "total_stops": 23,
+     "avg_stops_per_driver": 1.15,
+     "most_stops_drivers": [
+      "Pierre Gasly",
+      "Valtteri Bottas",
+      "Charles Leclerc"
+     ],
+     "most_stops": 2
+    }
+   ],
+   "gold_facts": [
+    1.15
+   ]
+  },
+  {
+   "session": "S24",
+   "question": "How many pit stops did Lewis Hamilton make in 2005?",
+   "kind": "empty",
+   "intent": "pit_stops",
+   "template": "driver_pitstops",
+   "slots": {
+    "driver": {
+     "id": 1,
+     "name": "Lewis Hamilton"
+    },
+    "year_from": 2005,
+    "year_to": 2005
+   },
+   "tags": [
+    "empty result: no pit-stop data before 2011 (and no starts in 2005)"
+   ],
+   "id": "Q31",
+   "turn": 1,
+   "facts_spec": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S25",
+   "question": "What was the fastest pit stop at the 2005 Monaco Grand Prix?",
+   "kind": "empty",
+   "intent": "pit_stops",
+   "template": "race_fastest_pitstops",
+   "slots": {
+    "gp_name": "Monaco Grand Prix",
+    "year_from": 2005,
+    "year_to": 2005
+   },
+   "tags": [
+    "empty result: no pit-stop data before 2011"
+   ],
+   "id": "Q32",
+   "turn": 1,
+   "facts_spec": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S26",
+   "question": "Who scored the most points in 2012?",
+   "kind": "answer",
+   "intent": "season_history",
+   "template": "season_driver_standings",
+   "slots": {
+    "year_from": 2012,
+    "year_to": 2012
+   },
+   "id": "Q33",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "driver"
+    ],
+    [
+     0,
+     "points"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver": "Sebastian Vettel",
+     "points": 281.0,
+     "wins": 5,
+     "podiums": 10
+    },
+    {
+     "driver": "Fernando Alonso",
+     "points": 278.0,
+     "wins": 3,
+     "podiums": 13
+    },
+    {
+     "driver": "Kimi Räikkönen",
+     "points": 207.0,
+     "wins": 1,
+     "podiums": 7
+    },
+    {
+     "driver": "Lewis Hamilton",
+     "points": 190.0,
+     "wins": 4,
+     "podiums": 7
+    },
+    {
+     "driver": "Jenson Button",
+     "points": 188.0,
+     "wins": 3,
+     "podiums": 6
+    }
+   ],
+   "gold_facts": [
+    "Sebastian Vettel",
+    281.0
+   ]
+  },
+  {
+   "session": "S27",
+   "question": "Which constructor scored the most points in 2010?",
+   "kind": "answer",
+   "intent": "season_history",
+   "template": "season_constructor_standings",
+   "slots": {
+    "year_from": 2010,
+    "year_to": 2010
+   },
+   "id": "Q34",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "constructor"
+    ],
+    [
+     0,
+     "points"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "constructor": "Red Bull",
+     "points": 498.0,
+     "wins": 9
+    },
+    {
+     "constructor": "McLaren",
+     "points": 454.0,
+     "wins": 5
+    },
+    {
+     "constructor": "Ferrari",
+     "points": 396.0,
+     "wins": 5
+    },
+    {
+     "constructor": "Mercedes",
+     "points": 214.0,
+     "wins": 0
+    },
+    {
+     "constructor": "Renault",
+     "points": 163.0,
+     "wins": 0
+    }
+   ],
+   "gold_facts": [
+    "Red Bull",
+    498.0
+   ]
+  },
+  {
+   "session": "S28",
+   "question": "Which drivers changed teams between 2020 and 2021?",
+   "kind": "answer",
+   "intent": "season_history",
+   "template": "team_changes",
+   "slots": {
+    "year_from": 2020,
+    "year_to": 2021
+   },
+   "id": "Q35",
+   "turn": 1,
+   "facts_spec": [
+    [
+     "*",
+     "driver"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver": "Carlos Sainz",
+     "from_team": "McLaren",
+     "to_team": "Ferrari"
+    },
+    {
+     "driver": "Daniel Ricciardo",
+     "from_team": "Renault",
+     "to_team": "McLaren"
+    },
+    {
+     "driver": "Esteban Ocon",
+     "from_team": "Renault",
+     "to_team": "Alpine F1 Team"
+    },
+    {
+     "driver": "Lance Stroll",
+     "from_team": "Racing Point",
+     "to_team": "Aston Martin"
+    },
+    {
+     "driver": "Sebastian Vettel",
+     "from_team": "Ferrari",
+     "to_team": "Aston Martin"
+    },
+    {
+     "driver": "Sergio Pérez",
+     "from_team": "Racing Point",
+     "to_team": "Red Bull"
+    }
+   ],
+   "gold_facts": [
+    "Carlos Sainz",
+    "Daniel Ricciardo",
+    "Esteban Ocon",
+    "Lance Stroll",
+    "Sebastian Vettel",
+    "Sergio Pérez"
+   ]
+  },
+  {
+   "session": "S29",
+   "question": "How many races were held in 2016?",
+   "kind": "answer",
+   "intent": "season_history",
+   "template": "season_overview",
+   "slots": {
+    "year_from": 2016,
+    "year_to": 2016
+   },
+   "id": "Q36",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "races"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "season": 2016,
+     "races": 21,
+     "drivers": 24,
+     "constructors": 11
+    }
+   ],
+   "gold_facts": [
+    21
+   ]
+  },
+  {
+   "session": "S30",
+   "question": "What nationality is Max Verstappen?",
+   "kind": "answer",
+   "intent": "driver_profile",
+   "template": "driver_bio",
+   "slots": {
+    "driver": {
+     "id": 830,
+     "name": "Max Verstappen"
+    }
+   },
+   "id": "Q37",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "nationality"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver": "Max Verstappen",
+     "nationality": "Dutch",
+     "date_of_birth": "1997-09-30",
+     "permanent_number": 33,
+     "code": "VER",
+     "age_today": 29,
+     "age_computed_on": "2026-11-27",
+     "first_season": 2015,
+     "last_season": 2024,
+     "race_entries": 209,
+     "teams": [
+      "Toro Rosso (2015-2016)",
+      "Red Bull (2016-2024)"
+     ]
+    }
+   ],
+   "gold_facts": [
+    "Dutch"
+   ]
+  },
+  {
+   "session": "S31",
+   "question": "When was Charles Leclerc born?",
+   "kind": "answer",
+   "intent": "driver_profile",
+   "template": "driver_bio",
+   "slots": {
+    "driver": {
+     "id": 844,
+     "name": "Charles Leclerc"
+    }
+   },
+   "id": "Q38",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "date_of_birth"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver": "Charles Leclerc",
+     "nationality": "Monegasque",
+     "date_of_birth": "1997-10-16",
+     "permanent_number": 16,
+     "code": "LEC",
+     "age_today": 29,
+     "age_computed_on": "2026-11-27",
+     "first_season": 2018,
+     "last_season": 2024,
+     "race_entries": 149,
+     "teams": [
+      "Sauber (2018-2018)",
+      "Ferrari (2019-2024)"
+     ]
+    }
+   ],
+   "gold_facts": [
+    "1997-10-16"
+   ]
+  },
+  {
+   "session": "S32",
+   "question": "Who were Ricciardo's team-mates in 2019?",
+   "kind": "answer",
+   "intent": "driver_profile",
+   "template": "driver_teammates",
+   "slots": {
+    "driver": {
+     "id": 817,
+     "name": "Daniel Ricciardo"
+    },
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "id": "Q39",
+   "turn": 1,
+   "facts_spec": [
+    [
+     "*",
+     "teammate"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "teammate": "Nico Hülkenberg",
+     "constructor": "Renault",
+     "shared_races": 21,
+     "first_season": 2019,
+     "last_season": 2019
+    }
+   ],
+   "gold_facts": [
+    "Nico Hülkenberg"
+   ]
+  },
+  {
+   "session": "S33",
+   "question": "Which teams has Fernando Alonso driven for?",
+   "kind": "answer",
+   "intent": "driver_profile",
+   "template": "driver_bio",
+   "slots": {
+    "driver": {
+     "id": 4,
+     "name": "Fernando Alonso"
+    }
+   },
+   "id": "Q40",
+   "turn": 1,
+   "facts_spec": [
+    [
+     0,
+     "teams"
+    ]
+   ],
+   "tags": [],
+   "gold_rows": [
+    {
+     "driver": "Fernando Alonso",
+     "nationality": "Spanish",
+     "date_of_birth": "1981-07-29",
+     "permanent_number": 14,
+     "code": "ALO",
+     "age_today": 45,
+     "age_computed_on": "2026-11-27",
+     "first_season": 2001,
+     "last_season": 2024,
+     "race_entries": 404,
+     "teams": [
+      "Minardi (2001-2001)",
+      "Renault (2003-2009)",
+      "McLaren (2007-2018)",
+      "Ferrari (2010-2014)",
+      "Alpine F1 Team (2021-2022)",
+      "Aston Martin (2023-2024)"
+     ]
+    }
+   ],
+   "gold_facts": [
+    "Minardi",
+    "Renault",
+    "McLaren",
+    "Ferrari",
+    "Alpine F1 Team",
+    "Aston Martin"
+   ]
+  },
+  {
+   "session": "S34",
+   "question": "How many wins did Lando Norris have at Sepang?",
+   "kind": "empty",
+   "intent": "driver_performance",
+   "template": "driver_stats",
+   "slots": {
+    "driver": {
+     "id": 846,
+     "name": "Lando Norris"
+    },
+    "circuit": {
+     "id": 2,
+     "name": "Sepang International Circuit"
+    }
+   },
+   "tags": [
+    "empty result: never raced there"
+   ],
+   "id": "Q41",
+   "turn": 1,
+   "facts_spec": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S35",
+   "question": "How many wins did Senna have?",
+   "kind": "clarify",
+   "intent": "driver_performance",
+   "template": null,
+   "slots": {},
+   "tags": [
+    "ambiguous name"
+   ],
+   "id": "Q42",
+   "turn": 1,
+   "facts_spec": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S35",
+   "question": "Ayrton",
+   "kind": "answer",
+   "intent": "driver_performance",
+   "template": "driver_stats",
+   "slots": {
+    "driver": {
+     "id": 102,
+     "name": "Ayrton Senna"
+    }
+   },
+   "tags": [
+    "answer to clarification"
+   ],
+   "id": "Q43",
+   "turn": 2,
+   "facts_spec": [
+    [
+     0,
+     "wins"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "driver": "Ayrton Senna",
+     "starts": 161,
+     "wins": 41,
+     "podiums": 80,
+     "points": 614.0,
+     "starts_from_pole": 65,
+     "avg_finish_position": 8.14,
+     "best_finish": 1,
+     "classified_finishes": 97,
+     "first_season_in_filter": 1984,
+     "last_season_in_filter": 1994
+    }
+   ],
+   "gold_facts": [
+    41
+   ]
+  },
+  {
+   "session": "S35",
+   "question": "And his podiums at Monaco?",
+   "kind": "answer",
+   "intent": "driver_performance",
+   "template": "driver_stats",
+   "slots": {
+    "driver": {
+     "id": 102,
+     "name": "Ayrton Senna"
+    },
+    "circuit": {
+     "id": 6,
+     "name": "Circuit de Monaco"
+    }
+   },
+   "tags": [
+    "follow-up after a clarification"
+   ],
+   "id": "Q44",
+   "turn": 3,
+   "facts_spec": [
+    [
+     0,
+     "podiums"
+    ]
+   ],
+   "gold_rows": [
+    {
+     "driver": "Ayrton Senna",
+     "starts": 10,
+     "wins": 6,
+     "podiums": 8,
+     "points": 64.0,
+     "starts_from_pole": 5,
+     "avg_finish_position": 3.8,
+     "best_finish": 1,
+     "classified_finishes": 8,
+     "first_season_in_filter": 1984,
+     "last_season_in_filter": 1993
+    }
+   ],
+   "gold_facts": [
+    8
+   ]
+  },
+  {
+   "session": "S36",
+   "question": "What will the weather be at the next race?",
+   "kind": "refusal",
+   "intent": "out_of_scope",
+   "template": null,
+   "slots": {},
+   "id": "Q45",
+   "turn": 1,
+   "facts_spec": [],
+   "tags": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S37",
+   "question": "Which tyre compound did Hamilton use in Monaco 2019?",
+   "kind": "refusal",
+   "intent": "out_of_scope",
+   "template": null,
+   "slots": {},
+   "id": "Q46",
+   "turn": 1,
+   "facts_spec": [],
+   "tags": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S38",
+   "question": "Who won the 2022 sprint race in Brazil?",
+   "kind": "refusal",
+   "intent": "out_of_scope",
+   "template": null,
+   "slots": {},
+   "id": "Q47",
+   "turn": 1,
+   "facts_spec": [],
+   "tags": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S39",
+   "question": "How much does Verstappen earn?",
+   "kind": "refusal",
+   "intent": "out_of_scope",
+   "template": null,
+   "slots": {},
+   "id": "Q48",
+   "turn": 1,
+   "facts_spec": [],
+   "tags": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S40",
+   "question": "What is the capital of France?",
+   "kind": "refusal",
+   "intent": "out_of_scope",
+   "template": null,
+   "slots": {},
+   "id": "Q49",
+   "turn": 1,
+   "facts_spec": [],
+   "tags": [],
+   "gold_rows": [],
+   "gold_facts": []
+  },
+  {
+   "session": "S01",
+   "question": "What was his salary that year?",
+   "kind": "refusal",
+   "intent": "out_of_scope",
+   "template": null,
+   "slots": {},
+   "tags": [
+    "out-of-scope follow-up: cache must stay untouched"
+   ],
+   "id": "Q50",
+   "turn": 5,
+   "facts_spec": [],
+   "gold_rows": [],
+   "gold_facts": []
+  }
+ ]
+}

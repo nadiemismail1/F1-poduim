@@ -1,0 +1,147 @@
+pipeline stages: Counter({'ok': 49, 'entity': 1})
+616 jobs (before/after)
+  20/616 calls done
+  40/616 calls done
+  60/616 calls done
+  80/616 calls done
+  100/616 calls done
+  120/616 calls done
+  140/616 calls done
+  160/616 calls done
+  180/616 calls done
+  200/616 calls done
+  220/616 calls done
+  240/616 calls done
+  260/616 calls done
+  280/616 calls done
+  300/616 calls done
+  320/616 calls done
+  340/616 calls done
+  360/616 calls done
+  380/616 calls done
+  400/616 calls done
+  420/616 calls done
+  440/616 calls done
+  460/616 calls done
+  480/616 calls done
+  500/616 calls done
+  520/616 calls done
+  540/616 calls done
+  560/616 calls done
+  580/616 calls done
+  600/616 calls done
+  616/616 calls done
+{
+ "gemini-3.1-flash-lite": {
+  "v1": {
+   "correctness_end_to_end": 97.2,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  },
+  "v2": {
+   "correctness_end_to_end": 97.2,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  }
+ },
+ "gemini-3.5-flash-lite": {
+  "v1": {
+   "correctness_end_to_end": 100.0,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  },
+  "v2": {
+   "correctness_end_to_end": 100.0,
+   "faithfulness": 97.2,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  }
+ },
+ "gemma-4-26b-a4b-it": {
+  "v1": {
+   "correctness_end_to_end": 97.2,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  },
+  "v2": {
+   "correctness_end_to_end": 97.2,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 1
+  }
+ },
+ "gemma-4-31b-it": {
+  "v1": {
+   "correctness_end_to_end": 94.4,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  },
+  "v2": {
+   "correctness_end_to_end": 88.9,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 7
+  }
+ },
+ "openai/gpt-oss-120b": {
+  "v1": {
+   "correctness_end_to_end": 88.9,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  },
+  "v2": {
+   "correctness_end_to_end": 100.0,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  }
+ },
+ "openai/gpt-oss-20b": {
+  "v1": {
+   "correctness_end_to_end": 97.2,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  },
+  "v2": {
+   "correctness_end_to_end": 94.4,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  }
+ },
+ "qwen/qwen3.8-27b": {
+  "v1": {
+   "correctness_end_to_end": 97.2,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 0
+  },
+  "v2": {
+   "correctness_end_to_end": 94.4,
+   "faithfulness": 100.0,
+   "refusal_ok_rate": 100.0,
+   "n_qa": 36,
+   "api_errors": 2
+  }
+ }
+}

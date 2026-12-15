@@ -1,0 +1,527 @@
+{
+ "1": {
+  "years": {
+   "How many wins did Hamilton have at Silverstone before 2020?": [
+    null,
+    2019
+   ],
+   "How reliable was Williams between 2014 and 2021?": [
+    2014,
+    2021
+   ],
+   "Red Bull points 2010-2013": [
+    2010,
+    2013
+   ],
+   "Vettel's podiums since 2015": [
+    2015,
+    null
+   ],
+   "Alonso's wins after 2010": [
+    2011,
+    null
+   ],
+   "How many points did Verstappen score in 2021?": [
+    2021,
+    2021
+   ],
+   "Compare Hamilton and Rosberg in 2014 and 2016": [
+    2014,
+    2016
+   ],
+   "Leclerc podiums from 2019 to 2022": [
+    2019,
+    2022
+   ],
+   "Bottas results prior to 2017": [
+    null,
+    2016
+   ],
+   "Total career points of Kimi Raikkonen": [
+    null,
+    null
+   ]
+  },
+  "embedding": {
+   "What did Lando Norris score in points during 2024?": "driver_performance",
+   "Tell me how many races Hulkenberg has finished on the podium": "driver_performance",
+   "Count the wins Max Verstappen collected at Zandvoort": "driver_performance",
+   "Where did Russell typically finish in 2022?": "driver_performance",
+   "Has Stroll ever won a race?": "driver_performance",
+   "What was Kimi's best result at Spa before 2010?": "driver_performance",
+   "How did Ferrari do in terms of points in 2018?": "constructor_performance",
+   "How often did Williams cars fail to finish between 2018 and 2020?": "constructor_performance",
+   "Number of Mercedes victories in 2016": "constructor_performance",
+   "What percentage of Alfa Romeo starts ended classified in 2019?": "constructor_performance",
+   "Give me Red Bull's podium count for 2021": "driver_performance",
+   "What made Haas cars retire in 2019?": "constructor_performance",
+   "Vettel or Leclerc - who led the intra-team battle in 2019?": "head_to_head",
+   "Head to head between Massa and Raikkonen at Ferrari": "head_to_head",
+   "Who had more finishes ahead: Perez or Ocon in their Force India years?": "head_to_head",
+   "Contrast Hamilton's record with Alonso's at McLaren in 2007": "head_to_head",
+   "How often did Bottas finish ahead of Hamilton?": "head_to_head",
+   "Ricciardo vs Verstappen as Red Bull team-mates": "head_to_head",
+   "Which driver triumphed at the 2020 Styrian Grand Prix?": "race_facts",
+   "Who completed the top three at the 2017 Azerbaijan Grand Prix?": "race_facts",
+   "Which nation is Losail in?": "race_facts",
+   "Name the driver with the most victories at Hockenheim": "race_facts",
+   "How many Grands Prix took place at the Nurburgring?": "race_facts",
+   "Who won in Montreal in 2011?": "race_facts",
+   "Which driver started from pole at the 2018 Mexican Grand Prix?": "qualifying_grid",
+   "How many times did Verstappen qualify first in 2022?": "qualifying_grid",
+   "Biggest climber from his grid slot at the 2023 Miami Grand Prix": "qualifying_grid",
+   "Did Tsunoda make Q3 often in 2023?": "qualifying_grid",
+   "Which driver collected the most pole positions in 2010?": "qualifying_grid",
+   "What was Sainz's mean qualifying result in 2021?": "qualifying_grid",
+   "Which driver had the slowest stops at the 2021 Monaco Grand Prix?": "pit_stops",
+   "Shortest pit stop of the 2019 German Grand Prix": "pit_stops",
+   "How many stops did Leclerc make on average per race in 2022?": "pit_stops",
+   "Rank the teams by pit stop speed in 2024": "pit_stops",
+   "How many tyre stops were made in total at the 2020 Italian Grand Prix?": "pit_stops",
+   "Average pit stop count at the 2015 Chinese Grand Prix": "pit_stops",
+   "Who was crowned with the most points in 2005?": "season_history",
+   "Which constructors finished top of the standings in 2017?": "season_history",
+   "Who changed team between the 2023 and 2024 seasons?": "season_history",
+   "How many Grands Prix made up the 1950 season?": "season_history",
+   "Which drivers swapped constructors from 2012 to 2013?": "season_history",
+   "How big was the driver field in 2019?": "season_history",
+   "How old is Fernando Alonso?": "driver_profile",
+   "Which country does Nico Hulkenberg represent?": "driver_profile",
+   "List every team Kimi Raikkonen drove for": "driver_profile",
+   "Who drove alongside Max Verstappen in 2021?": "driver_profile",
+   "What is George Russell's racing number?": "driver_performance",
+   "Give me a profile of Alain Prost": "driver_profile",
+   "Does Norris have a podium chance at the 2024 Las Vegas Grand Prix?": "podium_prediction",
+   "Run a prediction for Gasly at the 2023 Dutch Grand Prix": "podium_prediction",
+   "Starting from P2 at Silverstone 2024 could Russell take a top-three finish?": "podium_prediction",
+   "Will Bottas end up on the podium at the 2021 Russian Grand Prix if he qualifies 16th?": "podium_prediction",
+   "Probability of a podium for Leclerc at the 2024 Monaco Grand Prix": "podium_prediction",
+   "How likely is it that Sainz finishes top 3 at the 2024 Mexico City Grand Prix?": "podium_prediction",
+   "What was the track temperature at Bahrain in 2023?": "clarify",
+   "Which teams use Honda engines today?": "clarify",
+   "Who won the 2023 Qatar sprint?": "race_facts",
+   "What's the population of Japan?": "out_of_scope",
+   "How much did Aston Martin spend in 2023?": "constructor_performance",
+   "Why was Hamilton penalised in Brazil 2021?": "out_of_scope"
+  }
+ },
+ "2": {
+  "templates": {
+   "race_podium": [
+    {
+     "race": "German Grand Prix",
+     "season": 2019,
+     "date": "2019-07-28",
+     "circuit": "Hockenheimring",
+     "position": 1,
+     "driver": "Max Verstappen",
+     "constructor": "Red Bull",
+     "grid": 2,
+     "race_time": "1:44:31.275",
+     "points": 26.0
+    },
+    {
+     "race": "German Grand Prix",
+     "season": 2019,
+     "date": "2019-07-28",
+     "circuit": "Hockenheimring",
+     "position": 2,
+     "driver": "Sebastian Vettel",
+     "constructor": "Ferrari",
+     "grid": 20,
+     "race_time": "+7.333",
+     "points": 18.0
+    },
+    {
+     "race": "German Grand Prix",
+     "season": 2019,
+     "date": "2019-07-28",
+     "circuit": "Hockenheimring",
+     "position": 3,
+     "driver": "Daniil Kvyat",
+     "constructor": "Toro Rosso",
+     "grid": 14,
+     "race_time": "+8.305",
+     "points": 15.0
+    }
+   ],
+   "circuit_winners": [
+    {
+     "circuit": "Autodromo Nazionale di Monza",
+     "driver": "Lewis Hamilton",
+     "wins": 5,
+     "winning_seasons": [
+      2012,
+      2014,
+      2015,
+      2017,
+      2018
+     ]
+    },
+    {
+     "circuit": "Autodromo Nazionale di Monza",
+     "driver": "Michael Schumacher",
+     "wins": 5,
+     "winning_seasons": [
+      1996,
+      1998,
+      2000,
+      2003,
+      2006
+     ]
+    },
+    {
+     "circuit": "Autodromo Nazionale di Monza",
+     "driver": "Alain Prost",
+     "wins": 3,
+     "winning_seasons": [
+      1981,
+      1985,
+      1989
+     ]
+    },
+    {
+     "circuit": "Autodromo Nazionale di Monza",
+     "driver": "Juan Fangio",
+     "wins": 3,
+     "winning_seasons": [
+      1953,
+      1954,
+      1955
+     ]
+    },
+    {
+     "circuit": "Autodromo Nazionale di Monza",
+     "driver": "Nelson Piquet",
+     "wins": 3,
+     "winning_seasons": [
+      1983,
+      1986,
+      1987
+     ]
+    }
+   ],
+   "season_poles": [
+    {
+     "driver": "Sebastian Vettel",
+     "pole_positions": 10,
+     "first_season": 2010,
+     "last_season": 2010
+    },
+    {
+     "driver": "Mark Webber",
+     "pole_positions": 5,
+     "first_season": 2010,
+     "last_season": 2010
+    },
+    {
+     "driver": "Fernando Alonso",
+     "pole_positions": 2,
+     "first_season": 2010,
+     "last_season": 2010
+    },
+    {
+     "driver": "Lewis Hamilton",
+     "pole_positions": 1,
+     "first_season": 2010,
+     "last_season": 2010
+    },
+    {
+     "driver": "Nico Hülkenberg",
+     "pole_positions": 1,
+     "first_season": 2010,
+     "last_season": 2010
+    }
+   ],
+   "race_fastest_pitstops": [
+    {
+     "race": "Qatar Grand Prix",
+     "season": 2023,
+     "driver": "Oscar Piastri",
+     "lap": 43,
+     "stop_number": 3,
+     "duration_seconds": 27.489
+    },
+    {
+     "race": "Qatar Grand Prix",
+     "season": 2023,
+     "driver": "Charles Leclerc",
+     "lap": 43,
+     "stop_number": 3,
+     "duration_seconds": 27.513
+    },
+    {
+     "race": "Qatar Grand Prix",
+     "season": 2023,
+     "driver": "Yuki Tsunoda",
+     "lap": 22,
+     "stop_number": 2,
+     "duration_seconds": 27.596
+    },
+    {
+     "race": "Qatar Grand Prix",
+     "season": 2023,
+     "driver": "Lando Norris",
+     "lap": 27,
+     "stop_number": 2,
+     "duration_seconds": 27.611
+    },
+    {
+     "race": "Qatar Grand Prix",
+     "season": 2023,
+     "driver": "Lando Norris",
+     "lap": 44,
+     "stop_number": 3,
+     "duration_seconds": 27.677
+    }
+   ],
+   "team_changes": [
+    {
+     "driver": "Daniel Ricciardo",
+     "from_team": "AlphaTauri",
+     "to_team": "RB F1 Team"
+    },
+    {
+     "driver": "Guanyu Zhou",
+     "from_team": "Alfa Romeo",
+     "to_team": "Sauber"
+    },
+    {
+     "driver": "Liam Lawson",
+     "from_team": "AlphaTauri",
+     "to_team": "RB F1 Team"
+    },
+    {
+     "driver": "Valtteri Bottas",
+     "from_team": "Alfa Romeo",
+     "to_team": "Sauber"
+    },
+    {
+     "driver": "Yuki Tsunoda",
+     "from_team": "AlphaTauri",
+     "to_team": "RB F1 Team"
+    }
+   ],
+   "driver_teammates": [
+    {
+     "teammate": "Lance Stroll",
+     "constructor": "Aston Martin",
+     "shared_races": 22,
+     "first_season": 2023,
+     "last_season": 2023
+    }
+   ]
+  },
+  "validate": [
+   12,
+   1,
+   1,
+   1
+  ],
+  "slots": {
+   "race_podium": {
+    "driver": null,
+    "driver_b": null,
+    "constructor": null,
+    "circuit": null,
+    "gp_name": "German Grand Prix",
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "circuit_winners": {
+    "driver": null,
+    "driver_b": null,
+    "constructor": null,
+    "circuit": {
+     "id": 14,
+     "name": "Autodromo Nazionale di Monza"
+    },
+    "gp_name": null,
+    "year_from": null,
+    "year_to": null
+   },
+   "season_poles": {
+    "driver": null,
+    "driver_b": null,
+    "constructor": null,
+    "circuit": null,
+    "gp_name": null,
+    "year_from": 2010,
+    "year_to": 2010
+   },
+   "race_fastest_pitstops": {
+    "driver": null,
+    "driver_b": null,
+    "constructor": null,
+    "circuit": null,
+    "gp_name": "Qatar Grand Prix",
+    "year_from": 2023,
+    "year_to": 2023
+   },
+   "team_changes": {
+    "driver": null,
+    "driver_b": null,
+    "constructor": null,
+    "circuit": null,
+    "gp_name": null,
+    "year_from": 2023,
+    "year_to": 2024
+   },
+   "driver_teammates": {
+    "driver": {
+     "id": 4,
+     "name": "Fernando Alonso"
+    },
+    "driver_b": null,
+    "constructor": null,
+    "circuit": null,
+    "gp_name": null,
+    "year_from": 2023,
+    "year_to": 2023
+   }
+  }
+ },
+ "3": {
+  "problems": []
+ },
+ "4": {
+  "follow_up": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false
+  ],
+  "merge": [
+   {
+    "driver": {
+     "id": 830,
+     "name": "Max Verstappen"
+    },
+    "driver_b": null,
+    "constructor": null,
+    "circuit": {
+     "id": 9,
+     "name": "Silverstone Circuit"
+    },
+    "gp_name": null,
+    "year_from": null,
+    "year_to": 2019
+   },
+   {
+    "driver": {
+     "id": 1,
+     "name": "Lewis Hamilton"
+    },
+    "driver_b": null,
+    "constructor": null,
+    "circuit": {
+     "id": 9,
+     "name": "Silverstone Circuit"
+    },
+    "gp_name": null,
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   {
+    "driver": {
+     "id": 1,
+     "name": "Lewis Hamilton"
+    },
+    "driver_b": null,
+    "constructor": null,
+    "circuit": null,
+    "gp_name": null,
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   {
+    "driver": null,
+    "driver_b": null,
+    "constructor": {
+     "id": 3,
+     "name": "Williams"
+    },
+    "circuit": null,
+    "gp_name": null,
+    "year_from": 2014,
+    "year_to": 2021
+   },
+   {
+    "driver": {
+     "id": 1,
+     "name": "Lewis Hamilton"
+    },
+    "driver_b": null,
+    "constructor": null,
+    "circuit": null,
+    "gp_name": null,
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   {
+    "driver": {
+     "id": 1,
+     "name": "Lewis Hamilton"
+    },
+    "driver_b": {
+     "id": 822,
+     "name": "Valtteri Bottas"
+    },
+    "constructor": null,
+    "circuit": {
+     "id": 78,
+     "name": "Losail International Circuit"
+    },
+    "gp_name": null,
+    "year_from": null,
+    "year_to": null
+   },
+   {
+    "driver": null,
+    "driver_b": null,
+    "constructor": {
+     "id": 6,
+     "name": "Ferrari"
+    },
+    "circuit": {
+     "id": 10,
+     "name": "Hockenheimring"
+    },
+    "gp_name": null,
+    "year_from": 2022,
+    "year_to": 2022
+   },
+   {
+    "driver": null,
+    "driver_b": null,
+    "constructor": {
+     "id": 9,
+     "name": "Red Bull"
+    },
+    "circuit": null,
+    "gp_name": null,
+    "year_from": 2023,
+    "year_to": 2023
+   }
+  ],
+  "pending": [
+   "Michael Schumacher",
+   "Ralf Schumacher",
+   "Ralf Schumacher",
+   null,
+   "Max Verstappen",
+   "Jos Verstappen",
+   "Max Verstappen",
+   null
+  ],
+  "empty": [
+   true,
+   true,
+   false
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+# Copy to config.txt and fill in (config.txt is git-ignored).
+URI=neo4j://localhost:7687
+USERNAME=neo4j
+PASSWORD=your-password
+# DATABASE=neo4j

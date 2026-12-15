@@ -1,0 +1,12 @@
+# secrets - never commit
+**/config.txt
+kg/config.txt
+.env
+*.key
+# runtime
+logs/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+# local experiments not used by the app
+models/*.tflite

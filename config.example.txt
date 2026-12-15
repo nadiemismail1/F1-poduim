@@ -1,0 +1,18 @@
+# Copy to config.txt (NOT committed - it is in .gitignore) and fill in.
+# Environment variables with the same names override these values.
+
+# Neo4j: the Milestone 2 graph (Aura or local). Same keys as the Milestone 2 config.txt also work
+# (URI / USERNAME / PASSWORD / DATABASE). On Neo4j Aura the username and the database are both the
+# instance id (e.g. e63453a2), not "neo4j".
+NEO4J_URI=neo4j+s://xxxxxxxx.databases.neo4j.io
+NEO4J_USERNAME=neo4j
+NEO4J_PASSWORD=your-password
+NEO4J_DATABASE=
+
+# Google AI Studio API key (free tier) for the language models and the intent embeddings.
+# Get one at https://aistudio.google.com/apikey . Leave empty to run without LLMs (fallback answers).
+GEMINI_API_KEY=
+
+# Optional: Groq API key (free tier) for the Groq-hosted open models (gpt-oss 120B / 20B, Qwen 3.8 27B).
+# Get one at https://console.groq.com/keys .
+GROQ_API_KEY=

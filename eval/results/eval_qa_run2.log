@@ -1,0 +1,54 @@
+pipeline stages: Counter({'ok': 49, 'entity': 1})
+704 jobs
+  20/704 calls done
+  40/704 calls done
+  60/704 calls done
+  80/704 calls done
+  100/704 calls done
+  120/704 calls done
+  140/704 calls done
+  160/704 calls done
+  180/704 calls done
+  200/704 calls done
+  220/704 calls done
+  240/704 calls done
+  260/704 calls done
+  280/704 calls done
+  300/704 calls done
+  320/704 calls done
+  340/704 calls done
+  360/704 calls done
+  380/704 calls done
+  400/704 calls done
+  420/704 calls done
+  440/704 calls done
+  460/704 calls done
+  480/704 calls done
+  500/704 calls done
+  520/704 calls done
+  540/704 calls done
+  560/704 calls done
+  580/704 calls done
+  600/704 calls done
+  620/704 calls done
+  640/704 calls done
+  660/704 calls done
+  680/704 calls done
+  700/704 calls done
+  704/704 calls done
+Traceback (most recent call last):
+  File "/opt/ms3/eval/eval_qa.py", line 400, in <module>
+    main()
+  File "/opt/ms3/eval/eval_qa.py", line 357, in main
+    plots(summary, df)
+  File "/opt/ms3/eval/eval_qa.py", line 274, in plots
+    ax.bar(labels, vals, color=[plt.cm.tab10(i) for i in range(len(models))])
+  File "/opt/venv/lib/python3.10/site-packages/matplotlib/__init__.py", line 1524, in inner
+    return func(
+  File "/opt/venv/lib/python3.10/site-packages/matplotlib/axes/_axes.py", line 2646, in bar
+    r = mpatches.Rectangle(
+  File "/opt/venv/lib/python3.10/site-packages/matplotlib/patches.py", line 786, in __init__
+    self._convert_units()  # Validate the inputs.
+  File "/opt/venv/lib/python3.10/site-packages/matplotlib/patches.py", line 797, in _convert_units
+    y1 = self.convert_yunits(self._y0 + self._height)
+TypeError: unsupported operand type(s) for +: 'int' and 'NoneType'

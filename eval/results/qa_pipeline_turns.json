@@ -1,0 +1,3983 @@
+[
+ {
+  "id": "Q01",
+  "session": "S01",
+  "turn": 1,
+  "question": "How many wins did Lewis Hamilton have at Silverstone before 2020?",
+  "question_used": "How many wins did Lewis Hamilton have at Silverstone before 2020?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "driver_performance",
+  "intent": "driver_performance",
+  "intent_method": "rule-based",
+  "expected_template": "driver_stats",
+  "template": "driver_stats",
+  "slots": {
+   "driver": {
+    "id": 1,
+    "name": "Lewis Hamilton"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": {
+    "id": 9,
+    "name": "Silverstone Circuit"
+   },
+   "gp_name": null,
+   "year_from": null,
+   "year_to": 2019
+  },
+  "rows": [
+   {
+    "driver": "Lewis Hamilton",
+    "starts": 13,
+    "wins": 6,
+    "podiums": 9,
+    "points": 206.0,
+    "starts_from_pole": 6,
+    "avg_finish_position": 3.46,
+    "best_finish": 1,
+    "classified_finishes": 13,
+    "first_season_in_filter": 2007,
+    "last_season_in_filter": 2019
+   }
+  ],
+  "scope": "Counts are race starts (entries that did not start are excluded). Wins/podiums use the official classified position. Points are the race points stored on each result (sprint-race points are not in the graph). Starts from pole = grid position 1.",
+  "message": null,
+  "tags": [
+   "follow-up session start"
+  ],
+  "gold_rows": [
+   {
+    "driver": "Lewis Hamilton",
+    "starts": 13,
+    "wins": 6,
+    "podiums": 9,
+    "points": 206.0,
+    "starts_from_pole": 6,
+    "avg_finish_position": 3.46,
+    "best_finish": 1,
+    "classified_finishes": 13,
+    "first_season_in_filter": 2007,
+    "last_season_in_filter": 2019
+   }
+  ],
+  "gold_facts": [
+   6
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 1,
+    "name": "Lewis Hamilton"
+   },
+   "circuit": {
+    "id": 9,
+    "name": "Silverstone Circuit"
+   },
+   "year_to": 2019
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q02",
+  "session": "S01",
+  "turn": 2,
+  "question": "What about Max Verstappen?",
+  "question_used": "What about Max Verstappen?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "driver_performance",
+  "intent": "driver_performance",
+  "intent_method": "follow-up: intent kept from the previous turn",
+  "expected_template": "driver_stats",
+  "template": "driver_stats",
+  "slots": {
+   "driver": {
+    "id": 830,
+    "name": "Max Verstappen"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": {
+    "id": 9,
+    "name": "Silverstone Circuit"
+   },
+   "gp_name": null,
+   "year_from": null,
+   "year_to": 2019
+  },
+  "rows": [
+   {
+    "driver": "Max Verstappen",
+    "starts": 5,
+    "wins": 0,
+    "podiums": 1,
+    "points": 40.0,
+    "starts_from_pole": 0,
+    "avg_finish_position": 8.4,
+    "best_finish": 2,
+    "classified_finishes": 3,
+    "first_season_in_filter": 2015,
+    "last_season_in_filter": 2019
+   }
+  ],
+  "scope": "Counts are race starts (entries that did not start are excluded). Wins/podiums use the official classified position. Points are the race points stored on each result (sprint-race points are not in the graph). Starts from pole = grid position 1.",
+  "message": null,
+  "tags": [
+   "follow-up: new driver, cached circuit + season"
+  ],
+  "gold_rows": [
+   {
+    "driver": "Max Verstappen",
+    "starts": 5,
+    "wins": 0,
+    "podiums": 1,
+    "points": 40.0,
+    "starts_from_pole": 0,
+    "avg_finish_position": 8.4,
+    "best_finish": 2,
+    "classified_finishes": 3,
+    "first_season_in_filter": 2015,
+    "last_season_in_filter": 2019
+   }
+  ],
+  "gold_facts": [
+   0
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 830,
+    "name": "Max Verstappen"
+   },
+   "circuit": {
+    "id": 9,
+    "name": "Silverstone Circuit"
+   },
+   "year_to": 2019
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q03",
+  "session": "S01",
+  "turn": 3,
+  "question": "And in 2021?",
+  "question_used": "And in 2021?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "driver_performance",
+  "intent": "driver_performance",
+  "intent_method": "follow-up: intent kept from the previous turn",
+  "expected_template": "driver_stats",
+  "template": "driver_stats",
+  "slots": {
+   "driver": {
+    "id": 830,
+    "name": "Max Verstappen"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": {
+    "id": 9,
+    "name": "Silverstone Circuit"
+   },
+   "gp_name": null,
+   "year_from": 2021,
+   "year_to": 2021
+  },
+  "rows": [
+   {
+    "driver": "Max Verstappen",
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "points": 0.0,
+    "starts_from_pole": 1,
+    "avg_finish_position": 20.0,
+    "best_finish": null,
+    "classified_finishes": 0,
+    "first_season_in_filter": 2021,
+    "last_season_in_filter": 2021
+   }
+  ],
+  "scope": "Counts are race starts (entries that did not start are excluded). Wins/podiums use the official classified position. Points are the race points stored on each result (sprint-race points are not in the graph). Starts from pole = grid position 1.",
+  "message": null,
+  "tags": [
+   "follow-up: new season only"
+  ],
+  "gold_rows": [
+   {
+    "driver": "Max Verstappen",
+    "starts": 1,
+    "wins": 0,
+    "podiums": 0,
+    "points": 0.0,
+    "starts_from_pole": 1,
+    "avg_finish_position": 20.0,
+    "best_finish": null,
+    "classified_finishes": 0,
+    "first_season_in_filter": 2021,
+    "last_season_in_filter": 2021
+   }
+  ],
+  "gold_facts": [
+   0
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 830,
+    "name": "Max Verstappen"
+   },
+   "circuit": {
+    "id": 9,
+    "name": "Silverstone Circuit"
+   },
+   "year_from": 2021,
+   "year_to": 2021
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q04",
+  "session": "S01",
+  "turn": 4,
+  "question": "How many poles did he get?",
+  "question_used": "How many poles did he get?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "qualifying_grid",
+  "intent": "qualifying_grid",
+  "intent_method": "rule-based",
+  "expected_template": "driver_qualifying",
+  "template": "driver_qualifying",
+  "slots": {
+   "driver": {
+    "id": 830,
+    "name": "Max Verstappen"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": {
+    "id": 9,
+    "name": "Silverstone Circuit"
+   },
+   "gp_name": null,
+   "year_from": 2021,
+   "year_to": 2021
+  },
+  "rows": [
+   {
+    "driver": "Max Verstappen",
+    "qualifying_sessions": 1,
+    "pole_positions": 0,
+    "front_row_qualifying": 1,
+    "q3_appearances": 1,
+    "avg_qualifying_position": 2.0,
+    "best_qualifying_position": 2,
+    "first_season_in_filter": 2021,
+    "last_season_in_filter": 2021
+   }
+  ],
+  "scope": "From the Qualifying nodes (qualifying data exist from 1994 and are complete only from 2003; the Q3 session exists from 2006). Pole = qualifying position 1.",
+  "message": null,
+  "tags": [
+   "follow-up: pronoun, new intent"
+  ],
+  "gold_rows": [
+   {
+    "driver": "Max Verstappen",
+    "qualifying_sessions": 1,
+    "pole_positions": 0,
+    "front_row_qualifying": 1,
+    "q3_appearances": 1,
+    "avg_qualifying_position": 2.0,
+    "best_qualifying_position": 2,
+    "first_season_in_filter": 2021,
+    "last_season_in_filter": 2021
+   }
+  ],
+  "gold_facts": [
+   0
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 830,
+    "name": "Max Verstappen"
+   },
+   "circuit": {
+    "id": 9,
+    "name": "Silverstone Circuit"
+   },
+   "year_from": 2021,
+   "year_to": 2021
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q50",
+  "session": "S01",
+  "turn": 5,
+  "question": "What was his salary that year?",
+  "question_used": "What was his salary that year?",
+  "expected_kind": "refusal",
+  "kind": "refusal",
+  "expected_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_method": "rule-based",
+  "expected_template": null,
+  "template": null,
+  "slots": null,
+  "rows": [],
+  "scope": null,
+  "message": "Sorry, I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph (World Championship results 1950-2024: drivers, constructors, circuits, races, qualifying and pit stops) can answer, and run the podium-prediction model.",
+  "tags": [
+   "out-of-scope follow-up: cache must stay untouched"
+  ],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {},
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "template_ok": true,
+  "entity_diff": {},
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q05",
+  "session": "S02",
+  "turn": 1,
+  "question": "How many podiums did Schumacher get?",
+  "question_used": "How many podiums did Schumacher get?",
+  "expected_kind": "clarify",
+  "kind": "clarify",
+  "expected_intent": "driver_performance",
+  "intent": "driver_performance",
+  "intent_method": "rule-based",
+  "expected_template": null,
+  "template": null,
+  "slots": null,
+  "rows": [],
+  "scope": null,
+  "message": "\"Schumacher\" matches several drivers in the knowledge graph: 1. Michael Schumacher (1991-2012, 308 starts); 2. Ralf Schumacher (1997-2007, 180 starts); 3. Mick Schumacher (2021-2022, 44 starts). Which one do you mean? (reply with the number or the full name)",
+  "tags": [
+   "ambiguous name"
+  ],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {},
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "template_ok": true,
+  "entity_diff": {},
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q06",
+  "session": "S02",
+  "turn": 2,
+  "question": "Michael",
+  "question_used": "How many podiums did Schumacher get?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "driver_performance",
+  "intent": "driver_performance",
+  "intent_method": "intent of the question being clarified",
+  "expected_template": "driver_stats",
+  "template": "driver_stats",
+  "slots": {
+   "driver": {
+    "id": 30,
+    "name": "Michael Schumacher"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [
+   {
+    "driver": "Michael Schumacher",
+    "starts": 308,
+    "wins": 91,
+    "podiums": 155,
+    "points": 1566.0,
+    "starts_from_pole": 68,
+    "avg_finish_position": 6.88,
+    "best_finish": 1,
+    "classified_finishes": 238,
+    "first_season_in_filter": 1991,
+    "last_season_in_filter": 2012
+   }
+  ],
+  "scope": "Counts are race starts (entries that did not start are excluded). Wins/podiums use the official classified position. Points are the race points stored on each result (sprint-race points are not in the graph). Starts from pole = grid position 1.",
+  "message": null,
+  "tags": [
+   "answer to clarification"
+  ],
+  "gold_rows": [
+   {
+    "driver": "Michael Schumacher",
+    "starts": 308,
+    "wins": 91,
+    "podiums": 155,
+    "points": 1566.0,
+    "starts_from_pole": 68,
+    "avg_finish_position": 6.88,
+    "best_finish": 1,
+    "classified_finishes": 238,
+    "first_season_in_filter": 1991,
+    "last_season_in_filter": 2012
+   }
+  ],
+  "gold_facts": [
+   155
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 30,
+    "name": "Michael Schumacher"
+   }
+  },
+  "notes": [
+   "'Schumacher' = Michael Schumacher."
+  ],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q07",
+  "session": "S03",
+  "turn": 1,
+  "question": "How many points did Ferrari score in 2018?",
+  "question_used": "How many points did Ferrari score in 2018?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "constructor_performance",
+  "intent": "constructor_performance",
+  "intent_method": "rule-based",
+  "expected_template": "constructor_stats",
+  "template": "constructor_stats",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": {
+    "id": 6,
+    "name": "Ferrari"
+   },
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2018,
+   "year_to": 2018
+  },
+  "rows": [
+   {
+    "constructor": "Ferrari",
+    "races": 21,
+    "car_starts": 42,
+    "wins": 6,
+    "podiums": 24,
+    "one_two_finishes": 0,
+    "points": 571.0,
+    "first_season_in_filter": 2018,
+    "last_season_in_filter": 2018
+   }
+  ],
+  "scope": "Counts are car entries that started (both cars count). Points are race points from the results (sprint points and constructors'-championship penalties are not in the graph).",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "constructor": "Ferrari",
+    "races": 21,
+    "car_starts": 42,
+    "wins": 6,
+    "podiums": 24,
+    "one_two_finishes": 0,
+    "points": 571.0,
+    "first_season_in_filter": 2018,
+    "last_season_in_filter": 2018
+   }
+  ],
+  "gold_facts": [
+   571.0
+  ],
+  "expected_slots": {
+   "constructor": {
+    "id": 6,
+    "name": "Ferrari"
+   },
+   "year_from": 2018,
+   "year_to": 2018
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q08",
+  "session": "S03",
+  "turn": 2,
+  "question": "What about their reliability?",
+  "question_used": "What about their reliability?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "constructor_performance",
+  "intent": "constructor_performance",
+  "intent_method": "rule-based",
+  "expected_template": "constructor_reliability",
+  "template": "constructor_reliability",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": {
+    "id": 6,
+    "name": "Ferrari"
+   },
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2018,
+   "year_to": 2018
+  },
+  "rows": [
+   {
+    "constructor": "Ferrari",
+    "first_season_in_filter": 2018,
+    "last_season_in_filter": 2018,
+    "car_starts": 42,
+    "classified_finishes": 37,
+    "reliability": 0.881,
+    "mechanical_dnfs": 3,
+    "mechanical_dnf_rate": 0.071,
+    "top_retirement_causes": [
+     "Power loss (1)",
+     "Brakes (1)",
+     "Wheel (1)"
+    ]
+   }
+  ],
+  "scope": "Reliability = share of started entries that were classified at the finish (status 'Finished' or '+n Laps'), as in Milestone 2. Mechanical retirements use the Milestone 1 list of car-failure statuses; accidents and collisions are not mechanical.",
+  "message": null,
+  "tags": [
+   "follow-up: pronoun \"their\""
+  ],
+  "gold_rows": [
+   {
+    "constructor": "Ferrari",
+    "first_season_in_filter": 2018,
+    "last_season_in_filter": 2018,
+    "car_starts": 42,
+    "classified_finishes": 37,
+    "reliability": 0.881,
+    "mechanical_dnfs": 3,
+    "mechanical_dnf_rate": 0.071,
+    "top_retirement_causes": [
+     "Power loss (1)",
+     "Brakes (1)",
+     "Wheel (1)"
+    ]
+   }
+  ],
+  "gold_facts": [
+   0.881,
+   42
+  ],
+  "expected_slots": {
+   "constructor": {
+    "id": 6,
+    "name": "Ferrari"
+   },
+   "year_from": 2018,
+   "year_to": 2018
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q09",
+  "session": "S03",
+  "turn": 3,
+  "question": "And McLaren?",
+  "question_used": "And McLaren?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "constructor_performance",
+  "intent": "constructor_performance",
+  "intent_method": "follow-up: intent kept from the previous turn",
+  "expected_template": "constructor_reliability",
+  "template": "constructor_reliability",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": {
+    "id": 1,
+    "name": "McLaren"
+   },
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2018,
+   "year_to": 2018
+  },
+  "rows": [
+   {
+    "constructor": "McLaren",
+    "first_season_in_filter": 2018,
+    "last_season_in_filter": 2018,
+    "car_starts": 42,
+    "classified_finishes": 31,
+    "reliability": 0.738,
+    "mechanical_dnfs": 6,
+    "mechanical_dnf_rate": 0.143,
+    "top_retirement_causes": [
+     "Gearbox (3)",
+     "Engine (2)",
+     "Collision (1)"
+    ]
+   }
+  ],
+  "scope": "Reliability = share of started entries that were classified at the finish (status 'Finished' or '+n Laps'), as in Milestone 2. Mechanical retirements use the Milestone 1 list of car-failure statuses; accidents and collisions are not mechanical.",
+  "message": null,
+  "tags": [
+   "follow-up: new team, same question"
+  ],
+  "gold_rows": [
+   {
+    "constructor": "McLaren",
+    "first_season_in_filter": 2018,
+    "last_season_in_filter": 2018,
+    "car_starts": 42,
+    "classified_finishes": 31,
+    "reliability": 0.738,
+    "mechanical_dnfs": 6,
+    "mechanical_dnf_rate": 0.143,
+    "top_retirement_causes": [
+     "Gearbox (3)",
+     "Engine (2)",
+     "Collision (1)"
+    ]
+   }
+  ],
+  "gold_facts": [
+   0.738,
+   42
+  ],
+  "expected_slots": {
+   "constructor": {
+    "id": 1,
+    "name": "McLaren"
+   },
+   "year_from": 2018,
+   "year_to": 2018
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q10",
+  "session": "S04",
+  "turn": 1,
+  "question": "How many one-two finishes did Mercedes have in 2015?",
+  "question_used": "How many one-two finishes did Mercedes have in 2015?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "constructor_performance",
+  "intent": "constructor_performance",
+  "intent_method": "rule-based",
+  "expected_template": "constructor_stats",
+  "template": "constructor_stats",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": {
+    "id": 131,
+    "name": "Mercedes"
+   },
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2015,
+   "year_to": 2015
+  },
+  "rows": [
+   {
+    "constructor": "Mercedes",
+    "races": 19,
+    "car_starts": 38,
+    "wins": 16,
+    "podiums": 32,
+    "one_two_finishes": 12,
+    "points": 703.0,
+    "first_season_in_filter": 2015,
+    "last_season_in_filter": 2015
+   }
+  ],
+  "scope": "Counts are car entries that started (both cars count). Points are race points from the results (sprint points and constructors'-championship penalties are not in the graph).",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "constructor": "Mercedes",
+    "races": 19,
+    "car_starts": 38,
+    "wins": 16,
+    "podiums": 32,
+    "one_two_finishes": 12,
+    "points": 703.0,
+    "first_season_in_filter": 2015,
+    "last_season_in_filter": 2015
+   }
+  ],
+  "gold_facts": [
+   12
+  ],
+  "expected_slots": {
+   "constructor": {
+    "id": 131,
+    "name": "Mercedes"
+   },
+   "year_from": 2015,
+   "year_to": 2015
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q11",
+  "session": "S05",
+  "turn": 1,
+  "question": "What made Haas cars retire in 2019?",
+  "question_used": "What made Haas cars retire in 2019?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "constructor_performance",
+  "intent": "constructor_performance",
+  "intent_method": "rule-based",
+  "expected_template": "constructor_reliability",
+  "template": "constructor_reliability",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": {
+    "id": 210,
+    "name": "Haas F1 Team"
+   },
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "rows": [
+   {
+    "constructor": "Haas F1 Team",
+    "first_season_in_filter": 2019,
+    "last_season_in_filter": 2019,
+    "car_starts": 42,
+    "classified_finishes": 32,
+    "reliability": 0.762,
+    "mechanical_dnfs": 4,
+    "mechanical_dnf_rate": 0.095,
+    "top_retirement_causes": [
+     "Collision (3)",
+     "Brakes (2)",
+     "Retired (2)"
+    ]
+   }
+  ],
+  "scope": "Reliability = share of started entries that were classified at the finish (status 'Finished' or '+n Laps'), as in Milestone 2. Mechanical retirements use the Milestone 1 list of car-failure statuses; accidents and collisions are not mechanical.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "constructor": "Haas F1 Team",
+    "first_season_in_filter": 2019,
+    "last_season_in_filter": 2019,
+    "car_starts": 42,
+    "classified_finishes": 32,
+    "reliability": 0.762,
+    "mechanical_dnfs": 4,
+    "mechanical_dnf_rate": 0.095,
+    "top_retirement_causes": [
+     "Collision (3)",
+     "Brakes (2)",
+     "Retired (2)"
+    ]
+   }
+  ],
+  "gold_facts": [
+   "Collision",
+   "Brakes",
+   "Retired"
+  ],
+  "expected_slots": {
+   "constructor": {
+    "id": 210,
+    "name": "Haas F1 Team"
+   },
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q12",
+  "session": "S06",
+  "turn": 1,
+  "question": "Vettel or Leclerc - who finished ahead more often in 2019?",
+  "question_used": "Vettel or Leclerc - who finished ahead more often in 2019?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "head_to_head",
+  "intent": "head_to_head",
+  "intent_method": "rule-based",
+  "expected_template": "h2h_teammates",
+  "template": "h2h_teammates",
+  "slots": {
+   "driver": {
+    "id": 20,
+    "name": "Sebastian Vettel"
+   },
+   "driver_b": {
+    "id": 844,
+    "name": "Charles Leclerc"
+   },
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "rows": [
+   {
+    "driver_a": "Sebastian Vettel",
+    "driver_b": "Charles Leclerc",
+    "constructor": "Ferrari",
+    "first_season": 2019,
+    "last_season": 2019,
+    "shared_races": 21,
+    "driver_a_ahead": 12,
+    "driver_b_ahead": 9,
+    "driver_a_points": 240.0,
+    "driver_b_points": 264.0
+   }
+  ],
+  "scope": "Only races where both drivers drove for the SAME constructor (team-mates). 'Ahead' compares the official finishing order (positionOrder), including retirements.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver_a": "Sebastian Vettel",
+    "driver_b": "Charles Leclerc",
+    "constructor": "Ferrari",
+    "first_season": 2019,
+    "last_season": 2019,
+    "shared_races": 21,
+    "driver_a_ahead": 12,
+    "driver_b_ahead": 9,
+    "driver_a_points": 240.0,
+    "driver_b_points": 264.0
+   }
+  ],
+  "gold_facts": [
+   12,
+   9
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 20,
+    "name": "Sebastian Vettel"
+   },
+   "driver_b": {
+    "id": 844,
+    "name": "Charles Leclerc"
+   },
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q13",
+  "session": "S07",
+  "turn": 1,
+  "question": "Hamilton vs Rosberg head to head",
+  "question_used": "Hamilton vs Rosberg head to head",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "head_to_head",
+  "intent": "head_to_head",
+  "intent_method": "rule-based",
+  "expected_template": "h2h_teammates",
+  "template": "h2h_teammates",
+  "slots": {
+   "driver": {
+    "id": 1,
+    "name": "Lewis Hamilton"
+   },
+   "driver_b": {
+    "id": 3,
+    "name": "Nico Rosberg"
+   },
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [
+   {
+    "driver_a": "Lewis Hamilton",
+    "driver_b": "Nico Rosberg",
+    "constructor": "Mercedes",
+    "first_season": 2013,
+    "last_season": 2016,
+    "shared_races": 78,
+    "driver_a_ahead": 45,
+    "driver_b_ahead": 33,
+    "driver_a_points": 1334.0,
+    "driver_b_points": 1195.0
+   }
+  ],
+  "scope": "Only races where both drivers drove for the SAME constructor (team-mates). 'Ahead' compares the official finishing order (positionOrder), including retirements.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver_a": "Lewis Hamilton",
+    "driver_b": "Nico Rosberg",
+    "constructor": "Mercedes",
+    "first_season": 2013,
+    "last_season": 2016,
+    "shared_races": 78,
+    "driver_a_ahead": 45,
+    "driver_b_ahead": 33,
+    "driver_a_points": 1334.0,
+    "driver_b_points": 1195.0
+   }
+  ],
+  "gold_facts": [
+   45,
+   33
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 1,
+    "name": "Lewis Hamilton"
+   },
+   "driver_b": {
+    "id": 3,
+    "name": "Nico Rosberg"
+   }
+  },
+  "notes": [
+   "'Hamilton' taken as Lewis Hamilton (356 starts); other driver(s) with that name: Duncan Hamilton (5 starts). Use the full name to switch.",
+   "'Rosberg' taken as Nico Rosberg, the only driver of that name who raced in the same seasons as Lewis Hamilton (not Keke Rosberg)."
+  ],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q14",
+  "session": "S08",
+  "turn": 1,
+  "question": "Who finished ahead more often, Norris or Ricciardo at McLaren?",
+  "question_used": "Who finished ahead more often, Norris or Ricciardo at McLaren?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "head_to_head",
+  "intent": "head_to_head",
+  "intent_method": "rule-based",
+  "expected_template": "h2h_teammates",
+  "template": "h2h_teammates",
+  "slots": {
+   "driver": {
+    "id": 846,
+    "name": "Lando Norris"
+   },
+   "driver_b": {
+    "id": 817,
+    "name": "Daniel Ricciardo"
+   },
+   "constructor": {
+    "id": 1,
+    "name": "McLaren"
+   },
+   "circuit": null,
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [
+   {
+    "driver_a": "Lando Norris",
+    "driver_b": "Daniel Ricciardo",
+    "constructor": "McLaren",
+    "first_season": 2021,
+    "last_season": 2022,
+    "shared_races": 44,
+    "driver_a_ahead": 32,
+    "driver_b_ahead": 12,
+    "driver_a_points": 276.0,
+    "driver_b_points": 148.0
+   }
+  ],
+  "scope": "Only races where both drivers drove for the SAME constructor (team-mates). 'Ahead' compares the official finishing order (positionOrder), including retirements.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver_a": "Lando Norris",
+    "driver_b": "Daniel Ricciardo",
+    "constructor": "McLaren",
+    "first_season": 2021,
+    "last_season": 2022,
+    "shared_races": 44,
+    "driver_a_ahead": 32,
+    "driver_b_ahead": 12,
+    "driver_a_points": 276.0,
+    "driver_b_points": 148.0
+   }
+  ],
+  "gold_facts": [
+   32,
+   12
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 846,
+    "name": "Lando Norris"
+   },
+   "driver_b": {
+    "id": 817,
+    "name": "Daniel Ricciardo"
+   },
+   "constructor": {
+    "id": 1,
+    "name": "McLaren"
+   }
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q15",
+  "session": "S09",
+  "turn": 1,
+  "question": "Hamilton vs Alonso in 2015",
+  "question_used": "Hamilton vs Alonso in 2015",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "head_to_head",
+  "intent": "head_to_head",
+  "intent_method": "rule-based",
+  "expected_template": "h2h_all_races",
+  "template": "h2h_all_races",
+  "slots": {
+   "driver": {
+    "id": 1,
+    "name": "Lewis Hamilton"
+   },
+   "driver_b": {
+    "id": 4,
+    "name": "Fernando Alonso"
+   },
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2015,
+   "year_to": 2015
+  },
+  "rows": [
+   {
+    "driver_a": "Lewis Hamilton",
+    "driver_b": "Fernando Alonso",
+    "first_season": 2015,
+    "last_season": 2015,
+    "shared_races": 18,
+    "driver_a_ahead": 16,
+    "driver_b_ahead": 2,
+    "driver_a_points": 356.0,
+    "driver_b_points": 11.0
+   }
+  ],
+  "scope": "All races both drivers entered, whatever their teams (they were not team-mates here). 'Ahead' compares the official finishing order (positionOrder).",
+  "message": null,
+  "tags": [
+   "never team-mates -> all-races fallback"
+  ],
+  "gold_rows": [
+   {
+    "driver_a": "Lewis Hamilton",
+    "driver_b": "Fernando Alonso",
+    "first_season": 2015,
+    "last_season": 2015,
+    "shared_races": 18,
+    "driver_a_ahead": 16,
+    "driver_b_ahead": 2,
+    "driver_a_points": 356.0,
+    "driver_b_points": 11.0
+   }
+  ],
+  "gold_facts": [
+   16,
+   2
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 1,
+    "name": "Lewis Hamilton"
+   },
+   "driver_b": {
+    "id": 4,
+    "name": "Fernando Alonso"
+   },
+   "year_from": 2015,
+   "year_to": 2015
+  },
+  "notes": [
+   "They were never team-mates in the selected period, so all races they both started are compared."
+  ],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q16",
+  "session": "S10",
+  "turn": 1,
+  "question": "Ayrton Senna versus Max Verstappen",
+  "question_used": "Ayrton Senna versus Max Verstappen",
+  "expected_kind": "empty",
+  "kind": "empty",
+  "expected_intent": "head_to_head",
+  "intent": "head_to_head",
+  "intent_method": "rule-based",
+  "expected_template": "h2h_all_races",
+  "template": "h2h_all_races",
+  "slots": {
+   "driver": {
+    "id": 102,
+    "name": "Ayrton Senna"
+   },
+   "driver_b": {
+    "id": 830,
+    "name": "Max Verstappen"
+   },
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [],
+  "scope": "All races both drivers entered, whatever their teams (they were not team-mates here). 'Ahead' compares the official finishing order (positionOrder).",
+  "message": "I found no matching records in the knowledge graph for that (driver=Ayrton Senna, driver_b=Max Verstappen). Scope of this lookup: All races both drivers entered, whatever their teams (they were not team-mates here). 'Ahead' compares the official finishing order (positionOrder). The knowledge graph covers World Championship seasons 1950-2024 (the Milestone 2 CSVs).",
+  "tags": [
+   "empty result: never raced together"
+  ],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {
+   "driver": {
+    "id": 102,
+    "name": "Ayrton Senna"
+   },
+   "driver_b": {
+    "id": 830,
+    "name": "Max Verstappen"
+   }
+  },
+  "notes": [
+   "They were never team-mates in the selected period, so all races they both started are compared."
+  ],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q17",
+  "session": "S11",
+  "turn": 1,
+  "question": "Who won the 2019 German Grand Prix?",
+  "question_used": "Who won the 2019 German Grand Prix?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "race_facts",
+  "intent": "race_facts",
+  "intent_method": "rule-based",
+  "expected_template": "race_podium",
+  "template": "race_podium",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": "German Grand Prix",
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "rows": [
+   {
+    "race": "German Grand Prix",
+    "season": 2019,
+    "date": "2019-07-28",
+    "circuit": "Hockenheimring",
+    "position": 1,
+    "driver": "Max Verstappen",
+    "constructor": "Red Bull",
+    "grid": 2,
+    "race_time": "1:44:31.275",
+    "points": 26.0
+   },
+   {
+    "race": "German Grand Prix",
+    "season": 2019,
+    "date": "2019-07-28",
+    "circuit": "Hockenheimring",
+    "position": 2,
+    "driver": "Sebastian Vettel",
+    "constructor": "Ferrari",
+    "grid": 20,
+    "race_time": "+7.333",
+    "points": 18.0
+   },
+   {
+    "race": "German Grand Prix",
+    "season": 2019,
+    "date": "2019-07-28",
+    "circuit": "Hockenheimring",
+    "position": 3,
+    "driver": "Daniil Kvyat",
+    "constructor": "Toro Rosso",
+    "grid": 14,
+    "race_time": "+8.305",
+    "points": 15.0
+   }
+  ],
+  "scope": "Podium = the first three in the official classification (positionOrder 1-3) of that race.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "race": "German Grand Prix",
+    "season": 2019,
+    "date": "2019-07-28",
+    "circuit": "Hockenheimring",
+    "position": 1,
+    "driver": "Max Verstappen",
+    "constructor": "Red Bull",
+    "grid": 2,
+    "race_time": "1:44:31.275",
+    "points": 26.0
+   },
+   {
+    "race": "German Grand Prix",
+    "season": 2019,
+    "date": "2019-07-28",
+    "circuit": "Hockenheimring",
+    "position": 2,
+    "driver": "Sebastian Vettel",
+    "constructor": "Ferrari",
+    "grid": 20,
+    "race_time": "+7.333",
+    "points": 18.0
+   },
+   {
+    "race": "German Grand Prix",
+    "season": 2019,
+    "date": "2019-07-28",
+    "circuit": "Hockenheimring",
+    "position": 3,
+    "driver": "Daniil Kvyat",
+    "constructor": "Toro Rosso",
+    "grid": 14,
+    "race_time": "+8.305",
+    "points": 15.0
+   }
+  ],
+  "gold_facts": [
+   "Max Verstappen"
+  ],
+  "expected_slots": {
+   "gp_name": "German Grand Prix",
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q18",
+  "session": "S12",
+  "turn": 1,
+  "question": "Which country is Suzuka in?",
+  "question_used": "Which country is Suzuka in?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "race_facts",
+  "intent": "race_facts",
+  "intent_method": "rule-based",
+  "expected_template": "circuit_profile",
+  "template": "circuit_profile",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": {
+    "id": 22,
+    "name": "Suzuka Circuit"
+   },
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [
+   {
+    "circuit": "Suzuka Circuit",
+    "location": "Suzuka",
+    "country": "Japan",
+    "latitude": 34.8431,
+    "longitude": 136.541,
+    "races_held": 34,
+    "first_season": 1987,
+    "last_season": 2024,
+    "latest_race_name": "Japanese Grand Prix",
+    "last_5_races": [
+     "2018 Japanese Grand Prix",
+     "2019 Japanese Grand Prix",
+     "2022 Japanese Grand Prix",
+     "2023 Japanese Grand Prix",
+     "2024 Japanese Grand Prix"
+    ]
+   }
+  ],
+  "scope": "Races = World Championship rounds stored in the graph at this circuit (1950-2024).",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "circuit": "Suzuka Circuit",
+    "location": "Suzuka",
+    "country": "Japan",
+    "latitude": 34.8431,
+    "longitude": 136.541,
+    "races_held": 34,
+    "first_season": 1987,
+    "last_season": 2024,
+    "latest_race_name": "Japanese Grand Prix",
+    "last_5_races": [
+     "2018 Japanese Grand Prix",
+     "2019 Japanese Grand Prix",
+     "2022 Japanese Grand Prix",
+     "2023 Japanese Grand Prix",
+     "2024 Japanese Grand Prix"
+    ]
+   }
+  ],
+  "gold_facts": [
+   "Japan"
+  ],
+  "expected_slots": {
+   "circuit": {
+    "id": 22,
+    "name": "Suzuka Circuit"
+   }
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q19",
+  "session": "S13",
+  "turn": 1,
+  "question": "Who has won the most races at Hockenheim?",
+  "question_used": "Who has won the most races at Hockenheim?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "race_facts",
+  "intent": "race_facts",
+  "intent_method": "rule-based",
+  "expected_template": "circuit_winners",
+  "template": "circuit_winners",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": {
+    "id": 10,
+    "name": "Hockenheimring"
+   },
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [
+   {
+    "circuit": "Hockenheimring",
+    "driver": "Michael Schumacher",
+    "wins": 4,
+    "winning_seasons": [
+     1995,
+     2002,
+     2004,
+     2006
+    ]
+   },
+   {
+    "circuit": "Hockenheimring",
+    "driver": "Ayrton Senna",
+    "wins": 3,
+    "winning_seasons": [
+     1988,
+     1989,
+     1990
+    ]
+   },
+   {
+    "circuit": "Hockenheimring",
+    "driver": "Fernando Alonso",
+    "wins": 3,
+    "winning_seasons": [
+     2005,
+     2010,
+     2012
+    ]
+   },
+   {
+    "circuit": "Hockenheimring",
+    "driver": "Lewis Hamilton",
+    "wins": 3,
+    "winning_seasons": [
+     2008,
+     2016,
+     2018
+    ]
+   },
+   {
+    "circuit": "Hockenheimring",
+    "driver": "Nelson Piquet",
+    "wins": 3,
+    "winning_seasons": [
+     1981,
+     1986,
+     1987
+    ]
+   }
+  ],
+  "scope": "Wins = classified position 1 in a World Championship race held at this circuit.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "circuit": "Hockenheimring",
+    "driver": "Michael Schumacher",
+    "wins": 4,
+    "winning_seasons": [
+     1995,
+     2002,
+     2004,
+     2006
+    ]
+   },
+   {
+    "circuit": "Hockenheimring",
+    "driver": "Ayrton Senna",
+    "wins": 3,
+    "winning_seasons": [
+     1988,
+     1989,
+     1990
+    ]
+   },
+   {
+    "circuit": "Hockenheimring",
+    "driver": "Fernando Alonso",
+    "wins": 3,
+    "winning_seasons": [
+     2005,
+     2010,
+     2012
+    ]
+   },
+   {
+    "circuit": "Hockenheimring",
+    "driver": "Lewis Hamilton",
+    "wins": 3,
+    "winning_seasons": [
+     2008,
+     2016,
+     2018
+    ]
+   },
+   {
+    "circuit": "Hockenheimring",
+    "driver": "Nelson Piquet",
+    "wins": 3,
+    "winning_seasons": [
+     1981,
+     1986,
+     1987
+    ]
+   }
+  ],
+  "gold_facts": [
+   "Michael Schumacher",
+   4
+  ],
+  "expected_slots": {
+   "circuit": {
+    "id": 10,
+    "name": "Hockenheimring"
+   }
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q20",
+  "session": "S14",
+  "turn": 1,
+  "question": "Who was on the podium at the 2021 Abu Dhabi Grand Prix?",
+  "question_used": "Who was on the podium at the 2021 Abu Dhabi Grand Prix?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "race_facts",
+  "intent": "race_facts",
+  "intent_method": "rule-based",
+  "expected_template": "race_podium",
+  "template": "race_podium",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": "Abu Dhabi Grand Prix",
+   "year_from": 2021,
+   "year_to": 2021
+  },
+  "rows": [
+   {
+    "race": "Abu Dhabi Grand Prix",
+    "season": 2021,
+    "date": "2021-12-12",
+    "circuit": "Yas Marina Circuit",
+    "position": 1,
+    "driver": "Max Verstappen",
+    "constructor": "Red Bull",
+    "grid": 1,
+    "race_time": "1:30:17.345",
+    "points": 26.0
+   },
+   {
+    "race": "Abu Dhabi Grand Prix",
+    "season": 2021,
+    "date": "2021-12-12",
+    "circuit": "Yas Marina Circuit",
+    "position": 2,
+    "driver": "Lewis Hamilton",
+    "constructor": "Mercedes",
+    "grid": 2,
+    "race_time": "+2.256",
+    "points": 18.0
+   },
+   {
+    "race": "Abu Dhabi Grand Prix",
+    "season": 2021,
+    "date": "2021-12-12",
+    "circuit": "Yas Marina Circuit",
+    "position": 3,
+    "driver": "Carlos Sainz",
+    "constructor": "Ferrari",
+    "grid": 5,
+    "race_time": "+5.173",
+    "points": 15.0
+   }
+  ],
+  "scope": "Podium = the first three in the official classification (positionOrder 1-3) of that race.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "race": "Abu Dhabi Grand Prix",
+    "season": 2021,
+    "date": "2021-12-12",
+    "circuit": "Yas Marina Circuit",
+    "position": 1,
+    "driver": "Max Verstappen",
+    "constructor": "Red Bull",
+    "grid": 1,
+    "race_time": "1:30:17.345",
+    "points": 26.0
+   },
+   {
+    "race": "Abu Dhabi Grand Prix",
+    "season": 2021,
+    "date": "2021-12-12",
+    "circuit": "Yas Marina Circuit",
+    "position": 2,
+    "driver": "Lewis Hamilton",
+    "constructor": "Mercedes",
+    "grid": 2,
+    "race_time": "+2.256",
+    "points": 18.0
+   },
+   {
+    "race": "Abu Dhabi Grand Prix",
+    "season": 2021,
+    "date": "2021-12-12",
+    "circuit": "Yas Marina Circuit",
+    "position": 3,
+    "driver": "Carlos Sainz",
+    "constructor": "Ferrari",
+    "grid": 5,
+    "race_time": "+5.173",
+    "points": 15.0
+   }
+  ],
+  "gold_facts": [
+   "Max Verstappen",
+   "Lewis Hamilton",
+   "Carlos Sainz"
+  ],
+  "expected_slots": {
+   "gp_name": "Abu Dhabi Grand Prix",
+   "year_from": 2021,
+   "year_to": 2021
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q21",
+  "session": "S15",
+  "turn": 1,
+  "question": "Who won the race?",
+  "question_used": "Who won the race?",
+  "expected_kind": "clarify",
+  "kind": "clarify",
+  "expected_intent": "race_facts",
+  "intent": "race_facts",
+  "intent_method": "rule-based",
+  "expected_template": "race_podium",
+  "template": "race_podium",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [],
+  "scope": null,
+  "message": "Which race do you mean? Please name the Grand Prix (or circuit) and the season, e.g. \"the 2021 Monaco Grand Prix\".",
+  "tags": [
+   "missing slot -> ask"
+  ],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {},
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "template_ok": true,
+  "entity_diff": {},
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q22",
+  "session": "S15",
+  "turn": 2,
+  "question": "The 2021 Monaco Grand Prix",
+  "question_used": "The 2021 Monaco Grand Prix",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "race_facts",
+  "intent": "race_facts",
+  "intent_method": "follow-up: intent kept from the previous turn",
+  "expected_template": "race_podium",
+  "template": "race_podium",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": "Monaco Grand Prix",
+   "year_from": 2021,
+   "year_to": 2021
+  },
+  "rows": [
+   {
+    "race": "Monaco Grand Prix",
+    "season": 2021,
+    "date": "2021-05-23",
+    "circuit": "Circuit de Monaco",
+    "position": 1,
+    "driver": "Max Verstappen",
+    "constructor": "Red Bull",
+    "grid": 2,
+    "race_time": "1:38:56.820",
+    "points": 25.0
+   },
+   {
+    "race": "Monaco Grand Prix",
+    "season": 2021,
+    "date": "2021-05-23",
+    "circuit": "Circuit de Monaco",
+    "position": 2,
+    "driver": "Carlos Sainz",
+    "constructor": "Ferrari",
+    "grid": 4,
+    "race_time": "+8.968",
+    "points": 18.0
+   },
+   {
+    "race": "Monaco Grand Prix",
+    "season": 2021,
+    "date": "2021-05-23",
+    "circuit": "Circuit de Monaco",
+    "position": 3,
+    "driver": "Lando Norris",
+    "constructor": "McLaren",
+    "grid": 5,
+    "race_time": "+19.427",
+    "points": 15.0
+   }
+  ],
+  "scope": "Podium = the first three in the official classification (positionOrder 1-3) of that race.",
+  "message": null,
+  "tags": [
+   "follow-up fills the missing slot"
+  ],
+  "gold_rows": [
+   {
+    "race": "Monaco Grand Prix",
+    "season": 2021,
+    "date": "2021-05-23",
+    "circuit": "Circuit de Monaco",
+    "position": 1,
+    "driver": "Max Verstappen",
+    "constructor": "Red Bull",
+    "grid": 2,
+    "race_time": "1:38:56.820",
+    "points": 25.0
+   },
+   {
+    "race": "Monaco Grand Prix",
+    "season": 2021,
+    "date": "2021-05-23",
+    "circuit": "Circuit de Monaco",
+    "position": 2,
+    "driver": "Carlos Sainz",
+    "constructor": "Ferrari",
+    "grid": 4,
+    "race_time": "+8.968",
+    "points": 18.0
+   },
+   {
+    "race": "Monaco Grand Prix",
+    "season": 2021,
+    "date": "2021-05-23",
+    "circuit": "Circuit de Monaco",
+    "position": 3,
+    "driver": "Lando Norris",
+    "constructor": "McLaren",
+    "grid": 5,
+    "race_time": "+19.427",
+    "points": 15.0
+   }
+  ],
+  "gold_facts": [
+   "Max Verstappen"
+  ],
+  "expected_slots": {
+   "gp_name": "Monaco Grand Prix",
+   "year_from": 2021,
+   "year_to": 2021
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q23",
+  "session": "S16",
+  "turn": 1,
+  "question": "Which driver started from pole at the 2018 Mexican Grand Prix?",
+  "question_used": "Which driver started from pole at the 2018 Mexican Grand Prix?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "qualifying_grid",
+  "intent": "qualifying_grid",
+  "intent_method": "rule-based",
+  "expected_template": "race_qualifying",
+  "template": "race_qualifying",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": "Mexican Grand Prix",
+   "year_from": 2018,
+   "year_to": 2018
+  },
+  "rows": [
+   {
+    "race": "Mexican Grand Prix",
+    "season": 2018,
+    "round": 19,
+    "qualifying_position": 1,
+    "driver": "Daniel Ricciardo",
+    "constructor": "Red Bull",
+    "q1": "1:15.866",
+    "q2": "1:15.845",
+    "q3": "1:14.759"
+   },
+   {
+    "race": "Mexican Grand Prix",
+    "season": 2018,
+    "round": 19,
+    "qualifying_position": 2,
+    "driver": "Max Verstappen",
+    "constructor": "Red Bull",
+    "q1": "1:15.756",
+    "q2": "1:15.640",
+    "q3": "1:14.785"
+   },
+   {
+    "race": "Mexican Grand Prix",
+    "season": 2018,
+    "round": 19,
+    "qualifying_position": 3,
+    "driver": "Lewis Hamilton",
+    "constructor": "Mercedes",
+    "q1": "1:15.673",
+    "q2": "1:15.644",
+    "q3": "1:14.894"
+   }
+  ],
+  "scope": "Qualifying classification of that race (qualifying position 1 = pole).",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "race": "Mexican Grand Prix",
+    "season": 2018,
+    "round": 19,
+    "qualifying_position": 1,
+    "driver": "Daniel Ricciardo",
+    "constructor": "Red Bull",
+    "q1": "1:15.866",
+    "q2": "1:15.845",
+    "q3": "1:14.759"
+   },
+   {
+    "race": "Mexican Grand Prix",
+    "season": 2018,
+    "round": 19,
+    "qualifying_position": 2,
+    "driver": "Max Verstappen",
+    "constructor": "Red Bull",
+    "q1": "1:15.756",
+    "q2": "1:15.640",
+    "q3": "1:14.785"
+   },
+   {
+    "race": "Mexican Grand Prix",
+    "season": 2018,
+    "round": 19,
+    "qualifying_position": 3,
+    "driver": "Lewis Hamilton",
+    "constructor": "Mercedes",
+    "q1": "1:15.673",
+    "q2": "1:15.644",
+    "q3": "1:14.894"
+   }
+  ],
+  "gold_facts": [
+   "Daniel Ricciardo"
+  ],
+  "expected_slots": {
+   "gp_name": "Mexican Grand Prix",
+   "year_from": 2018,
+   "year_to": 2018
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q24",
+  "session": "S17",
+  "turn": 1,
+  "question": "How many pole positions did Hamilton get in 2019?",
+  "question_used": "How many pole positions did Hamilton get in 2019?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "qualifying_grid",
+  "intent": "qualifying_grid",
+  "intent_method": "rule-based",
+  "expected_template": "driver_qualifying",
+  "template": "driver_qualifying",
+  "slots": {
+   "driver": {
+    "id": 1,
+    "name": "Lewis Hamilton"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "rows": [
+   {
+    "driver": "Lewis Hamilton",
+    "qualifying_sessions": 21,
+    "pole_positions": 5,
+    "front_row_qualifying": 14,
+    "q3_appearances": 21,
+    "avg_qualifying_position": 2.29,
+    "best_qualifying_position": 1,
+    "first_season_in_filter": 2019,
+    "last_season_in_filter": 2019
+   }
+  ],
+  "scope": "From the Qualifying nodes (qualifying data exist from 1994 and are complete only from 2003; the Q3 session exists from 2006). Pole = qualifying position 1.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver": "Lewis Hamilton",
+    "qualifying_sessions": 21,
+    "pole_positions": 5,
+    "front_row_qualifying": 14,
+    "q3_appearances": 21,
+    "avg_qualifying_position": 2.29,
+    "best_qualifying_position": 1,
+    "first_season_in_filter": 2019,
+    "last_season_in_filter": 2019
+   }
+  ],
+  "gold_facts": [
+   5
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 1,
+    "name": "Lewis Hamilton"
+   },
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q25",
+  "session": "S18",
+  "turn": 1,
+  "question": "Who had the most poles in 2023?",
+  "question_used": "Who had the most poles in 2023?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "qualifying_grid",
+  "intent": "qualifying_grid",
+  "intent_method": "rule-based",
+  "expected_template": "season_poles",
+  "template": "season_poles",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2023,
+   "year_to": 2023
+  },
+  "rows": [
+   {
+    "driver": "Max Verstappen",
+    "pole_positions": 13,
+    "first_season": 2023,
+    "last_season": 2023
+   },
+   {
+    "driver": "Charles Leclerc",
+    "pole_positions": 4,
+    "first_season": 2023,
+    "last_season": 2023
+   },
+   {
+    "driver": "Carlos Sainz",
+    "pole_positions": 2,
+    "first_season": 2023,
+    "last_season": 2023
+   },
+   {
+    "driver": "Sergio Pérez",
+    "pole_positions": 2,
+    "first_season": 2023,
+    "last_season": 2023
+   },
+   {
+    "driver": "Lewis Hamilton",
+    "pole_positions": 1,
+    "first_season": 2023,
+    "last_season": 2023
+   }
+  ],
+  "scope": "Pole = qualifying position 1 in the Qualifying nodes (complete from 2003).",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver": "Max Verstappen",
+    "pole_positions": 13,
+    "first_season": 2023,
+    "last_season": 2023
+   },
+   {
+    "driver": "Charles Leclerc",
+    "pole_positions": 4,
+    "first_season": 2023,
+    "last_season": 2023
+   },
+   {
+    "driver": "Carlos Sainz",
+    "pole_positions": 2,
+    "first_season": 2023,
+    "last_season": 2023
+   },
+   {
+    "driver": "Sergio Pérez",
+    "pole_positions": 2,
+    "first_season": 2023,
+    "last_season": 2023
+   },
+   {
+    "driver": "Lewis Hamilton",
+    "pole_positions": 1,
+    "first_season": 2023,
+    "last_season": 2023
+   }
+  ],
+  "gold_facts": [
+   "Max Verstappen",
+   13
+  ],
+  "expected_slots": {
+   "year_from": 2023,
+   "year_to": 2023
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q26",
+  "session": "S19",
+  "turn": 1,
+  "question": "Which driver gained the most places from the grid at the 2023 Miami Grand Prix?",
+  "question_used": "Which driver gained the most places from the grid at the 2023 Miami Grand Prix?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "qualifying_grid",
+  "intent": "qualifying_grid",
+  "intent_method": "rule-based",
+  "expected_template": "grid_gains",
+  "template": "grid_gains",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": "Miami Grand Prix",
+   "year_from": 2023,
+   "year_to": 2023
+  },
+  "rows": [
+   {
+    "race": "Miami Grand Prix",
+    "season": 2023,
+    "driver": "Max Verstappen",
+    "constructor": "Red Bull",
+    "grid": 9,
+    "finish_position": 1,
+    "places_gained": 8
+   },
+   {
+    "race": "Miami Grand Prix",
+    "season": 2023,
+    "driver": "Lewis Hamilton",
+    "constructor": "Mercedes",
+    "grid": 13,
+    "finish_position": 6,
+    "places_gained": 7
+   },
+   {
+    "race": "Miami Grand Prix",
+    "season": 2023,
+    "driver": "Yuki Tsunoda",
+    "constructor": "AlphaTauri",
+    "grid": 17,
+    "finish_position": 11,
+    "places_gained": 6
+   },
+   {
+    "race": "Miami Grand Prix",
+    "season": 2023,
+    "driver": "Lance Stroll",
+    "constructor": "Aston Martin",
+    "grid": 18,
+    "finish_position": 12,
+    "places_gained": 6
+   },
+   {
+    "race": "Miami Grand Prix",
+    "season": 2023,
+    "driver": "George Russell",
+    "constructor": "Mercedes",
+    "grid": 6,
+    "finish_position": 4,
+    "places_gained": 2
+   }
+  ],
+  "scope": "Places gained = grid position - official finishing position (positionOrder). Pit-lane starters (grid 0) are left out because they have no grid slot.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "race": "Miami Grand Prix",
+    "season": 2023,
+    "driver": "Max Verstappen",
+    "constructor": "Red Bull",
+    "grid": 9,
+    "finish_position": 1,
+    "places_gained": 8
+   },
+   {
+    "race": "Miami Grand Prix",
+    "season": 2023,
+    "driver": "Lewis Hamilton",
+    "constructor": "Mercedes",
+    "grid": 13,
+    "finish_position": 6,
+    "places_gained": 7
+   },
+   {
+    "race": "Miami Grand Prix",
+    "season": 2023,
+    "driver": "Yuki Tsunoda",
+    "constructor": "AlphaTauri",
+    "grid": 17,
+    "finish_position": 11,
+    "places_gained": 6
+   },
+   {
+    "race": "Miami Grand Prix",
+    "season": 2023,
+    "driver": "Lance Stroll",
+    "constructor": "Aston Martin",
+    "grid": 18,
+    "finish_position": 12,
+    "places_gained": 6
+   },
+   {
+    "race": "Miami Grand Prix",
+    "season": 2023,
+    "driver": "George Russell",
+    "constructor": "Mercedes",
+    "grid": 6,
+    "finish_position": 4,
+    "places_gained": 2
+   }
+  ],
+  "gold_facts": [
+   "Max Verstappen",
+   8
+  ],
+  "expected_slots": {
+   "gp_name": "Miami Grand Prix",
+   "year_from": 2023,
+   "year_to": 2023
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q27",
+  "session": "S20",
+  "turn": 1,
+  "question": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+  "question_used": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "pit_stops",
+  "intent": "pit_stops",
+  "intent_method": "rule-based",
+  "expected_template": "race_fastest_pitstops",
+  "template": "race_fastest_pitstops",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": "Qatar Grand Prix",
+   "year_from": 2023,
+   "year_to": 2023
+  },
+  "rows": [
+   {
+    "race": "Qatar Grand Prix",
+    "season": 2023,
+    "driver": "Oscar Piastri",
+    "lap": 43,
+    "stop_number": 3,
+    "duration_seconds": 27.489
+   },
+   {
+    "race": "Qatar Grand Prix",
+    "season": 2023,
+    "driver": "Charles Leclerc",
+    "lap": 43,
+    "stop_number": 3,
+    "duration_seconds": 27.513
+   },
+   {
+    "race": "Qatar Grand Prix",
+    "season": 2023,
+    "driver": "Yuki Tsunoda",
+    "lap": 22,
+    "stop_number": 2,
+    "duration_seconds": 27.596
+   },
+   {
+    "race": "Qatar Grand Prix",
+    "season": 2023,
+    "driver": "Lando Norris",
+    "lap": 27,
+    "stop_number": 2,
+    "duration_seconds": 27.611
+   },
+   {
+    "race": "Qatar Grand Prix",
+    "season": 2023,
+    "driver": "Lando Norris",
+    "lap": 44,
+    "stop_number": 3,
+    "duration_seconds": 27.677
+   }
+  ],
+  "scope": "Pit-stop duration is the pit-lane time stored in the graph (entry to exit, in seconds), not the stationary time. Pit-stop data exist from 2011.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "race": "Qatar Grand Prix",
+    "season": 2023,
+    "driver": "Oscar Piastri",
+    "lap": 43,
+    "stop_number": 3,
+    "duration_seconds": 27.489
+   },
+   {
+    "race": "Qatar Grand Prix",
+    "season": 2023,
+    "driver": "Charles Leclerc",
+    "lap": 43,
+    "stop_number": 3,
+    "duration_seconds": 27.513
+   },
+   {
+    "race": "Qatar Grand Prix",
+    "season": 2023,
+    "driver": "Yuki Tsunoda",
+    "lap": 22,
+    "stop_number": 2,
+    "duration_seconds": 27.596
+   },
+   {
+    "race": "Qatar Grand Prix",
+    "season": 2023,
+    "driver": "Lando Norris",
+    "lap": 27,
+    "stop_number": 2,
+    "duration_seconds": 27.611
+   },
+   {
+    "race": "Qatar Grand Prix",
+    "season": 2023,
+    "driver": "Lando Norris",
+    "lap": 44,
+    "stop_number": 3,
+    "duration_seconds": 27.677
+   }
+  ],
+  "gold_facts": [
+   "Oscar Piastri",
+   27.489
+  ],
+  "expected_slots": {
+   "gp_name": "Qatar Grand Prix",
+   "year_from": 2023,
+   "year_to": 2023
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q28",
+  "session": "S21",
+  "turn": 1,
+  "question": "How many stops did Leclerc make on average per race in 2022?",
+  "question_used": "How many stops did Leclerc make on average per race in 2022?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "pit_stops",
+  "intent": "pit_stops",
+  "intent_method": "rule-based",
+  "expected_template": "driver_pitstops",
+  "template": "driver_pitstops",
+  "slots": {
+   "driver": {
+    "id": 844,
+    "name": "Charles Leclerc"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2022,
+   "year_to": 2022
+  },
+  "rows": [
+   {
+    "driver": "Charles Leclerc",
+    "races_with_stops": 21,
+    "total_stops": 43,
+    "avg_stops_per_race": 2.05,
+    "avg_duration_seconds": 23.881,
+    "fastest_stop_seconds": 14.008,
+    "first_season_in_filter": 2022,
+    "last_season_in_filter": 2022
+   }
+  ],
+  "scope": "Pit-lane times stored in the graph (from 2011). Stops longer than 60 s (red flags, repairs) are left out of the average duration only.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver": "Charles Leclerc",
+    "races_with_stops": 21,
+    "total_stops": 43,
+    "avg_stops_per_race": 2.05,
+    "avg_duration_seconds": 23.881,
+    "fastest_stop_seconds": 14.008,
+    "first_season_in_filter": 2022,
+    "last_season_in_filter": 2022
+   }
+  ],
+  "gold_facts": [
+   2.05
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 844,
+    "name": "Charles Leclerc"
+   },
+   "year_from": 2022,
+   "year_to": 2022
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q29",
+  "session": "S22",
+  "turn": 1,
+  "question": "Which team had the quickest pit stops in 2021?",
+  "question_used": "Which team had the quickest pit stops in 2021?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "pit_stops",
+  "intent": "pit_stops",
+  "intent_method": "rule-based",
+  "expected_template": "season_team_pitstops",
+  "template": "season_team_pitstops",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2021,
+   "year_to": 2021
+  },
+  "rows": [
+   {
+    "constructor": "Red Bull",
+    "stops": 78,
+    "avg_pit_lane_seconds": 23.978,
+    "fastest_seconds": 15.277
+   },
+   {
+    "constructor": "Mercedes",
+    "stops": 75,
+    "avg_pit_lane_seconds": 24.118,
+    "fastest_seconds": 15.432
+   },
+   {
+    "constructor": "Ferrari",
+    "stops": 63,
+    "avg_pit_lane_seconds": 24.302,
+    "fastest_seconds": 15.092
+   },
+   {
+    "constructor": "McLaren",
+    "stops": 66,
+    "avg_pit_lane_seconds": 24.527,
+    "fastest_seconds": 14.994
+   },
+   {
+    "constructor": "Williams",
+    "stops": 67,
+    "avg_pit_lane_seconds": 24.937,
+    "fastest_seconds": 18.153
+   },
+   {
+    "constructor": "Aston Martin",
+    "stops": 67,
+    "avg_pit_lane_seconds": 25.206,
+    "fastest_seconds": 14.945
+   },
+   {
+    "constructor": "Alfa Romeo",
+    "stops": 69,
+    "avg_pit_lane_seconds": 25.434,
+    "fastest_seconds": 14.881
+   },
+   {
+    "constructor": "AlphaTauri",
+    "stops": 69,
+    "avg_pit_lane_seconds": 25.66,
+    "fastest_seconds": 14.943
+   },
+   {
+    "constructor": "Alpine F1 Team",
+    "stops": 63,
+    "avg_pit_lane_seconds": 26.005,
+    "fastest_seconds": 15.432
+   },
+   {
+    "constructor": "Haas F1 Team",
+    "stops": 71,
+    "avg_pit_lane_seconds": 26.123,
+    "fastest_seconds": 15.054
+   }
+  ],
+  "scope": "A stop belongs to the constructor the driver raced for in that race. Stops of 60 s or more (red flags, repairs) are excluded. Pit-lane time, not stationary time.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "constructor": "Red Bull",
+    "stops": 78,
+    "avg_pit_lane_seconds": 23.978,
+    "fastest_seconds": 15.277
+   },
+   {
+    "constructor": "Mercedes",
+    "stops": 75,
+    "avg_pit_lane_seconds": 24.118,
+    "fastest_seconds": 15.432
+   },
+   {
+    "constructor": "Ferrari",
+    "stops": 63,
+    "avg_pit_lane_seconds": 24.302,
+    "fastest_seconds": 15.092
+   },
+   {
+    "constructor": "McLaren",
+    "stops": 66,
+    "avg_pit_lane_seconds": 24.527,
+    "fastest_seconds": 14.994
+   },
+   {
+    "constructor": "Williams",
+    "stops": 67,
+    "avg_pit_lane_seconds": 24.937,
+    "fastest_seconds": 18.153
+   },
+   {
+    "constructor": "Aston Martin",
+    "stops": 67,
+    "avg_pit_lane_seconds": 25.206,
+    "fastest_seconds": 14.945
+   },
+   {
+    "constructor": "Alfa Romeo",
+    "stops": 69,
+    "avg_pit_lane_seconds": 25.434,
+    "fastest_seconds": 14.881
+   },
+   {
+    "constructor": "AlphaTauri",
+    "stops": 69,
+    "avg_pit_lane_seconds": 25.66,
+    "fastest_seconds": 14.943
+   },
+   {
+    "constructor": "Alpine F1 Team",
+    "stops": 63,
+    "avg_pit_lane_seconds": 26.005,
+    "fastest_seconds": 15.432
+   },
+   {
+    "constructor": "Haas F1 Team",
+    "stops": 71,
+    "avg_pit_lane_seconds": 26.123,
+    "fastest_seconds": 15.054
+   }
+  ],
+  "gold_facts": [
+   "Red Bull"
+  ],
+  "expected_slots": {
+   "year_from": 2021,
+   "year_to": 2021
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q30",
+  "session": "S23",
+  "turn": 1,
+  "question": "Average number of stops per driver at the 2019 Monaco Grand Prix",
+  "question_used": "Average number of stops per driver at the 2019 Monaco Grand Prix",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "pit_stops",
+  "intent": "pit_stops",
+  "intent_method": "rule-based",
+  "expected_template": "race_pitstop_summary",
+  "template": "race_pitstop_summary",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": "Monaco Grand Prix",
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "rows": [
+   {
+    "race": "Monaco Grand Prix",
+    "season": 2019,
+    "drivers_who_stopped": 20,
+    "total_stops": 23,
+    "avg_stops_per_driver": 1.15,
+    "most_stops_drivers": [
+     "Pierre Gasly",
+     "Valtteri Bottas",
+     "Charles Leclerc"
+    ],
+    "most_stops": 2
+   }
+  ],
+  "scope": "Counts the pit stops stored for that race (data exist from 2011); drivers with no stop are not counted in the average.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "race": "Monaco Grand Prix",
+    "season": 2019,
+    "drivers_who_stopped": 20,
+    "total_stops": 23,
+    "avg_stops_per_driver": 1.15,
+    "most_stops_drivers": [
+     "Pierre Gasly",
+     "Valtteri Bottas",
+     "Charles Leclerc"
+    ],
+    "most_stops": 2
+   }
+  ],
+  "gold_facts": [
+   1.15
+  ],
+  "expected_slots": {
+   "gp_name": "Monaco Grand Prix",
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q31",
+  "session": "S24",
+  "turn": 1,
+  "question": "How many pit stops did Lewis Hamilton make in 2005?",
+  "question_used": "How many pit stops did Lewis Hamilton make in 2005?",
+  "expected_kind": "empty",
+  "kind": "empty",
+  "expected_intent": "pit_stops",
+  "intent": "pit_stops",
+  "intent_method": "rule-based",
+  "expected_template": "driver_pitstops",
+  "template": "driver_pitstops",
+  "slots": {
+   "driver": {
+    "id": 1,
+    "name": "Lewis Hamilton"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2005,
+   "year_to": 2005
+  },
+  "rows": [],
+  "scope": "Pit-lane times stored in the graph (from 2011). Stops longer than 60 s (red flags, repairs) are left out of the average duration only.",
+  "message": "I found no matching records in the knowledge graph for that (driver=Lewis Hamilton, year_from=2005, year_to=2005). Scope of this lookup: Pit-lane times stored in the graph (from 2011). Stops longer than 60 s (red flags, repairs) are left out of the average duration only. The knowledge graph covers World Championship seasons 1950-2024 (the Milestone 2 CSVs).",
+  "tags": [
+   "empty result: no pit-stop data before 2011 (and no starts in 2005)"
+  ],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {
+   "driver": {
+    "id": 1,
+    "name": "Lewis Hamilton"
+   },
+   "year_from": 2005,
+   "year_to": 2005
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q32",
+  "session": "S25",
+  "turn": 1,
+  "question": "What was the fastest pit stop at the 2005 Monaco Grand Prix?",
+  "question_used": "What was the fastest pit stop at the 2005 Monaco Grand Prix?",
+  "expected_kind": "empty",
+  "kind": "empty",
+  "expected_intent": "pit_stops",
+  "intent": "pit_stops",
+  "intent_method": "rule-based",
+  "expected_template": "race_fastest_pitstops",
+  "template": "race_fastest_pitstops",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": "Monaco Grand Prix",
+   "year_from": 2005,
+   "year_to": 2005
+  },
+  "rows": [],
+  "scope": "Pit-stop duration is the pit-lane time stored in the graph (entry to exit, in seconds), not the stationary time. Pit-stop data exist from 2011.",
+  "message": "I found no matching records in the knowledge graph for that (gp_name=Monaco Grand Prix, year_from=2005, year_to=2005). Scope of this lookup: Pit-stop duration is the pit-lane time stored in the graph (entry to exit, in seconds), not the stationary time. Pit-stop data exist from 2011. The knowledge graph covers World Championship seasons 1950-2024 (the Milestone 2 CSVs).",
+  "tags": [
+   "empty result: no pit-stop data before 2011"
+  ],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {
+   "gp_name": "Monaco Grand Prix",
+   "year_from": 2005,
+   "year_to": 2005
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q33",
+  "session": "S26",
+  "turn": 1,
+  "question": "Who scored the most points in 2012?",
+  "question_used": "Who scored the most points in 2012?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "season_history",
+  "intent": "season_history",
+  "intent_method": "rule-based",
+  "expected_template": "season_driver_standings",
+  "template": "season_driver_standings",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2012,
+   "year_to": 2012
+  },
+  "rows": [
+   {
+    "driver": "Sebastian Vettel",
+    "points": 281.0,
+    "wins": 5,
+    "podiums": 10
+   },
+   {
+    "driver": "Fernando Alonso",
+    "points": 278.0,
+    "wins": 3,
+    "podiums": 13
+   },
+   {
+    "driver": "Kimi Räikkönen",
+    "points": 207.0,
+    "wins": 1,
+    "podiums": 7
+   },
+   {
+    "driver": "Lewis Hamilton",
+    "points": 190.0,
+    "wins": 4,
+    "podiums": 7
+   },
+   {
+    "driver": "Jenson Button",
+    "points": 188.0,
+    "wins": 3,
+    "podiums": 6
+   }
+  ],
+  "scope": "Points are summed from race results only: sprint points are not in the graph, so totals can be lower than the official championship (sprints exist from 2021). Seasons with dropped-score rules (before 1991) may also differ from the official table.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver": "Sebastian Vettel",
+    "points": 281.0,
+    "wins": 5,
+    "podiums": 10
+   },
+   {
+    "driver": "Fernando Alonso",
+    "points": 278.0,
+    "wins": 3,
+    "podiums": 13
+   },
+   {
+    "driver": "Kimi Räikkönen",
+    "points": 207.0,
+    "wins": 1,
+    "podiums": 7
+   },
+   {
+    "driver": "Lewis Hamilton",
+    "points": 190.0,
+    "wins": 4,
+    "podiums": 7
+   },
+   {
+    "driver": "Jenson Button",
+    "points": 188.0,
+    "wins": 3,
+    "podiums": 6
+   }
+  ],
+  "gold_facts": [
+   "Sebastian Vettel",
+   281.0
+  ],
+  "expected_slots": {
+   "year_from": 2012,
+   "year_to": 2012
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q34",
+  "session": "S27",
+  "turn": 1,
+  "question": "Which constructor scored the most points in 2010?",
+  "question_used": "Which constructor scored the most points in 2010?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "season_history",
+  "intent": "season_history",
+  "intent_method": "rule-based",
+  "expected_template": "season_constructor_standings",
+  "template": "season_constructor_standings",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2010,
+   "year_to": 2010
+  },
+  "rows": [
+   {
+    "constructor": "Red Bull",
+    "points": 498.0,
+    "wins": 9
+   },
+   {
+    "constructor": "McLaren",
+    "points": 454.0,
+    "wins": 5
+   },
+   {
+    "constructor": "Ferrari",
+    "points": 396.0,
+    "wins": 5
+   },
+   {
+    "constructor": "Mercedes",
+    "points": 214.0,
+    "wins": 0
+   },
+   {
+    "constructor": "Renault",
+    "points": 163.0,
+    "wins": 0
+   }
+  ],
+  "scope": "Points summed from race results only (no sprint points, no championship penalties such as McLaren 2007), so they can differ from the official constructors' table.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "constructor": "Red Bull",
+    "points": 498.0,
+    "wins": 9
+   },
+   {
+    "constructor": "McLaren",
+    "points": 454.0,
+    "wins": 5
+   },
+   {
+    "constructor": "Ferrari",
+    "points": 396.0,
+    "wins": 5
+   },
+   {
+    "constructor": "Mercedes",
+    "points": 214.0,
+    "wins": 0
+   },
+   {
+    "constructor": "Renault",
+    "points": 163.0,
+    "wins": 0
+   }
+  ],
+  "gold_facts": [
+   "Red Bull",
+   498.0
+  ],
+  "expected_slots": {
+   "year_from": 2010,
+   "year_to": 2010
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q35",
+  "session": "S28",
+  "turn": 1,
+  "question": "Which drivers changed teams between 2020 and 2021?",
+  "question_used": "Which drivers changed teams between 2020 and 2021?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "season_history",
+  "intent": "season_history",
+  "intent_method": "rule-based",
+  "expected_template": "team_changes",
+  "template": "team_changes",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2020,
+   "year_to": 2021
+  },
+  "rows": [
+   {
+    "driver": "Carlos Sainz",
+    "from_team": "McLaren",
+    "to_team": "Ferrari"
+   },
+   {
+    "driver": "Daniel Ricciardo",
+    "from_team": "Renault",
+    "to_team": "McLaren"
+   },
+   {
+    "driver": "Esteban Ocon",
+    "from_team": "Renault",
+    "to_team": "Alpine F1 Team"
+   },
+   {
+    "driver": "Lance Stroll",
+    "from_team": "Racing Point",
+    "to_team": "Aston Martin"
+   },
+   {
+    "driver": "Sebastian Vettel",
+    "from_team": "Ferrari",
+    "to_team": "Aston Martin"
+   },
+   {
+    "driver": "Sergio Pérez",
+    "from_team": "Racing Point",
+    "to_team": "Red Bull"
+   }
+  ],
+  "scope": "A driver's team in a season = the constructor he drove most races for (ties broken by constructor id), as in Milestone 2 query 5. Only drivers who raced in both seasons are compared.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver": "Carlos Sainz",
+    "from_team": "McLaren",
+    "to_team": "Ferrari"
+   },
+   {
+    "driver": "Daniel Ricciardo",
+    "from_team": "Renault",
+    "to_team": "McLaren"
+   },
+   {
+    "driver": "Esteban Ocon",
+    "from_team": "Renault",
+    "to_team": "Alpine F1 Team"
+   },
+   {
+    "driver": "Lance Stroll",
+    "from_team": "Racing Point",
+    "to_team": "Aston Martin"
+   },
+   {
+    "driver": "Sebastian Vettel",
+    "from_team": "Ferrari",
+    "to_team": "Aston Martin"
+   },
+   {
+    "driver": "Sergio Pérez",
+    "from_team": "Racing Point",
+    "to_team": "Red Bull"
+   }
+  ],
+  "gold_facts": [
+   "Carlos Sainz",
+   "Daniel Ricciardo",
+   "Esteban Ocon",
+   "Lance Stroll",
+   "Sebastian Vettel",
+   "Sergio Pérez"
+  ],
+  "expected_slots": {
+   "year_from": 2020,
+   "year_to": 2021
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q36",
+  "session": "S29",
+  "turn": 1,
+  "question": "How many races were held in 2016?",
+  "question_used": "How many races were held in 2016?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "season_history",
+  "intent": "season_history",
+  "intent_method": "rule-based",
+  "expected_template": "season_overview",
+  "template": "season_overview",
+  "slots": {
+   "driver": null,
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2016,
+   "year_to": 2016
+  },
+  "rows": [
+   {
+    "season": 2016,
+    "races": 21,
+    "drivers": 24,
+    "constructors": 11
+   }
+  ],
+  "scope": "Drivers and constructors with at least one result entry (including entries that did not qualify).",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "season": 2016,
+    "races": 21,
+    "drivers": 24,
+    "constructors": 11
+   }
+  ],
+  "gold_facts": [
+   21
+  ],
+  "expected_slots": {
+   "year_from": 2016,
+   "year_to": 2016
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q37",
+  "session": "S30",
+  "turn": 1,
+  "question": "What nationality is Max Verstappen?",
+  "question_used": "What nationality is Max Verstappen?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "driver_profile",
+  "intent": "driver_profile",
+  "intent_method": "rule-based",
+  "expected_template": "driver_bio",
+  "template": "driver_bio",
+  "slots": {
+   "driver": {
+    "id": 830,
+    "name": "Max Verstappen"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [
+   {
+    "driver": "Max Verstappen",
+    "nationality": "Dutch",
+    "date_of_birth": "1997-09-30",
+    "permanent_number": 33,
+    "code": "VER",
+    "age_today": 29,
+    "age_computed_on": "2026-11-28",
+    "first_season": 2015,
+    "last_season": 2024,
+    "race_entries": 209,
+    "teams": [
+     "Toro Rosso (2015-2016)",
+     "Red Bull (2016-2024)"
+    ]
+   }
+  ],
+  "scope": "Biographical fields stored on the Driver node plus the constructors of his race entries.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver": "Max Verstappen",
+    "nationality": "Dutch",
+    "date_of_birth": "1997-09-30",
+    "permanent_number": 33,
+    "code": "VER",
+    "age_today": 29,
+    "age_computed_on": "2026-11-27",
+    "first_season": 2015,
+    "last_season": 2024,
+    "race_entries": 209,
+    "teams": [
+     "Toro Rosso (2015-2016)",
+     "Red Bull (2016-2024)"
+    ]
+   }
+  ],
+  "gold_facts": [
+   "Dutch"
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 830,
+    "name": "Max Verstappen"
+   }
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q38",
+  "session": "S31",
+  "turn": 1,
+  "question": "When was Charles Leclerc born?",
+  "question_used": "When was Charles Leclerc born?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "driver_profile",
+  "intent": "driver_profile",
+  "intent_method": "rule-based",
+  "expected_template": "driver_bio",
+  "template": "driver_bio",
+  "slots": {
+   "driver": {
+    "id": 844,
+    "name": "Charles Leclerc"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [
+   {
+    "driver": "Charles Leclerc",
+    "nationality": "Monegasque",
+    "date_of_birth": "1997-10-16",
+    "permanent_number": 16,
+    "code": "LEC",
+    "age_today": 29,
+    "age_computed_on": "2026-11-28",
+    "first_season": 2018,
+    "last_season": 2024,
+    "race_entries": 149,
+    "teams": [
+     "Sauber (2018-2018)",
+     "Ferrari (2019-2024)"
+    ]
+   }
+  ],
+  "scope": "Biographical fields stored on the Driver node plus the constructors of his race entries.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver": "Charles Leclerc",
+    "nationality": "Monegasque",
+    "date_of_birth": "1997-10-16",
+    "permanent_number": 16,
+    "code": "LEC",
+    "age_today": 29,
+    "age_computed_on": "2026-11-27",
+    "first_season": 2018,
+    "last_season": 2024,
+    "race_entries": 149,
+    "teams": [
+     "Sauber (2018-2018)",
+     "Ferrari (2019-2024)"
+    ]
+   }
+  ],
+  "gold_facts": [
+   "1997-10-16"
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 844,
+    "name": "Charles Leclerc"
+   }
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q39",
+  "session": "S32",
+  "turn": 1,
+  "question": "Who were Ricciardo's team-mates in 2019?",
+  "question_used": "Who were Ricciardo's team-mates in 2019?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "driver_profile",
+  "intent": "driver_profile",
+  "intent_method": "rule-based",
+  "expected_template": "driver_teammates",
+  "template": "driver_teammates",
+  "slots": {
+   "driver": {
+    "id": 817,
+    "name": "Daniel Ricciardo"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "rows": [
+   {
+    "teammate": "Nico Hülkenberg",
+    "constructor": "Renault",
+    "shared_races": 21,
+    "first_season": 2019,
+    "last_season": 2019
+   }
+  ],
+  "scope": "Team-mate = another driver entered by the same constructor in the same race.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "teammate": "Nico Hülkenberg",
+    "constructor": "Renault",
+    "shared_races": 21,
+    "first_season": 2019,
+    "last_season": 2019
+   }
+  ],
+  "gold_facts": [
+   "Nico Hülkenberg"
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 817,
+    "name": "Daniel Ricciardo"
+   },
+   "year_from": 2019,
+   "year_to": 2019
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q40",
+  "session": "S33",
+  "turn": 1,
+  "question": "Which teams has Fernando Alonso driven for?",
+  "question_used": "Which teams has Fernando Alonso driven for?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "driver_profile",
+  "intent": "driver_profile",
+  "intent_method": "rule-based",
+  "expected_template": "driver_bio",
+  "template": "driver_bio",
+  "slots": {
+   "driver": {
+    "id": 4,
+    "name": "Fernando Alonso"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [
+   {
+    "driver": "Fernando Alonso",
+    "nationality": "Spanish",
+    "date_of_birth": "1981-07-29",
+    "permanent_number": 14,
+    "code": "ALO",
+    "age_today": 45,
+    "age_computed_on": "2026-11-28",
+    "first_season": 2001,
+    "last_season": 2024,
+    "race_entries": 404,
+    "teams": [
+     "Minardi (2001-2001)",
+     "Renault (2003-2009)",
+     "McLaren (2007-2018)",
+     "Ferrari (2010-2014)",
+     "Alpine F1 Team (2021-2022)",
+     "Aston Martin (2023-2024)"
+    ]
+   }
+  ],
+  "scope": "Biographical fields stored on the Driver node plus the constructors of his race entries.",
+  "message": null,
+  "tags": [],
+  "gold_rows": [
+   {
+    "driver": "Fernando Alonso",
+    "nationality": "Spanish",
+    "date_of_birth": "1981-07-29",
+    "permanent_number": 14,
+    "code": "ALO",
+    "age_today": 45,
+    "age_computed_on": "2026-11-27",
+    "first_season": 2001,
+    "last_season": 2024,
+    "race_entries": 404,
+    "teams": [
+     "Minardi (2001-2001)",
+     "Renault (2003-2009)",
+     "McLaren (2007-2018)",
+     "Ferrari (2010-2014)",
+     "Alpine F1 Team (2021-2022)",
+     "Aston Martin (2023-2024)"
+    ]
+   }
+  ],
+  "gold_facts": [
+   "Minardi",
+   "Renault",
+   "McLaren",
+   "Ferrari",
+   "Alpine F1 Team",
+   "Aston Martin"
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 4,
+    "name": "Fernando Alonso"
+   }
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q41",
+  "session": "S34",
+  "turn": 1,
+  "question": "How many wins did Lando Norris have at Sepang?",
+  "question_used": "How many wins did Lando Norris have at Sepang?",
+  "expected_kind": "empty",
+  "kind": "empty",
+  "expected_intent": "driver_performance",
+  "intent": "driver_performance",
+  "intent_method": "rule-based",
+  "expected_template": "driver_stats",
+  "template": "driver_stats",
+  "slots": {
+   "driver": {
+    "id": 846,
+    "name": "Lando Norris"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": {
+    "id": 2,
+    "name": "Sepang International Circuit"
+   },
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [],
+  "scope": "Counts are race starts (entries that did not start are excluded). Wins/podiums use the official classified position. Points are the race points stored on each result (sprint-race points are not in the graph). Starts from pole = grid position 1.",
+  "message": "I found no matching records in the knowledge graph for that (driver=Lando Norris, circuit=Sepang International Circuit). Scope of this lookup: Counts are race starts (entries that did not start are excluded). Wins/podiums use the official classified position. Points are the race points stored on each result (sprint-race points are not in the graph). Starts from pole = grid position 1. The knowledge graph covers World Championship seasons 1950-2024 (the Milestone 2 CSVs).",
+  "tags": [
+   "empty result: never raced there"
+  ],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {
+   "driver": {
+    "id": 846,
+    "name": "Lando Norris"
+   },
+   "circuit": {
+    "id": 2,
+    "name": "Sepang International Circuit"
+   }
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q42",
+  "session": "S35",
+  "turn": 1,
+  "question": "How many wins did Senna have?",
+  "question_used": "How many wins did Senna have?",
+  "expected_kind": "clarify",
+  "kind": "clarify",
+  "expected_intent": "driver_performance",
+  "intent": "driver_performance",
+  "intent_method": "rule-based",
+  "expected_template": null,
+  "template": null,
+  "slots": null,
+  "rows": [],
+  "scope": null,
+  "message": "\"Senna\" matches several drivers in the knowledge graph: 1. Ayrton Senna (1984-1994, 162 starts); 2. Bruno Senna (2010-2012, 46 starts). Which one do you mean? (reply with the number or the full name)",
+  "tags": [
+   "ambiguous name"
+  ],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {},
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "template_ok": true,
+  "entity_diff": {},
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q43",
+  "session": "S35",
+  "turn": 2,
+  "question": "Ayrton",
+  "question_used": "How many wins did Senna have?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "driver_performance",
+  "intent": "driver_performance",
+  "intent_method": "intent of the question being clarified",
+  "expected_template": "driver_stats",
+  "template": "driver_stats",
+  "slots": {
+   "driver": {
+    "id": 102,
+    "name": "Ayrton Senna"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": null,
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [
+   {
+    "driver": "Ayrton Senna",
+    "starts": 161,
+    "wins": 41,
+    "podiums": 80,
+    "points": 614.0,
+    "starts_from_pole": 65,
+    "avg_finish_position": 8.14,
+    "best_finish": 1,
+    "classified_finishes": 97,
+    "first_season_in_filter": 1984,
+    "last_season_in_filter": 1994
+   }
+  ],
+  "scope": "Counts are race starts (entries that did not start are excluded). Wins/podiums use the official classified position. Points are the race points stored on each result (sprint-race points are not in the graph). Starts from pole = grid position 1.",
+  "message": null,
+  "tags": [
+   "answer to clarification"
+  ],
+  "gold_rows": [
+   {
+    "driver": "Ayrton Senna",
+    "starts": 161,
+    "wins": 41,
+    "podiums": 80,
+    "points": 614.0,
+    "starts_from_pole": 65,
+    "avg_finish_position": 8.14,
+    "best_finish": 1,
+    "classified_finishes": 97,
+    "first_season_in_filter": 1984,
+    "last_season_in_filter": 1994
+   }
+  ],
+  "gold_facts": [
+   41
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 102,
+    "name": "Ayrton Senna"
+   }
+  },
+  "notes": [
+   "'Senna' = Ayrton Senna."
+  ],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q44",
+  "session": "S35",
+  "turn": 3,
+  "question": "And his podiums at Monaco?",
+  "question_used": "And his podiums at Monaco?",
+  "expected_kind": "answer",
+  "kind": "answer",
+  "expected_intent": "driver_performance",
+  "intent": "driver_performance",
+  "intent_method": "rule-based",
+  "expected_template": "driver_stats",
+  "template": "driver_stats",
+  "slots": {
+   "driver": {
+    "id": 102,
+    "name": "Ayrton Senna"
+   },
+   "driver_b": null,
+   "constructor": null,
+   "circuit": {
+    "id": 6,
+    "name": "Circuit de Monaco"
+   },
+   "gp_name": null,
+   "year_from": null,
+   "year_to": null
+  },
+  "rows": [
+   {
+    "driver": "Ayrton Senna",
+    "starts": 10,
+    "wins": 6,
+    "podiums": 8,
+    "points": 64.0,
+    "starts_from_pole": 5,
+    "avg_finish_position": 3.8,
+    "best_finish": 1,
+    "classified_finishes": 8,
+    "first_season_in_filter": 1984,
+    "last_season_in_filter": 1993
+   }
+  ],
+  "scope": "Counts are race starts (entries that did not start are excluded). Wins/podiums use the official classified position. Points are the race points stored on each result (sprint-race points are not in the graph). Starts from pole = grid position 1.",
+  "message": null,
+  "tags": [
+   "follow-up after a clarification"
+  ],
+  "gold_rows": [
+   {
+    "driver": "Ayrton Senna",
+    "starts": 10,
+    "wins": 6,
+    "podiums": 8,
+    "points": 64.0,
+    "starts_from_pole": 5,
+    "avg_finish_position": 3.8,
+    "best_finish": 1,
+    "classified_finishes": 8,
+    "first_season_in_filter": 1984,
+    "last_season_in_filter": 1993
+   }
+  ],
+  "gold_facts": [
+   8
+  ],
+  "expected_slots": {
+   "driver": {
+    "id": 102,
+    "name": "Ayrton Senna"
+   },
+   "circuit": {
+    "id": 6,
+    "name": "Circuit de Monaco"
+   }
+  },
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "entity_diff": {},
+  "template_ok": true,
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q45",
+  "session": "S36",
+  "turn": 1,
+  "question": "What will the weather be at the next race?",
+  "question_used": "What will the weather be at the next race?",
+  "expected_kind": "refusal",
+  "kind": "refusal",
+  "expected_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_method": "rule-based",
+  "expected_template": null,
+  "template": null,
+  "slots": null,
+  "rows": [],
+  "scope": null,
+  "message": "Sorry, I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph (World Championship results 1950-2024: drivers, constructors, circuits, races, qualifying and pit stops) can answer, and run the podium-prediction model.",
+  "tags": [],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {},
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "template_ok": true,
+  "entity_diff": {},
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q46",
+  "session": "S37",
+  "turn": 1,
+  "question": "Which tyre compound did Hamilton use in Monaco 2019?",
+  "question_used": "Which tyre compound did Hamilton use in Monaco 2019?",
+  "expected_kind": "refusal",
+  "kind": "refusal",
+  "expected_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_method": "rule-based",
+  "expected_template": null,
+  "template": null,
+  "slots": null,
+  "rows": [],
+  "scope": null,
+  "message": "Sorry, I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph (World Championship results 1950-2024: drivers, constructors, circuits, races, qualifying and pit stops) can answer, and run the podium-prediction model.",
+  "tags": [],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {},
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "template_ok": true,
+  "entity_diff": {},
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q47",
+  "session": "S38",
+  "turn": 1,
+  "question": "Who won the 2022 sprint race in Brazil?",
+  "question_used": "Who won the 2022 sprint race in Brazil?",
+  "expected_kind": "refusal",
+  "kind": "refusal",
+  "expected_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_method": "rule-based",
+  "expected_template": null,
+  "template": null,
+  "slots": null,
+  "rows": [],
+  "scope": null,
+  "message": "Sorry, I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph (World Championship results 1950-2024: drivers, constructors, circuits, races, qualifying and pit stops) can answer, and run the podium-prediction model.",
+  "tags": [],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {},
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "template_ok": true,
+  "entity_diff": {},
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q48",
+  "session": "S39",
+  "turn": 1,
+  "question": "How much does Verstappen earn?",
+  "question_used": "How much does Verstappen earn?",
+  "expected_kind": "refusal",
+  "kind": "refusal",
+  "expected_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_method": "rule-based",
+  "expected_template": null,
+  "template": null,
+  "slots": null,
+  "rows": [],
+  "scope": null,
+  "message": "Sorry, I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph (World Championship results 1950-2024: drivers, constructors, circuits, races, qualifying and pit stops) can answer, and run the podium-prediction model.",
+  "tags": [],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {},
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "template_ok": true,
+  "entity_diff": {},
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ },
+ {
+  "id": "Q49",
+  "session": "S40",
+  "turn": 1,
+  "question": "What is the capital of France?",
+  "question_used": "What is the capital of France?",
+  "expected_kind": "refusal",
+  "kind": "refusal",
+  "expected_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_method": "rule-based",
+  "expected_template": null,
+  "template": null,
+  "slots": null,
+  "rows": [],
+  "scope": null,
+  "message": "Sorry, I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph (World Championship results 1950-2024: drivers, constructors, circuits, races, qualifying and pit stops) can answer, and run the podium-prediction model.",
+  "tags": [],
+  "gold_rows": [],
+  "gold_facts": [],
+  "expected_slots": {},
+  "notes": [],
+  "intent_ok": true,
+  "entity_ok": true,
+  "template_ok": true,
+  "entity_diff": {},
+  "retrieval_ok": true,
+  "kind_ok": true,
+  "pipeline_stage_error": "ok"
+ }
+]

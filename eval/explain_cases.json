@@ -1,0 +1,2050 @@
+[
+ {
+  "id": "E1",
+  "driver": "Max Verstappen",
+  "gp": "Monaco Grand Prix",
+  "year": 2023,
+  "why": "highest probability in 2022-24 (pole)",
+  "driver_id": 830,
+  "race_id": 1104,
+  "probability": 0.9782,
+  "podium": true,
+  "threshold": 0.8,
+  "base_value": 0.5002,
+  "inputs": {
+   "grid_pos": 1,
+   "pitlane_start": 0,
+   "quali_gap_pct": 0.0,
+   "grid_minus_quali": 0,
+   "drv_podium_5": 1.0,
+   "drv_finish_5": 1.0,
+   "drv_starts": 168,
+   "con_podium_5": 0.9,
+   "con_mech_10": 0.0,
+   "drv_rank_before": 1,
+   "con_rank_before": 1,
+   "home_race": 0
+  },
+  "input_sources": {
+   "grid_pos": "csv",
+   "pitlane_start": "csv",
+   "quali_gap_pct": "csv",
+   "grid_minus_quali": "csv",
+   "drv_podium_5": "csv",
+   "drv_finish_5": "csv",
+   "drv_starts": "csv",
+   "con_podium_5": "csv",
+   "con_mech_10": "csv",
+   "drv_rank_before": "csv",
+   "con_rank_before": "csv",
+   "home_race": "csv"
+  },
+  "positive": [
+   {
+    "name": "grid_pos",
+    "pp": 14.0,
+    "value": 1
+   },
+   {
+    "name": "quali_gap_pct",
+    "pp": 10.4,
+    "value": 0.0
+   },
+   {
+    "name": "con_podium_5",
+    "pp": 7.5,
+    "value": 0.9
+   }
+  ],
+  "negative": [],
+  "shap_top3": [
+   "grid_pos",
+   "quali_gap_pct",
+   "con_podium_5"
+  ],
+  "lime_top3": [
+   "grid_pos",
+   "quali_gap_pct",
+   "con_podium_5"
+  ],
+  "lime": [
+   [
+    "grid_pos <= 6.00",
+    0.2422
+   ],
+   [
+    "quali_gap_pct <= 0.88",
+    0.1932
+   ],
+   [
+    "con_podium_5 > 0.20",
+    0.1209
+   ],
+   [
+    "drv_podium_5 > 0.20",
+    0.1082
+   ],
+   [
+    "drv_rank_before <= 6.00",
+    0.0895
+   ],
+   [
+    "con_rank_before <= 3.00",
+    0.0655
+   ],
+   [
+    "pitlane_start <= 0.00",
+    0.0183
+   ],
+   [
+    "drv_starts > 148.00",
+    0.0134
+   ]
+  ],
+  "shap_lime_top3_overlap": 3,
+  "shap_lime_sign_agreement": 1.0,
+  "actual": {
+   "race": "Monaco Grand Prix",
+   "season": 2023,
+   "grid": 1,
+   "finish_position": 1,
+   "position_text": "1",
+   "status": "Finished",
+   "constructor": "Red Bull"
+  },
+  "kg_facts": {
+   "pre_race_driver_season": {
+    "driver": "Max Verstappen",
+    "earlier_races_this_season": 5,
+    "points_so_far": 113.0,
+    "wins_so_far": 3,
+    "podiums_so_far": 5
+   },
+   "pre_race_driver_at_circuit": {
+    "circuit": "Circuit de Monaco",
+    "previous_starts_here": 7,
+    "wins_here": 1,
+    "podiums_here": 2,
+    "best_finish_here": 1
+   },
+   "pre_race_constructor_form": {
+    "constructor": "Red Bull",
+    "last_races_considered": 10,
+    "car_entries": 20,
+    "podiums": 16,
+    "classified_finishes": 20,
+    "mechanical_retirements": 0
+   }
+  },
+  "ctx": {
+   "driver": "Max Verstappen",
+   "race": "2023 Monaco Grand Prix (round 6, 2023-05-28)",
+   "model_name": "Random Forest (tuned, Milestone 1)",
+   "probability": 0.9781704558498096,
+   "threshold": 0.8,
+   "predicted_class": "podium",
+   "base_value": 0.5002044508545613,
+   "features": [
+    {
+     "name": "grid_pos",
+     "value": 1.0,
+     "meaning": "starting grid slot, 1 = pole"
+    },
+    {
+     "name": "pitlane_start",
+     "value": 0.0,
+     "meaning": "1 = starts from the pit lane"
+    },
+    {
+     "name": "quali_gap_pct",
+     "value": 0.0,
+     "meaning": "percent slower than the pole lap in qualifying"
+    },
+    {
+     "name": "grid_minus_quali",
+     "value": 0.0,
+     "meaning": "grid slot minus qualifying position (positive = penalty)"
+    },
+    {
+     "name": "drv_podium_5",
+     "value": 1.0,
+     "meaning": "share of the driver's last 5 starts that ended on the podium"
+    },
+    {
+     "name": "drv_finish_5",
+     "value": 1.0,
+     "meaning": "share of the driver's last 5 starts he finished"
+    },
+    {
+     "name": "drv_starts",
+     "value": 168.0,
+     "meaning": "number of earlier career starts (experience)"
+    },
+    {
+     "name": "con_podium_5",
+     "value": 0.9,
+     "meaning": "share of the team's cars on the podium over its last 5 races"
+    },
+    {
+     "name": "con_mech_10",
+     "value": 0.0,
+     "meaning": "share of the team's cars retiring with a mechanical failure over its last 10 races"
+    },
+    {
+     "name": "drv_rank_before",
+     "value": 1.0,
+     "meaning": "driver's championship position after the previous round"
+    },
+    {
+     "name": "con_rank_before",
+     "value": 1.0,
+     "meaning": "team's constructors' championship position after the previous round"
+    },
+    {
+     "name": "home_race",
+     "value": 0.0,
+     "meaning": "1 = the race is in the driver's home country"
+    }
+   ],
+   "positive": [
+    {
+     "name": "grid_pos",
+     "pp": 14.0,
+     "value": 1
+    },
+    {
+     "name": "quali_gap_pct",
+     "pp": 10.4,
+     "value": 0.0
+    },
+    {
+     "name": "con_podium_5",
+     "pp": 7.5,
+     "value": 0.9
+    }
+   ],
+   "negative": [],
+   "global_importance": [
+    {
+     "feature": "grid_pos",
+     "mean_abs_shap": 0.141,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "quali_gap_pct",
+     "mean_abs_shap": 0.0832,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "con_podium_5",
+     "mean_abs_shap": 0.0773,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_podium_5",
+     "mean_abs_shap": 0.0537,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_rank_before",
+     "mean_abs_shap": 0.0454,
+     "direction": "higher value -> lower podium probability"
+    }
+   ],
+   "kg_facts": {
+    "pre_race_driver_season": {
+     "driver": "Max Verstappen",
+     "earlier_races_this_season": 5,
+     "points_so_far": 113.0,
+     "wins_so_far": 3,
+     "podiums_so_far": 5
+    },
+    "pre_race_driver_at_circuit": {
+     "circuit": "Circuit de Monaco",
+     "previous_starts_here": 7,
+     "wins_here": 1,
+     "podiums_here": 2,
+     "best_finish_here": 1
+    },
+    "pre_race_constructor_form": {
+     "constructor": "Red Bull",
+     "last_races_considered": 10,
+     "car_entries": 20,
+     "podiums": 16,
+     "classified_finishes": 20,
+     "mechanical_retirements": 0
+    }
+   }
+  }
+ },
+ {
+  "id": "E2",
+  "driver": "Charles Leclerc",
+  "gp": "Spanish Grand Prix",
+  "year": 2022,
+  "why": "predicted podium from pole, retired (false positive)",
+  "driver_id": 844,
+  "race_id": 1079,
+  "probability": 0.9765,
+  "podium": true,
+  "threshold": 0.8,
+  "base_value": 0.5002,
+  "inputs": {
+   "grid_pos": 1,
+   "pitlane_start": 0,
+   "quali_gap_pct": 0.0,
+   "grid_minus_quali": 0,
+   "drv_podium_5": 0.8,
+   "drv_finish_5": 1.0,
+   "drv_starts": 85,
+   "con_podium_5": 0.7,
+   "con_mech_10": 0.0,
+   "drv_rank_before": 1,
+   "con_rank_before": 1,
+   "home_race": 0
+  },
+  "input_sources": {
+   "grid_pos": "csv",
+   "pitlane_start": "csv",
+   "quali_gap_pct": "csv",
+   "grid_minus_quali": "csv",
+   "drv_podium_5": "csv",
+   "drv_finish_5": "csv",
+   "drv_starts": "csv",
+   "con_podium_5": "csv",
+   "con_mech_10": "csv",
+   "drv_rank_before": "csv",
+   "con_rank_before": "csv",
+   "home_race": "csv"
+  },
+  "positive": [
+   {
+    "name": "grid_pos",
+    "pp": 14.1,
+    "value": 1
+   },
+   {
+    "name": "quali_gap_pct",
+    "pp": 10.6,
+    "value": 0.0
+   },
+   {
+    "name": "con_podium_5",
+    "pp": 7.2,
+    "value": 0.7
+   }
+  ],
+  "negative": [],
+  "shap_top3": [
+   "grid_pos",
+   "quali_gap_pct",
+   "con_podium_5"
+  ],
+  "lime_top3": [
+   "grid_pos",
+   "quali_gap_pct",
+   "con_podium_5"
+  ],
+  "lime": [
+   [
+    "grid_pos <= 6.00",
+    0.2424
+   ],
+   [
+    "quali_gap_pct <= 0.88",
+    0.1926
+   ],
+   [
+    "con_podium_5 > 0.20",
+    0.12
+   ],
+   [
+    "drv_podium_5 > 0.20",
+    0.1124
+   ],
+   [
+    "drv_rank_before <= 6.00",
+    0.0896
+   ],
+   [
+    "con_rank_before <= 3.00",
+    0.0675
+   ],
+   [
+    "pitlane_start <= 0.00",
+    -0.0161
+   ],
+   [
+    "70.00 < drv_starts <= 148.00",
+    0.009
+   ]
+  ],
+  "shap_lime_top3_overlap": 3,
+  "shap_lime_sign_agreement": 1.0,
+  "actual": {
+   "race": "Spanish Grand Prix",
+   "season": 2022,
+   "grid": 1,
+   "finish_position": 20,
+   "position_text": "R",
+   "status": "Turbo",
+   "constructor": "Ferrari"
+  },
+  "kg_facts": {
+   "pre_race_driver_season": {
+    "driver": "Charles Leclerc",
+    "earlier_races_this_season": 5,
+    "points_so_far": 97.0,
+    "wins_so_far": 2,
+    "podiums_so_far": 4
+   },
+   "pre_race_driver_at_circuit": {
+    "circuit": "Circuit de Barcelona-Catalunya",
+    "previous_starts_here": 4,
+    "wins_here": 0,
+    "podiums_here": 0,
+    "best_finish_here": 4
+   },
+   "pre_race_constructor_form": {
+    "constructor": "Ferrari",
+    "last_races_considered": 10,
+    "car_entries": 20,
+    "podiums": 8,
+    "classified_finishes": 18,
+    "mechanical_retirements": 0
+   }
+  },
+  "ctx": {
+   "driver": "Charles Leclerc",
+   "race": "2022 Spanish Grand Prix (round 6, 2022-05-22)",
+   "model_name": "Random Forest (tuned, Milestone 1)",
+   "probability": 0.9764884209913715,
+   "threshold": 0.8,
+   "predicted_class": "podium",
+   "base_value": 0.5002044508545613,
+   "features": [
+    {
+     "name": "grid_pos",
+     "value": 1.0,
+     "meaning": "starting grid slot, 1 = pole"
+    },
+    {
+     "name": "pitlane_start",
+     "value": 0.0,
+     "meaning": "1 = starts from the pit lane"
+    },
+    {
+     "name": "quali_gap_pct",
+     "value": 0.0,
+     "meaning": "percent slower than the pole lap in qualifying"
+    },
+    {
+     "name": "grid_minus_quali",
+     "value": 0.0,
+     "meaning": "grid slot minus qualifying position (positive = penalty)"
+    },
+    {
+     "name": "drv_podium_5",
+     "value": 0.8,
+     "meaning": "share of the driver's last 5 starts that ended on the podium"
+    },
+    {
+     "name": "drv_finish_5",
+     "value": 1.0,
+     "meaning": "share of the driver's last 5 starts he finished"
+    },
+    {
+     "name": "drv_starts",
+     "value": 85.0,
+     "meaning": "number of earlier career starts (experience)"
+    },
+    {
+     "name": "con_podium_5",
+     "value": 0.7,
+     "meaning": "share of the team's cars on the podium over its last 5 races"
+    },
+    {
+     "name": "con_mech_10",
+     "value": 0.0,
+     "meaning": "share of the team's cars retiring with a mechanical failure over its last 10 races"
+    },
+    {
+     "name": "drv_rank_before",
+     "value": 1.0,
+     "meaning": "driver's championship position after the previous round"
+    },
+    {
+     "name": "con_rank_before",
+     "value": 1.0,
+     "meaning": "team's constructors' championship position after the previous round"
+    },
+    {
+     "name": "home_race",
+     "value": 0.0,
+     "meaning": "1 = the race is in the driver's home country"
+    }
+   ],
+   "positive": [
+    {
+     "name": "grid_pos",
+     "pp": 14.1,
+     "value": 1
+    },
+    {
+     "name": "quali_gap_pct",
+     "pp": 10.6,
+     "value": 0.0
+    },
+    {
+     "name": "con_podium_5",
+     "pp": 7.2,
+     "value": 0.7
+    }
+   ],
+   "negative": [],
+   "global_importance": [
+    {
+     "feature": "grid_pos",
+     "mean_abs_shap": 0.141,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "quali_gap_pct",
+     "mean_abs_shap": 0.0832,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "con_podium_5",
+     "mean_abs_shap": 0.0773,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_podium_5",
+     "mean_abs_shap": 0.0537,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_rank_before",
+     "mean_abs_shap": 0.0454,
+     "direction": "higher value -> lower podium probability"
+    }
+   ],
+   "kg_facts": {
+    "pre_race_driver_season": {
+     "driver": "Charles Leclerc",
+     "earlier_races_this_season": 5,
+     "points_so_far": 97.0,
+     "wins_so_far": 2,
+     "podiums_so_far": 4
+    },
+    "pre_race_driver_at_circuit": {
+     "circuit": "Circuit de Barcelona-Catalunya",
+     "previous_starts_here": 4,
+     "wins_here": 0,
+     "podiums_here": 0,
+     "best_finish_here": 4
+    },
+    "pre_race_constructor_form": {
+     "constructor": "Ferrari",
+     "last_races_considered": 10,
+     "car_entries": 20,
+     "podiums": 8,
+     "classified_finishes": 18,
+     "mechanical_retirements": 0
+    }
+   }
+  }
+ },
+ {
+  "id": "E3",
+  "driver": "Charles Leclerc",
+  "gp": "Monaco Grand Prix",
+  "year": 2024,
+  "why": "home race, pole",
+  "driver_id": 844,
+  "race_id": 1128,
+  "probability": 0.9569,
+  "podium": true,
+  "threshold": 0.8,
+  "base_value": 0.5002,
+  "inputs": {
+   "grid_pos": 1,
+   "pitlane_start": 0,
+   "quali_gap_pct": 0.0,
+   "grid_minus_quali": 0,
+   "drv_podium_5": 0.6,
+   "drv_finish_5": 1.0,
+   "drv_starts": 130,
+   "con_podium_5": 0.5,
+   "con_mech_10": 0.0,
+   "drv_rank_before": 2,
+   "con_rank_before": 2,
+   "home_race": 1
+  },
+  "input_sources": {
+   "grid_pos": "csv",
+   "pitlane_start": "csv",
+   "quali_gap_pct": "csv",
+   "grid_minus_quali": "csv",
+   "drv_podium_5": "csv",
+   "drv_finish_5": "csv",
+   "drv_starts": "csv",
+   "con_podium_5": "csv",
+   "con_mech_10": "csv",
+   "drv_rank_before": "csv",
+   "con_rank_before": "csv",
+   "home_race": "csv"
+  },
+  "positive": [
+   {
+    "name": "grid_pos",
+    "pp": 14.4,
+    "value": 1
+   },
+   {
+    "name": "quali_gap_pct",
+    "pp": 10.6,
+    "value": 0.0
+   },
+   {
+    "name": "con_podium_5",
+    "pp": 7.1,
+    "value": 0.5
+   }
+  ],
+  "negative": [
+   {
+    "name": "home_race",
+    "pp": -0.3,
+    "value": 1
+   },
+   {
+    "name": "drv_finish_5",
+    "pp": -0.1,
+    "value": 1.0
+   }
+  ],
+  "shap_top3": [
+   "grid_pos",
+   "quali_gap_pct",
+   "con_podium_5"
+  ],
+  "lime_top3": [
+   "grid_pos",
+   "quali_gap_pct",
+   "con_podium_5"
+  ],
+  "lime": [
+   [
+    "grid_pos <= 6.00",
+    0.2365
+   ],
+   [
+    "quali_gap_pct <= 0.88",
+    0.1934
+   ],
+   [
+    "con_podium_5 > 0.20",
+    0.1221
+   ],
+   [
+    "drv_podium_5 > 0.20",
+    0.1141
+   ],
+   [
+    "drv_rank_before <= 6.00",
+    0.0867
+   ],
+   [
+    "con_rank_before <= 3.00",
+    0.066
+   ],
+   [
+    "pitlane_start <= 0.00",
+    0.0264
+   ],
+   [
+    "70.00 < drv_starts <= 148.00",
+    0.0093
+   ]
+  ],
+  "shap_lime_top3_overlap": 3,
+  "shap_lime_sign_agreement": 1.0,
+  "actual": {
+   "race": "Monaco Grand Prix",
+   "season": 2024,
+   "grid": 1,
+   "finish_position": 1,
+   "position_text": "1",
+   "status": "Finished",
+   "constructor": "Ferrari"
+  },
+  "kg_facts": {
+   "pre_race_driver_season": {
+    "driver": "Charles Leclerc",
+    "earlier_races_this_season": 7,
+    "points_so_far": 101.0,
+    "wins_so_far": 0,
+    "podiums_so_far": 4
+   },
+   "pre_race_driver_at_circuit": {
+    "circuit": "Circuit de Monaco",
+    "previous_starts_here": 5,
+    "wins_here": 0,
+    "podiums_here": 0,
+    "best_finish_here": 4
+   },
+   "pre_race_constructor_form": {
+    "constructor": "Ferrari",
+    "last_races_considered": 10,
+    "car_entries": 20,
+    "podiums": 9,
+    "classified_finishes": 18,
+    "mechanical_retirements": 1
+   }
+  },
+  "ctx": {
+   "driver": "Charles Leclerc",
+   "race": "2024 Monaco Grand Prix (round 8, 2024-05-26)",
+   "model_name": "Random Forest (tuned, Milestone 1)",
+   "probability": 0.9569098565553885,
+   "threshold": 0.8,
+   "predicted_class": "podium",
+   "base_value": 0.5002044508545613,
+   "features": [
+    {
+     "name": "grid_pos",
+     "value": 1.0,
+     "meaning": "starting grid slot, 1 = pole"
+    },
+    {
+     "name": "pitlane_start",
+     "value": 0.0,
+     "meaning": "1 = starts from the pit lane"
+    },
+    {
+     "name": "quali_gap_pct",
+     "value": 0.0,
+     "meaning": "percent slower than the pole lap in qualifying"
+    },
+    {
+     "name": "grid_minus_quali",
+     "value": 0.0,
+     "meaning": "grid slot minus qualifying position (positive = penalty)"
+    },
+    {
+     "name": "drv_podium_5",
+     "value": 0.6,
+     "meaning": "share of the driver's last 5 starts that ended on the podium"
+    },
+    {
+     "name": "drv_finish_5",
+     "value": 1.0,
+     "meaning": "share of the driver's last 5 starts he finished"
+    },
+    {
+     "name": "drv_starts",
+     "value": 130.0,
+     "meaning": "number of earlier career starts (experience)"
+    },
+    {
+     "name": "con_podium_5",
+     "value": 0.5,
+     "meaning": "share of the team's cars on the podium over its last 5 races"
+    },
+    {
+     "name": "con_mech_10",
+     "value": 0.0,
+     "meaning": "share of the team's cars retiring with a mechanical failure over its last 10 races"
+    },
+    {
+     "name": "drv_rank_before",
+     "value": 2.0,
+     "meaning": "driver's championship position after the previous round"
+    },
+    {
+     "name": "con_rank_before",
+     "value": 2.0,
+     "meaning": "team's constructors' championship position after the previous round"
+    },
+    {
+     "name": "home_race",
+     "value": 1.0,
+     "meaning": "1 = the race is in the driver's home country"
+    }
+   ],
+   "positive": [
+    {
+     "name": "grid_pos",
+     "pp": 14.4,
+     "value": 1
+    },
+    {
+     "name": "quali_gap_pct",
+     "pp": 10.6,
+     "value": 0.0
+    },
+    {
+     "name": "con_podium_5",
+     "pp": 7.1,
+     "value": 0.5
+    }
+   ],
+   "negative": [
+    {
+     "name": "home_race",
+     "pp": -0.3,
+     "value": 1
+    },
+    {
+     "name": "drv_finish_5",
+     "pp": -0.1,
+     "value": 1.0
+    }
+   ],
+   "global_importance": [
+    {
+     "feature": "grid_pos",
+     "mean_abs_shap": 0.141,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "quali_gap_pct",
+     "mean_abs_shap": 0.0832,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "con_podium_5",
+     "mean_abs_shap": 0.0773,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_podium_5",
+     "mean_abs_shap": 0.0537,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_rank_before",
+     "mean_abs_shap": 0.0454,
+     "direction": "higher value -> lower podium probability"
+    }
+   ],
+   "kg_facts": {
+    "pre_race_driver_season": {
+     "driver": "Charles Leclerc",
+     "earlier_races_this_season": 7,
+     "points_so_far": 101.0,
+     "wins_so_far": 0,
+     "podiums_so_far": 4
+    },
+    "pre_race_driver_at_circuit": {
+     "circuit": "Circuit de Monaco",
+     "previous_starts_here": 5,
+     "wins_here": 0,
+     "podiums_here": 0,
+     "best_finish_here": 4
+    },
+    "pre_race_constructor_form": {
+     "constructor": "Ferrari",
+     "last_races_considered": 10,
+     "car_entries": 20,
+     "podiums": 9,
+     "classified_finishes": 18,
+     "mechanical_retirements": 1
+    }
+   }
+  }
+ },
+ {
+  "id": "E4",
+  "driver": "Lando Norris",
+  "gp": "Miami Grand Prix",
+  "year": 2024,
+  "why": "borderline just below the 0.80 threshold (actually won)",
+  "driver_id": 846,
+  "race_id": 1126,
+  "probability": 0.7232,
+  "podium": false,
+  "threshold": 0.8,
+  "base_value": 0.5002,
+  "inputs": {
+   "grid_pos": 5,
+   "pitlane_start": 0,
+   "quali_gap_pct": 0.405,
+   "grid_minus_quali": 0,
+   "drv_podium_5": 0.4,
+   "drv_finish_5": 1.0,
+   "drv_starts": 109,
+   "con_podium_5": 0.2,
+   "con_mech_10": 0.05,
+   "drv_rank_before": 5,
+   "con_rank_before": 3,
+   "home_race": 0
+  },
+  "input_sources": {
+   "grid_pos": "csv",
+   "pitlane_start": "csv",
+   "quali_gap_pct": "csv",
+   "grid_minus_quali": "csv",
+   "drv_podium_5": "csv",
+   "drv_finish_5": "csv",
+   "drv_starts": "csv",
+   "con_podium_5": "csv",
+   "con_mech_10": "csv",
+   "drv_rank_before": "csv",
+   "con_rank_before": "csv",
+   "home_race": "csv"
+  },
+  "positive": [
+   {
+    "name": "quali_gap_pct",
+    "pp": 7.2,
+    "value": 0.405
+   },
+   {
+    "name": "con_podium_5",
+    "pp": 5.1,
+    "value": 0.2
+   },
+   {
+    "name": "drv_podium_5",
+    "pp": 4.9,
+    "value": 0.4
+   }
+  ],
+  "negative": [
+   {
+    "name": "drv_starts",
+    "pp": -0.7,
+    "value": 109
+   }
+  ],
+  "shap_top3": [
+   "quali_gap_pct",
+   "con_podium_5",
+   "drv_podium_5"
+  ],
+  "lime_top3": [
+   "grid_pos",
+   "quali_gap_pct",
+   "drv_podium_5"
+  ],
+  "lime": [
+   [
+    "grid_pos <= 6.00",
+    0.2384
+   ],
+   [
+    "quali_gap_pct <= 0.88",
+    0.1938
+   ],
+   [
+    "drv_podium_5 > 0.20",
+    0.1122
+   ],
+   [
+    "drv_rank_before <= 6.00",
+    0.0865
+   ],
+   [
+    "con_rank_before <= 3.00",
+    0.0691
+   ],
+   [
+    "pitlane_start <= 0.00",
+    0.0176
+   ],
+   [
+    "70.00 < drv_starts <= 148.00",
+    0.0111
+   ],
+   [
+    "0.80 < drv_finish_5 <= 1.00",
+    0.0075
+   ]
+  ],
+  "shap_lime_top3_overlap": 2,
+  "shap_lime_sign_agreement": 1.0,
+  "actual": {
+   "race": "Miami Grand Prix",
+   "season": 2024,
+   "grid": 5,
+   "finish_position": 1,
+   "position_text": "1",
+   "status": "Finished",
+   "constructor": "McLaren"
+  },
+  "kg_facts": {
+   "pre_race_driver_season": {
+    "driver": "Lando Norris",
+    "earlier_races_this_season": 5,
+    "points_so_far": 55.0,
+    "wins_so_far": 0,
+    "podiums_so_far": 2
+   },
+   "pre_race_driver_at_circuit": {
+    "circuit": "Miami International Autodrome",
+    "previous_starts_here": 2,
+    "wins_here": 0,
+    "podiums_here": 0,
+    "best_finish_here": 17
+   },
+   "pre_race_constructor_form": {
+    "constructor": "McLaren",
+    "last_races_considered": 10,
+    "car_entries": 20,
+    "podiums": 4,
+    "classified_finishes": 18,
+    "mechanical_retirements": 1
+   }
+  },
+  "ctx": {
+   "driver": "Lando Norris",
+   "race": "2024 Miami Grand Prix (round 6, 2024-05-05)",
+   "model_name": "Random Forest (tuned, Milestone 1)",
+   "probability": 0.7231680246241488,
+   "threshold": 0.8,
+   "predicted_class": "not podium",
+   "base_value": 0.5002044508545613,
+   "features": [
+    {
+     "name": "grid_pos",
+     "value": 5.0,
+     "meaning": "starting grid slot, 1 = pole"
+    },
+    {
+     "name": "pitlane_start",
+     "value": 0.0,
+     "meaning": "1 = starts from the pit lane"
+    },
+    {
+     "name": "quali_gap_pct",
+     "value": 0.405,
+     "meaning": "percent slower than the pole lap in qualifying"
+    },
+    {
+     "name": "grid_minus_quali",
+     "value": 0.0,
+     "meaning": "grid slot minus qualifying position (positive = penalty)"
+    },
+    {
+     "name": "drv_podium_5",
+     "value": 0.4,
+     "meaning": "share of the driver's last 5 starts that ended on the podium"
+    },
+    {
+     "name": "drv_finish_5",
+     "value": 1.0,
+     "meaning": "share of the driver's last 5 starts he finished"
+    },
+    {
+     "name": "drv_starts",
+     "value": 109.0,
+     "meaning": "number of earlier career starts (experience)"
+    },
+    {
+     "name": "con_podium_5",
+     "value": 0.2,
+     "meaning": "share of the team's cars on the podium over its last 5 races"
+    },
+    {
+     "name": "con_mech_10",
+     "value": 0.05,
+     "meaning": "share of the team's cars retiring with a mechanical failure over its last 10 races"
+    },
+    {
+     "name": "drv_rank_before",
+     "value": 5.0,
+     "meaning": "driver's championship position after the previous round"
+    },
+    {
+     "name": "con_rank_before",
+     "value": 3.0,
+     "meaning": "team's constructors' championship position after the previous round"
+    },
+    {
+     "name": "home_race",
+     "value": 0.0,
+     "meaning": "1 = the race is in the driver's home country"
+    }
+   ],
+   "positive": [
+    {
+     "name": "quali_gap_pct",
+     "pp": 7.2,
+     "value": 0.405
+    },
+    {
+     "name": "con_podium_5",
+     "pp": 5.1,
+     "value": 0.2
+    },
+    {
+     "name": "drv_podium_5",
+     "pp": 4.9,
+     "value": 0.4
+    }
+   ],
+   "negative": [
+    {
+     "name": "drv_starts",
+     "pp": -0.7,
+     "value": 109
+    }
+   ],
+   "global_importance": [
+    {
+     "feature": "grid_pos",
+     "mean_abs_shap": 0.141,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "quali_gap_pct",
+     "mean_abs_shap": 0.0832,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "con_podium_5",
+     "mean_abs_shap": 0.0773,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_podium_5",
+     "mean_abs_shap": 0.0537,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_rank_before",
+     "mean_abs_shap": 0.0454,
+     "direction": "higher value -> lower podium probability"
+    }
+   ],
+   "kg_facts": {
+    "pre_race_driver_season": {
+     "driver": "Lando Norris",
+     "earlier_races_this_season": 5,
+     "points_so_far": 55.0,
+     "wins_so_far": 0,
+     "podiums_so_far": 2
+    },
+    "pre_race_driver_at_circuit": {
+     "circuit": "Miami International Autodrome",
+     "previous_starts_here": 2,
+     "wins_here": 0,
+     "podiums_here": 0,
+     "best_finish_here": 17
+    },
+    "pre_race_constructor_form": {
+     "constructor": "McLaren",
+     "last_races_considered": 10,
+     "car_entries": 20,
+     "podiums": 4,
+     "classified_finishes": 18,
+     "mechanical_retirements": 1
+    }
+   }
+  }
+ },
+ {
+  "id": "E5",
+  "driver": "Fernando Alonso",
+  "gp": "Bahrain Grand Prix",
+  "year": 2023,
+  "why": "mid probability, podium from P5",
+  "driver_id": 4,
+  "race_id": 1098,
+  "probability": 0.289,
+  "podium": false,
+  "threshold": 0.8,
+  "base_value": 0.5002,
+  "inputs": {
+   "grid_pos": 5,
+   "pitlane_start": 0,
+   "quali_gap_pct": 0.7,
+   "grid_minus_quali": 0,
+   "drv_podium_5": 0.0,
+   "drv_finish_5": 0.6,
+   "drv_starts": 356,
+   "con_podium_5": 0.0,
+   "con_mech_10": 0.1,
+   "drv_rank_before": 11,
+   "con_rank_before": 6,
+   "home_race": 0
+  },
+  "input_sources": {
+   "grid_pos": "csv",
+   "pitlane_start": "csv",
+   "quali_gap_pct": "csv",
+   "grid_minus_quali": "csv",
+   "drv_podium_5": "csv",
+   "drv_finish_5": "csv",
+   "drv_starts": "csv",
+   "con_podium_5": "csv",
+   "con_mech_10": "csv",
+   "drv_rank_before": "default",
+   "con_rank_before": "default",
+   "home_race": "csv"
+  },
+  "positive": [
+   {
+    "name": "quali_gap_pct",
+    "pp": 4.3,
+    "value": 0.7
+   },
+   {
+    "name": "grid_pos",
+    "pp": 1.6,
+    "value": 5
+   },
+   {
+    "name": "drv_finish_5",
+    "pp": 0.5,
+    "value": 0.6
+   }
+  ],
+  "negative": [
+   {
+    "name": "con_podium_5",
+    "pp": -9.9,
+    "value": 0.0
+   },
+   {
+    "name": "drv_podium_5",
+    "pp": -8.4,
+    "value": 0.0
+   },
+   {
+    "name": "drv_rank_before",
+    "pp": -5.8,
+    "value": 11
+   }
+  ],
+  "shap_top3": [
+   "con_podium_5",
+   "drv_podium_5",
+   "drv_rank_before"
+  ],
+  "lime_top3": [
+   "grid_pos",
+   "quali_gap_pct",
+   "drv_podium_5"
+  ],
+  "lime": [
+   [
+    "grid_pos <= 6.00",
+    0.2431
+   ],
+   [
+    "quali_gap_pct <= 0.88",
+    0.1946
+   ],
+   [
+    "drv_podium_5 <= 0.00",
+    -0.0988
+   ],
+   [
+    "con_podium_5 <= 0.00",
+    -0.0871
+   ],
+   [
+    "pitlane_start <= 0.00",
+    0.0165
+   ],
+   [
+    "6.00 < drv_rank_before <= 11.00",
+    -0.0118
+   ],
+   [
+    "3.00 < con_rank_before <= 6.00",
+    -0.0118
+   ],
+   [
+    "drv_starts > 148.00",
+    0.0105
+   ]
+  ],
+  "shap_lime_top3_overlap": 1,
+  "shap_lime_sign_agreement": 1.0,
+  "actual": {
+   "race": "Bahrain Grand Prix",
+   "season": 2023,
+   "grid": 5,
+   "finish_position": 3,
+   "position_text": "3",
+   "status": "Finished",
+   "constructor": "Aston Martin"
+  },
+  "kg_facts": {
+   "pre_race_driver_at_circuit": {
+    "circuit": "Bahrain International Circuit",
+    "previous_starts_here": 15,
+    "wins_here": 3,
+    "podiums_here": 3,
+    "best_finish_here": 1
+   },
+   "pre_race_constructor_form": {
+    "constructor": "Aston Martin",
+    "last_races_considered": 10,
+    "car_entries": 20,
+    "podiums": 0,
+    "classified_finishes": 17,
+    "mechanical_retirements": 2
+   }
+  },
+  "ctx": {
+   "driver": "Fernando Alonso",
+   "race": "2023 Bahrain Grand Prix (round 1, 2023-03-05)",
+   "model_name": "Random Forest (tuned, Milestone 1)",
+   "probability": 0.28897173470928766,
+   "threshold": 0.8,
+   "predicted_class": "not podium",
+   "base_value": 0.5002044508545613,
+   "features": [
+    {
+     "name": "grid_pos",
+     "value": 5.0,
+     "meaning": "starting grid slot, 1 = pole"
+    },
+    {
+     "name": "pitlane_start",
+     "value": 0.0,
+     "meaning": "1 = starts from the pit lane"
+    },
+    {
+     "name": "quali_gap_pct",
+     "value": 0.7,
+     "meaning": "percent slower than the pole lap in qualifying"
+    },
+    {
+     "name": "grid_minus_quali",
+     "value": 0.0,
+     "meaning": "grid slot minus qualifying position (positive = penalty)"
+    },
+    {
+     "name": "drv_podium_5",
+     "value": 0.0,
+     "meaning": "share of the driver's last 5 starts that ended on the podium"
+    },
+    {
+     "name": "drv_finish_5",
+     "value": 0.6,
+     "meaning": "share of the driver's last 5 starts he finished"
+    },
+    {
+     "name": "drv_starts",
+     "value": 356.0,
+     "meaning": "number of earlier career starts (experience)"
+    },
+    {
+     "name": "con_podium_5",
+     "value": 0.0,
+     "meaning": "share of the team's cars on the podium over its last 5 races"
+    },
+    {
+     "name": "con_mech_10",
+     "value": 0.1,
+     "meaning": "share of the team's cars retiring with a mechanical failure over its last 10 races"
+    },
+    {
+     "name": "drv_rank_before",
+     "value": 11.0,
+     "meaning": "driver's championship position after the previous round"
+    },
+    {
+     "name": "con_rank_before",
+     "value": 6.0,
+     "meaning": "team's constructors' championship position after the previous round"
+    },
+    {
+     "name": "home_race",
+     "value": 0.0,
+     "meaning": "1 = the race is in the driver's home country"
+    }
+   ],
+   "positive": [
+    {
+     "name": "quali_gap_pct",
+     "pp": 4.3,
+     "value": 0.7
+    },
+    {
+     "name": "grid_pos",
+     "pp": 1.6,
+     "value": 5
+    },
+    {
+     "name": "drv_finish_5",
+     "pp": 0.5,
+     "value": 0.6
+    }
+   ],
+   "negative": [
+    {
+     "name": "con_podium_5",
+     "pp": -9.9,
+     "value": 0.0
+    },
+    {
+     "name": "drv_podium_5",
+     "pp": -8.4,
+     "value": 0.0
+    },
+    {
+     "name": "drv_rank_before",
+     "pp": -5.8,
+     "value": 11
+    }
+   ],
+   "global_importance": [
+    {
+     "feature": "grid_pos",
+     "mean_abs_shap": 0.141,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "quali_gap_pct",
+     "mean_abs_shap": 0.0832,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "con_podium_5",
+     "mean_abs_shap": 0.0773,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_podium_5",
+     "mean_abs_shap": 0.0537,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_rank_before",
+     "mean_abs_shap": 0.0454,
+     "direction": "higher value -> lower podium probability"
+    }
+   ],
+   "kg_facts": {
+    "pre_race_driver_at_circuit": {
+     "circuit": "Bahrain International Circuit",
+     "previous_starts_here": 15,
+     "wins_here": 3,
+     "podiums_here": 3,
+     "best_finish_here": 1
+    },
+    "pre_race_constructor_form": {
+     "constructor": "Aston Martin",
+     "last_races_considered": 10,
+     "car_entries": 20,
+     "podiums": 0,
+     "classified_finishes": 17,
+     "mechanical_retirements": 2
+    }
+   }
+  }
+ },
+ {
+  "id": "E6",
+  "driver": "George Russell",
+  "gp": "Australian Grand Prix",
+  "year": 2022,
+  "why": "non-podium prediction that ended on the podium",
+  "driver_id": 847,
+  "race_id": 1076,
+  "probability": 0.4735,
+  "podium": false,
+  "threshold": 0.8,
+  "base_value": 0.5002,
+  "inputs": {
+   "grid_pos": 6,
+   "pitlane_start": 0,
+   "quali_gap_pct": 1.368,
+   "grid_minus_quali": 0,
+   "drv_podium_5": 0.0,
+   "drv_finish_5": 0.6,
+   "drv_starts": 62,
+   "con_podium_5": 0.5,
+   "con_mech_10": 0.0,
+   "drv_rank_before": 4,
+   "con_rank_before": 2,
+   "home_race": 0
+  },
+  "input_sources": {
+   "grid_pos": "csv",
+   "pitlane_start": "csv",
+   "quali_gap_pct": "csv",
+   "grid_minus_quali": "csv",
+   "drv_podium_5": "csv",
+   "drv_finish_5": "csv",
+   "drv_starts": "csv",
+   "con_podium_5": "csv",
+   "con_mech_10": "csv",
+   "drv_rank_before": "csv",
+   "con_rank_before": "csv",
+   "home_race": "csv"
+  },
+  "positive": [
+   {
+    "name": "con_podium_5",
+    "pp": 7.9,
+    "value": 0.5
+   },
+   {
+    "name": "con_rank_before",
+    "pp": 6.2,
+    "value": 2
+   },
+   {
+    "name": "drv_rank_before",
+    "pp": 3.9,
+    "value": 4
+   }
+  ],
+  "negative": [
+   {
+    "name": "quali_gap_pct",
+    "pp": -9.6,
+    "value": 1.368
+   },
+   {
+    "name": "drv_podium_5",
+    "pp": -8.2,
+    "value": 0.0
+   },
+   {
+    "name": "grid_pos",
+    "pp": -3.0,
+    "value": 6
+   }
+  ],
+  "shap_top3": [
+   "quali_gap_pct",
+   "drv_podium_5",
+   "con_podium_5"
+  ],
+  "lime_top3": [
+   "grid_pos",
+   "con_podium_5",
+   "drv_podium_5"
+  ],
+  "lime": [
+   [
+    "grid_pos <= 6.00",
+    0.2333
+   ],
+   [
+    "con_podium_5 > 0.20",
+    0.1266
+   ],
+   [
+    "drv_podium_5 <= 0.00",
+    -0.0885
+   ],
+   [
+    "drv_rank_before <= 6.00",
+    0.0843
+   ],
+   [
+    "pitlane_start <= 0.00",
+    -0.0735
+   ],
+   [
+    "con_rank_before <= 3.00",
+    0.0703
+   ],
+   [
+    "0.88 < quali_gap_pct <= 1.81",
+    -0.0192
+   ],
+   [
+    "home_race <= 0.00",
+    0.009
+   ]
+  ],
+  "shap_lime_top3_overlap": 2,
+  "shap_lime_sign_agreement": 1.0,
+  "actual": {
+   "race": "Australian Grand Prix",
+   "season": 2022,
+   "grid": 6,
+   "finish_position": 3,
+   "position_text": "3",
+   "status": "Finished",
+   "constructor": "Mercedes"
+  },
+  "kg_facts": {
+   "pre_race_driver_season": {
+    "driver": "George Russell",
+    "earlier_races_this_season": 2,
+    "points_so_far": 22.0,
+    "wins_so_far": 0,
+    "podiums_so_far": 0
+   },
+   "pre_race_driver_at_circuit": {
+    "circuit": "Albert Park Grand Prix Circuit",
+    "previous_starts_here": 1,
+    "wins_here": 0,
+    "podiums_here": 0,
+    "best_finish_here": 16
+   },
+   "pre_race_constructor_form": {
+    "constructor": "Mercedes",
+    "last_races_considered": 10,
+    "car_entries": 20,
+    "podiums": 11,
+    "classified_finishes": 19,
+    "mechanical_retirements": 0
+   }
+  },
+  "ctx": {
+   "driver": "George Russell",
+   "race": "2022 Australian Grand Prix (round 3, 2022-04-10)",
+   "model_name": "Random Forest (tuned, Milestone 1)",
+   "probability": 0.47347654877432405,
+   "threshold": 0.8,
+   "predicted_class": "not podium",
+   "base_value": 0.5002044508545613,
+   "features": [
+    {
+     "name": "grid_pos",
+     "value": 6.0,
+     "meaning": "starting grid slot, 1 = pole"
+    },
+    {
+     "name": "pitlane_start",
+     "value": 0.0,
+     "meaning": "1 = starts from the pit lane"
+    },
+    {
+     "name": "quali_gap_pct",
+     "value": 1.368,
+     "meaning": "percent slower than the pole lap in qualifying"
+    },
+    {
+     "name": "grid_minus_quali",
+     "value": 0.0,
+     "meaning": "grid slot minus qualifying position (positive = penalty)"
+    },
+    {
+     "name": "drv_podium_5",
+     "value": 0.0,
+     "meaning": "share of the driver's last 5 starts that ended on the podium"
+    },
+    {
+     "name": "drv_finish_5",
+     "value": 0.6,
+     "meaning": "share of the driver's last 5 starts he finished"
+    },
+    {
+     "name": "drv_starts",
+     "value": 62.0,
+     "meaning": "number of earlier career starts (experience)"
+    },
+    {
+     "name": "con_podium_5",
+     "value": 0.5,
+     "meaning": "share of the team's cars on the podium over its last 5 races"
+    },
+    {
+     "name": "con_mech_10",
+     "value": 0.0,
+     "meaning": "share of the team's cars retiring with a mechanical failure over its last 10 races"
+    },
+    {
+     "name": "drv_rank_before",
+     "value": 4.0,
+     "meaning": "driver's championship position after the previous round"
+    },
+    {
+     "name": "con_rank_before",
+     "value": 2.0,
+     "meaning": "team's constructors' championship position after the previous round"
+    },
+    {
+     "name": "home_race",
+     "value": 0.0,
+     "meaning": "1 = the race is in the driver's home country"
+    }
+   ],
+   "positive": [
+    {
+     "name": "con_podium_5",
+     "pp": 7.9,
+     "value": 0.5
+    },
+    {
+     "name": "con_rank_before",
+     "pp": 6.2,
+     "value": 2
+    },
+    {
+     "name": "drv_rank_before",
+     "pp": 3.9,
+     "value": 4
+    }
+   ],
+   "negative": [
+    {
+     "name": "quali_gap_pct",
+     "pp": -9.6,
+     "value": 1.368
+    },
+    {
+     "name": "drv_podium_5",
+     "pp": -8.2,
+     "value": 0.0
+    },
+    {
+     "name": "grid_pos",
+     "pp": -3.0,
+     "value": 6
+    }
+   ],
+   "global_importance": [
+    {
+     "feature": "grid_pos",
+     "mean_abs_shap": 0.141,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "quali_gap_pct",
+     "mean_abs_shap": 0.0832,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "con_podium_5",
+     "mean_abs_shap": 0.0773,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_podium_5",
+     "mean_abs_shap": 0.0537,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_rank_before",
+     "mean_abs_shap": 0.0454,
+     "direction": "higher value -> lower podium probability"
+    }
+   ],
+   "kg_facts": {
+    "pre_race_driver_season": {
+     "driver": "George Russell",
+     "earlier_races_this_season": 2,
+     "points_so_far": 22.0,
+     "wins_so_far": 0,
+     "podiums_so_far": 0
+    },
+    "pre_race_driver_at_circuit": {
+     "circuit": "Albert Park Grand Prix Circuit",
+     "previous_starts_here": 1,
+     "wins_here": 0,
+     "podiums_here": 0,
+     "best_finish_here": 16
+    },
+    "pre_race_constructor_form": {
+     "constructor": "Mercedes",
+     "last_races_considered": 10,
+     "car_entries": 20,
+     "podiums": 11,
+     "classified_finishes": 19,
+     "mechanical_retirements": 0
+    }
+   }
+  }
+ },
+ {
+  "id": "E7",
+  "driver": "Nico Hülkenberg",
+  "gp": "Saudi Arabian Grand Prix",
+  "year": 2022,
+  "why": "very low probability (back of the grid)",
+  "driver_id": 807,
+  "race_id": 1075,
+  "probability": 0.0248,
+  "podium": false,
+  "threshold": 0.8,
+  "base_value": 0.5002,
+  "inputs": {
+   "grid_pos": 17,
+   "pitlane_start": 0,
+   "quali_gap_pct": 2.656,
+   "grid_minus_quali": -1,
+   "drv_podium_5": 0.0,
+   "drv_finish_5": 1.0,
+   "drv_starts": 180,
+   "con_podium_5": 0.0,
+   "con_mech_10": 0.0,
+   "drv_rank_before": 17,
+   "con_rank_before": 7,
+   "home_race": 0
+  },
+  "input_sources": {
+   "grid_pos": "csv",
+   "pitlane_start": "csv",
+   "quali_gap_pct": "csv",
+   "grid_minus_quali": "csv",
+   "drv_podium_5": "csv",
+   "drv_finish_5": "csv",
+   "drv_starts": "csv",
+   "con_podium_5": "csv",
+   "con_mech_10": "csv",
+   "drv_rank_before": "csv",
+   "con_rank_before": "csv",
+   "home_race": "csv"
+  },
+  "positive": [
+   {
+    "name": "drv_starts",
+    "pp": 1.2,
+    "value": 180
+   },
+   {
+    "name": "drv_finish_5",
+    "pp": 0.4,
+    "value": 1.0
+   },
+   {
+    "name": "con_mech_10",
+    "pp": 0.3,
+    "value": 0.0
+   }
+  ],
+  "negative": [
+   {
+    "name": "grid_pos",
+    "pp": -15.7,
+    "value": 17
+   },
+   {
+    "name": "quali_gap_pct",
+    "pp": -11.6,
+    "value": 2.656
+   },
+   {
+    "name": "con_podium_5",
+    "pp": -8.4,
+    "value": 0.0
+   }
+  ],
+  "shap_top3": [
+   "grid_pos",
+   "quali_gap_pct",
+   "con_podium_5"
+  ],
+  "lime_top3": [
+   "con_podium_5",
+   "drv_podium_5",
+   "quali_gap_pct"
+  ],
+  "lime": [
+   [
+    "con_podium_5 <= 0.00",
+    -0.0966
+   ],
+   [
+    "drv_podium_5 <= 0.00",
+    -0.0947
+   ],
+   [
+    "1.81 < quali_gap_pct <= 3.00",
+    -0.0933
+   ],
+   [
+    "grid_pos > 16.00",
+    -0.0904
+   ],
+   [
+    "drv_rank_before > 16.00",
+    -0.0551
+   ],
+   [
+    "6.00 < con_rank_before <= 8.00",
+    -0.0315
+   ],
+   [
+    "home_race <= 0.00",
+    0.0273
+   ],
+   [
+    "drv_starts > 148.00",
+    0.0207
+   ]
+  ],
+  "shap_lime_top3_overlap": 2,
+  "shap_lime_sign_agreement": 1.0,
+  "actual": {
+   "race": "Saudi Arabian Grand Prix",
+   "season": 2022,
+   "grid": 17,
+   "finish_position": 12,
+   "position_text": "12",
+   "status": "Finished",
+   "constructor": "Aston Martin"
+  },
+  "kg_facts": {
+   "pre_race_driver_season": {
+    "driver": "Nico Hülkenberg",
+    "earlier_races_this_season": 1,
+    "points_so_far": 0.0,
+    "wins_so_far": 0,
+    "podiums_so_far": 0
+   },
+   "pre_race_constructor_form": {
+    "constructor": "Aston Martin",
+    "last_races_considered": 10,
+    "car_entries": 20,
+    "podiums": 0,
+    "classified_finishes": 18,
+    "mechanical_retirements": 0
+   }
+  },
+  "ctx": {
+   "driver": "Nico Hülkenberg",
+   "race": "2022 Saudi Arabian Grand Prix (round 2, 2022-03-27)",
+   "model_name": "Random Forest (tuned, Milestone 1)",
+   "probability": 0.024849792447116225,
+   "threshold": 0.8,
+   "predicted_class": "not podium",
+   "base_value": 0.5002044508545613,
+   "features": [
+    {
+     "name": "grid_pos",
+     "value": 17.0,
+     "meaning": "starting grid slot, 1 = pole"
+    },
+    {
+     "name": "pitlane_start",
+     "value": 0.0,
+     "meaning": "1 = starts from the pit lane"
+    },
+    {
+     "name": "quali_gap_pct",
+     "value": 2.656,
+     "meaning": "percent slower than the pole lap in qualifying"
+    },
+    {
+     "name": "grid_minus_quali",
+     "value": -1.0,
+     "meaning": "grid slot minus qualifying position (positive = penalty)"
+    },
+    {
+     "name": "drv_podium_5",
+     "value": 0.0,
+     "meaning": "share of the driver's last 5 starts that ended on the podium"
+    },
+    {
+     "name": "drv_finish_5",
+     "value": 1.0,
+     "meaning": "share of the driver's last 5 starts he finished"
+    },
+    {
+     "name": "drv_starts",
+     "value": 180.0,
+     "meaning": "number of earlier career starts (experience)"
+    },
+    {
+     "name": "con_podium_5",
+     "value": 0.0,
+     "meaning": "share of the team's cars on the podium over its last 5 races"
+    },
+    {
+     "name": "con_mech_10",
+     "value": 0.0,
+     "meaning": "share of the team's cars retiring with a mechanical failure over its last 10 races"
+    },
+    {
+     "name": "drv_rank_before",
+     "value": 17.0,
+     "meaning": "driver's championship position after the previous round"
+    },
+    {
+     "name": "con_rank_before",
+     "value": 7.0,
+     "meaning": "team's constructors' championship position after the previous round"
+    },
+    {
+     "name": "home_race",
+     "value": 0.0,
+     "meaning": "1 = the race is in the driver's home country"
+    }
+   ],
+   "positive": [
+    {
+     "name": "drv_starts",
+     "pp": 1.2,
+     "value": 180
+    },
+    {
+     "name": "drv_finish_5",
+     "pp": 0.4,
+     "value": 1.0
+    },
+    {
+     "name": "con_mech_10",
+     "pp": 0.3,
+     "value": 0.0
+    }
+   ],
+   "negative": [
+    {
+     "name": "grid_pos",
+     "pp": -15.7,
+     "value": 17
+    },
+    {
+     "name": "quali_gap_pct",
+     "pp": -11.6,
+     "value": 2.656
+    },
+    {
+     "name": "con_podium_5",
+     "pp": -8.4,
+     "value": 0.0
+    }
+   ],
+   "global_importance": [
+    {
+     "feature": "grid_pos",
+     "mean_abs_shap": 0.141,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "quali_gap_pct",
+     "mean_abs_shap": 0.0832,
+     "direction": "higher value -> lower podium probability"
+    },
+    {
+     "feature": "con_podium_5",
+     "mean_abs_shap": 0.0773,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_podium_5",
+     "mean_abs_shap": 0.0537,
+     "direction": "higher value -> higher podium probability"
+    },
+    {
+     "feature": "drv_rank_before",
+     "mean_abs_shap": 0.0454,
+     "direction": "higher value -> lower podium probability"
+    }
+   ],
+   "kg_facts": {
+    "pre_race_driver_season": {
+     "driver": "Nico Hülkenberg",
+     "earlier_races_this_season": 1,
+     "points_so_far": 0.0,
+     "wins_so_far": 0,
+     "podiums_so_far": 0
+    },
+    "pre_race_constructor_form": {
+     "constructor": "Aston Martin",
+     "last_races_considered": 10,
+     "car_entries": 20,
+     "podiums": 0,
+     "classified_finishes": 18,
+     "mechanical_retirements": 0
+    }
+   }
+  }
+ }
+]

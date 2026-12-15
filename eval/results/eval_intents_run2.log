@@ -1,0 +1,6 @@
+devset   rule       accuracy 1.000 | abstained (unknown) 0.000 | accuracy when answering 1.000
+devset   embedding  accuracy 0.887 | abstained (clarify) 0.075 | accuracy when answering 0.959
+devset   hybrid     accuracy 1.000 | abstained (clarify) 0.000 | accuracy when answering 1.000
+testset  rule       accuracy 0.833 | abstained (unknown) 0.133 | accuracy when answering 0.962
+testset  embedding  accuracy 0.900 | abstained (clarify) 0.033 | accuracy when answering 0.931
+testset  hybrid     accuracy 0.950 | abstained (clarify) 0.017 | accuracy when answering 0.966

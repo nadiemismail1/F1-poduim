@@ -1,0 +1,62 @@
+[
+  {
+    "feature": "grid_pos",
+    "mean_abs_shap": 0.141,
+    "direction": "higher value -> lower podium probability"
+  },
+  {
+    "feature": "quali_gap_pct",
+    "mean_abs_shap": 0.0832,
+    "direction": "higher value -> lower podium probability"
+  },
+  {
+    "feature": "con_podium_5",
+    "mean_abs_shap": 0.0773,
+    "direction": "higher value -> higher podium probability"
+  },
+  {
+    "feature": "drv_podium_5",
+    "mean_abs_shap": 0.0537,
+    "direction": "higher value -> higher podium probability"
+  },
+  {
+    "feature": "drv_rank_before",
+    "mean_abs_shap": 0.0454,
+    "direction": "higher value -> lower podium probability"
+  },
+  {
+    "feature": "con_rank_before",
+    "mean_abs_shap": 0.0314,
+    "direction": "higher value -> lower podium probability"
+  },
+  {
+    "feature": "drv_starts",
+    "mean_abs_shap": 0.0128,
+    "direction": "higher value -> higher podium probability"
+  },
+  {
+    "feature": "drv_finish_5",
+    "mean_abs_shap": 0.0035,
+    "direction": "higher value -> higher podium probability"
+  },
+  {
+    "feature": "con_mech_10",
+    "mean_abs_shap": 0.0032,
+    "direction": "higher value -> lower podium probability"
+  },
+  {
+    "feature": "grid_minus_quali",
+    "mean_abs_shap": 0.0016,
+    "direction": "higher value -> lower podium probability"
+  },
+  {
+    "feature": "home_race",
+    "mean_abs_shap": 0.0002,
+    "direction": "higher value -> lower podium probability"
+  },
+  {
+    "feature": "pitlane_start",
+    "mean_abs_shap": 0.0,
+    "direction": "higher value -> lower podium probability"
+  }
+]

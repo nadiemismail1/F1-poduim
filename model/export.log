@@ -1,0 +1,10 @@
+/opt/venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:2999: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/opt/venv/lib/python3.10/site-packages/numpy/lib/_function_base_impl.py:3000: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+rows train/val/test: 6783/775/1352  (MS1: 6783/775/1352)
+best params (10, 20) (MS1: (10, 20)) | val PR-AUC 0.719 (MS1 0.719) | test PR-AUC 0.684 (MS1 0.684) | threshold 0.80 (MS1 0.80)
+Norris Miami 2024 probability 0.723 (MS1 0.723)
+gap cap 12.463
+global SHAP: [('grid_pos', 0.141), ('quali_gap_pct', 0.0832), ('con_podium_5', 0.0773), ('drv_podium_5', 0.0537), ('drv_rank_before', 0.0454), ('con_rank_before', 0.0314), ('drv_starts', 0.0128), ('drv_finish_5', 0.0035), ('con_mech_10', 0.0032), ('grid_minus_quali', 0.0016), ('home_race', 0.0002), ('pitlane_start', 0.0)]
+saved podium_model.joblib, feature_table.csv.gz, global_shap.json

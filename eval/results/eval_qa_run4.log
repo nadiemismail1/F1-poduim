@@ -1,0 +1,77 @@
+pipeline stages: Counter({'ok': 49, 'entity': 1})
+704 jobs
+  20/704 calls done
+  40/704 calls done
+  60/704 calls done
+  80/704 calls done
+  100/704 calls done
+  120/704 calls done
+  140/704 calls done
+  160/704 calls done
+  180/704 calls done
+  200/704 calls done
+  220/704 calls done
+  240/704 calls done
+  260/704 calls done
+  280/704 calls done
+  300/704 calls done
+  320/704 calls done
+  340/704 calls done
+  360/704 calls done
+  380/704 calls done
+  400/704 calls done
+  420/704 calls done
+  440/704 calls done
+  460/704 calls done
+  480/704 calls done
+  500/704 calls done
+  520/704 calls done
+  540/704 calls done
+  560/704 calls done
+  580/704 calls done
+  600/704 calls done
+  620/704 calls done
+  640/704 calls done
+  660/704 calls done
+  680/704 calls done
+  700/704 calls done
+  704/704 calls done
+{
+ "n_items": 50,
+ "n_sessions": 40,
+ "by_expected_kind": {
+  "answer": 37,
+  "refusal": 6,
+  "clarify": 3,
+  "empty": 4
+ },
+ "kind_accuracy": 98.0,
+ "intent_accuracy": 100.0,
+ "entity_accuracy_on_retrieval_items": 97.6,
+ "template_accuracy_on_retrieval_items": 97.6,
+ "retrieval_accuracy_on_retrieval_items": 97.6,
+ "oos_refused": "6/6",
+ "clarifications_asked": "3/3",
+ "empty_detected": "4/4",
+ "first_failing_stage_counts": {
+  "ok": 49,
+  "entity": 1
+ }
+}
+                     model  shot  correctness_end_to_end  faithfulness  refusal_ok_rate  latency_mean_s  mean_input_tokens  mean_output_tokens  api_errors
+0   gemini-3-flash-preview   few                    52.8         100.0              NaN            1.09             1091.5                76.7          25
+1   gemini-3-flash-preview  zero                    55.6         100.0              NaN            1.08              522.1                75.7          23
+2    gemini-3.1-flash-lite   few                    97.2         100.0            100.0            3.17             1097.4                59.1           0
+3    gemini-3.1-flash-lite  zero                    94.4         100.0            100.0            3.47              518.4                51.4           0
+4    gemini-3.5-flash-lite   few                   100.0         100.0            100.0            1.20             1097.4                70.9           0
+5    gemini-3.5-flash-lite  zero                    94.4         100.0            100.0            1.48              518.4                66.7           0
+6       gemma-4-26b-a4b-it   few                    97.2         100.0            100.0            1.81             1097.4                55.5           0
+7       gemma-4-26b-a4b-it  zero                   100.0         100.0            100.0            1.65              518.4                50.0           0
+8           gemma-4-31b-it   few                    91.7         100.0            100.0           41.84             1098.9                55.4           1
+9           gemma-4-31b-it  zero                   100.0         100.0            100.0           40.84              518.4                46.4           0
+10     openai/gpt-oss-120b   few                    88.9         100.0            100.0            0.86             1080.3               102.4           0
+11     openai/gpt-oss-120b  zero                    97.2         100.0            100.0            0.86              547.3               107.5           0
+12      openai/gpt-oss-20b   few                    97.2         100.0            100.0            0.78             1080.3                92.0           0
+13      openai/gpt-oss-20b  zero                    97.2          97.2            100.0            0.66              547.3                90.1           0
+14        qwen/qwen3.8-27b   few                    97.2         100.0            100.0            0.83             1106.8                55.1           0
+15        qwen/qwen3.8-27b  zero                    97.2         100.0            100.0            0.77              526.8                47.6           0

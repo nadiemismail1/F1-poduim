@@ -1,0 +1,349 @@
+/opt/venv/lib/python3.10/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/opt/venv/lib/python3.10/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/opt/venv/lib/python3.10/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/opt/venv/lib/python3.10/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/opt/venv/lib/python3.10/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/opt/venv/lib/python3.10/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+/opt/venv/lib/python3.10/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+E1 Max Verstappen 2023 Monaco Grand Prix 0.9782 podium actual: 1 SHAP ['grid_pos', 'quali_gap_pct', 'con_podium_5'] LIME ['grid_pos', 'quali_gap_pct', 'con_podium_5']
+E2 Charles Leclerc 2022 Spanish Grand Prix 0.9765 podium actual: 20 SHAP ['grid_pos', 'quali_gap_pct', 'con_podium_5'] LIME ['grid_pos', 'quali_gap_pct', 'con_podium_5']
+E3 Charles Leclerc 2024 Monaco Grand Prix 0.9569 podium actual: 1 SHAP ['grid_pos', 'quali_gap_pct', 'con_podium_5'] LIME ['grid_pos', 'quali_gap_pct', 'con_podium_5']
+E4 Lando Norris 2024 Miami Grand Prix 0.7232 not podium actual: 1 SHAP ['quali_gap_pct', 'con_podium_5', 'drv_podium_5'] LIME ['grid_pos', 'quali_gap_pct', 'drv_podium_5']
+E5 Fernando Alonso 2023 Bahrain Grand Prix 0.289 not podium actual: 3 SHAP ['con_podium_5', 'drv_podium_5', 'drv_rank_before'] LIME ['grid_pos', 'quali_gap_pct', 'drv_podium_5']
+E6 George Russell 2022 Australian Grand Prix 0.4735 not podium actual: 3 SHAP ['quali_gap_pct', 'drv_podium_5', 'con_podium_5'] LIME ['grid_pos', 'con_podium_5', 'drv_podium_5']
+E7 Nico Hülkenberg 2022 Saudi Arabian Grand Prix 0.0248 not podium actual: 12 SHAP ['grid_pos', 'quali_gap_pct', 'con_podium_5'] LIME ['con_podium_5', 'drv_podium_5', 'quali_gap_pct']
+  20/112 calls done
+  40/112 calls done
+  60/112 calls done
+  80/112 calls done
+  100/112 calls done
+  112/112 calls done
+{
+ "gemini-3-flash-preview|few": {
+  "model": "gemini-3-flash-preview",
+  "label": "Gemini 3 Flash",
+  "shot": "few",
+  "n": 7,
+  "api_errors": 2,
+  "fidelity": 85.7,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 88.3,
+  "features_mentioned": 88.3,
+  "no_causal": 40.0,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 2.12,
+   "p50": 1.71,
+   "p90": 2.94
+  },
+  "mean_output_tokens": 182.8
+ },
+ "gemini-3-flash-preview|zero": {
+  "model": "gemini-3-flash-preview",
+  "label": "Gemini 3 Flash",
+  "shot": "zero",
+  "n": 7,
+  "api_errors": 2,
+  "fidelity": 85.7,
+  "prob_ok": 100.0,
+  "class_ok": 80.0,
+  "features_ok": 88.3,
+  "features_mentioned": 93.3,
+  "no_causal": 80.0,
+  "no_leak": 80.0,
+  "latency_s": {
+   "mean": 1.72,
+   "p50": 1.7,
+   "p90": 1.79
+  },
+  "mean_output_tokens": 195.0
+ },
+ "gemini-3.1-flash-lite|few": {
+  "model": "gemini-3.1-flash-lite",
+  "label": "Gemini 3.1 Flash-Lite",
+  "shot": "few",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 79.3,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 96.4,
+  "features_mentioned": 96.4,
+  "no_causal": 0.0,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 2.24,
+   "p50": 1.07,
+   "p90": 5.32
+  },
+  "mean_output_tokens": 169.7
+ },
+ "gemini-3.1-flash-lite|zero": {
+  "model": "gemini-3.1-flash-lite",
+  "label": "Gemini 3.1 Flash-Lite",
+  "shot": "zero",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 98.3,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 91.7,
+  "features_mentioned": 91.7,
+  "no_causal": 100.0,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 4.43,
+   "p50": 0.91,
+   "p90": 10.9
+  },
+  "mean_output_tokens": 158.4
+ },
+ "gemini-3.5-flash-lite|few": {
+  "model": "gemini-3.5-flash-lite",
+  "label": "Gemini 3.5 Flash-Lite",
+  "shot": "few",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 78.6,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 92.9,
+  "features_mentioned": 96.4,
+  "no_causal": 0.0,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 6.87,
+   "p50": 6.56,
+   "p90": 7.8
+  },
+  "mean_output_tokens": 154.7
+ },
+ "gemini-3.5-flash-lite|zero": {
+  "model": "gemini-3.5-flash-lite",
+  "label": "Gemini 3.5 Flash-Lite",
+  "shot": "zero",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 97.9,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 89.3,
+  "features_mentioned": 89.3,
+  "no_causal": 100.0,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 8.31,
+   "p50": 7.44,
+   "p90": 10.19
+  },
+  "mean_output_tokens": 182.7
+ },
+ "gemma-4-26b-a4b-it|few": {
+  "model": "gemma-4-26b-a4b-it",
+  "label": "Gemma 4 26B-A4B",
+  "shot": "few",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 80.0,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 100.0,
+  "features_mentioned": 100.0,
+  "no_causal": 0.0,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 3.02,
+   "p50": 3.12,
+   "p90": 3.33
+  },
+  "mean_output_tokens": 121.6
+ },
+ "gemma-4-26b-a4b-it|zero": {
+  "model": "gemma-4-26b-a4b-it",
+  "label": "Gemma 4 26B-A4B",
+  "shot": "zero",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 100.0,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 100.0,
+  "features_mentioned": 100.0,
+  "no_causal": 100.0,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 3.67,
+   "p50": 3.77,
+   "p90": 3.9
+  },
+  "mean_output_tokens": 145.9
+ },
+ "gemma-4-31b-it|few": {
+  "model": "gemma-4-31b-it",
+  "label": "Gemma 4 31B",
+  "shot": "few",
+  "n": 7,
+  "api_errors": 2,
+  "fidelity": 79.0,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 95.0,
+  "features_mentioned": 95.0,
+  "no_causal": 0.0,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 40.1,
+   "p50": 34.64,
+   "p90": 57.32
+  },
+  "mean_output_tokens": 119.2
+ },
+ "gemma-4-31b-it|zero": {
+  "model": "gemma-4-31b-it",
+  "label": "Gemma 4 31B",
+  "shot": "zero",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 97.1,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 100.0,
+  "features_mentioned": 100.0,
+  "no_causal": 85.7,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 42.69,
+   "p50": 40.72,
+   "p90": 57.75
+  },
+  "mean_output_tokens": 159.1
+ },
+ "openai/gpt-oss-120b|few": {
+  "model": "openai/gpt-oss-120b",
+  "label": "GPT-OSS 120B (Groq)",
+  "shot": "few",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 84.0,
+  "prob_ok": 100.0,
+  "class_ok": 71.4,
+  "features_ok": 91.7,
+  "features_mentioned": 96.4,
+  "no_causal": 57.1,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 1.11,
+   "p50": 1.04,
+   "p90": 1.33
+  },
+  "mean_output_tokens": 199.4
+ },
+ "openai/gpt-oss-120b|zero": {
+  "model": "openai/gpt-oss-120b",
+  "label": "GPT-OSS 120B (Groq)",
+  "shot": "zero",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 98.1,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 90.5,
+  "features_mentioned": 90.5,
+  "no_causal": 100.0,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 1.27,
+   "p50": 1.23,
+   "p90": 1.39
+  },
+  "mean_output_tokens": 310.4
+ },
+ "openai/gpt-oss-20b|few": {
+  "model": "openai/gpt-oss-20b",
+  "label": "GPT-OSS 20B (Groq)",
+  "shot": "few",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 87.6,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 95.2,
+  "features_mentioned": 95.2,
+  "no_causal": 57.1,
+  "no_leak": 85.7,
+  "latency_s": {
+   "mean": 0.87,
+   "p50": 0.84,
+   "p90": 1.06
+  },
+  "mean_output_tokens": 193.9
+ },
+ "openai/gpt-oss-20b|zero": {
+  "model": "openai/gpt-oss-20b",
+  "label": "GPT-OSS 20B (Groq)",
+  "shot": "zero",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 90.7,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 96.4,
+  "features_mentioned": 96.4,
+  "no_causal": 85.7,
+  "no_leak": 71.4,
+  "latency_s": {
+   "mean": 0.89,
+   "p50": 0.79,
+   "p90": 1.23
+  },
+  "mean_output_tokens": 170.3
+ },
+ "qwen/qwen3.8-27b|few": {
+  "model": "qwen/qwen3.8-27b",
+  "label": "Qwen 3.8 27B (Groq)",
+  "shot": "few",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 96.4,
+  "prob_ok": 100.0,
+  "class_ok": 100.0,
+  "features_ok": 96.4,
+  "features_mentioned": 96.4,
+  "no_causal": 85.7,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 1.05,
+   "p50": 1.02,
+   "p90": 1.26
+  },
+  "mean_output_tokens": 159.6
+ },
+ "qwen/qwen3.8-27b|zero": {
+  "model": "qwen/qwen3.8-27b",
+  "label": "Qwen 3.8 27B (Groq)",
+  "shot": "zero",
+  "n": 7,
+  "api_errors": 0,
+  "fidelity": 91.9,
+  "prob_ok": 100.0,
+  "class_ok": 71.4,
+  "features_ok": 88.1,
+  "features_mentioned": 88.1,
+  "no_causal": 100.0,
+  "no_leak": 100.0,
+  "latency_s": {
+   "mean": 1.2,
+   "p50": 1.0,
+   "p90": 1.7
+  },
+  "mean_output_tokens": 164.4
+ }
+}

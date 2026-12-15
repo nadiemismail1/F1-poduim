@@ -1,0 +1,11 @@
+,driver_performance,constructor_performance,head_to_head,race_facts,qualifying_grid,pit_stops,season_history,driver_profile,podium_prediction,out_of_scope,clarify
+driver_performance,6,0,0,0,0,0,0,0,0,0,0
+constructor_performance,0,6,0,0,0,0,0,0,0,0,0
+head_to_head,0,0,6,0,0,0,0,0,0,0,0
+race_facts,0,0,0,6,0,0,0,0,0,0,0
+qualifying_grid,0,0,0,0,6,0,0,0,0,0,0
+pit_stops,0,0,0,0,0,5,0,0,0,1,0
+season_history,0,0,0,0,0,0,6,0,0,0,0
+driver_profile,0,0,0,1,0,0,0,5,0,0,0
+podium_prediction,0,0,0,0,0,0,0,0,6,0,0
+out_of_scope,0,1,0,0,0,0,0,0,0,4,1

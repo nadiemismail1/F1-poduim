@@ -1,0 +1,86 @@
+{
+ "counts": [
+  {
+   "stage": "api_error",
+   "model": "gemini-3-flash-preview",
+   "count": 16
+  },
+  {
+   "stage": "generation",
+   "model": "gemini-3.1-flash-lite",
+   "count": 1
+  },
+  {
+   "stage": "generation",
+   "model": "gemma-4-26b-a4b-it",
+   "count": 1
+  },
+  {
+   "stage": "generation",
+   "model": "gemma-4-31b-it",
+   "count": 2
+  },
+  {
+   "stage": "generation",
+   "model": "openai/gpt-oss-120b",
+   "count": 5
+  },
+  {
+   "stage": "generation",
+   "model": "openai/gpt-oss-20b",
+   "count": 1
+  },
+  {
+   "stage": "generation",
+   "model": "qwen/qwen3.8-27b",
+   "count": 1
+  }
+ ],
+ "pipeline_first_failing_stage": {
+  "ok": 50
+ },
+ "examples": [
+  {
+   "stage": "generation",
+   "id": "Q02",
+   "question": "What about Max Verstappen?",
+   "model": "gemma-4-31b-it",
+   "detail": "missing: 0 | unsupported:  | answer: Max Verstappen has 1 podium and 40.0 points from 5 starts at the Silverstone Circuit between 2015 and 2019, with a best finish of 2 and an average finish position of 8.4. These figures count race starts only and exclude sprint points."
+  },
+  {
+   "stage": "generation",
+   "id": "Q02",
+   "question": "What about Max Verstappen?",
+   "model": "qwen/qwen3.8-27b",
+   "detail": "missing: 0 | unsupported:  | answer: Max Verstappen has 1 podium from 5 starts at Silverstone through 2019, scoring 40.0 race points with an average finish of 8.4. These figures count race starts only and exclude sprint points."
+  },
+  {
+   "stage": "api_error",
+   "id": "Q13",
+   "question": "Hamilton vs Rosberg head to head",
+   "model": "gemini-3-flash-preview",
+   "detail": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on"
+  },
+  {
+   "stage": "generation",
+   "id": "Q13",
+   "question": "Hamilton vs Rosberg head to head",
+   "model": "openai/gpt-oss-120b",
+   "detail": "missing:  | unsupported: number 334; number 195 | answer: Lewis Hamilton finished ahead of Nico Rosberg in 45 of their 78 Mercedes‑teammate races (2013‑2016), while Rosberg was ahead in 33 races. Over those shared events Hamilton scored 1 334.0 points and Rosberg 1 195.0 points. (Figures cover only races where both drivers raced for the same constructor.)"
+  },
+  {
+   "stage": "api_error",
+   "id": "Q26",
+   "question": "Which driver gained the most places from the grid at the 2023 Miami Grand Prix?",
+   "model": "gemini-3-flash-preview",
+   "detail": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on"
+  },
+  {
+   "stage": "api_error",
+   "id": "Q27",
+   "question": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+   "model": "gemini-3-flash-preview",
+   "detail": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on"
+  }
+ ]
+}

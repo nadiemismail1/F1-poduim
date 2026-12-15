@@ -1,0 +1,61 @@
+id,question,intent
+1,What did Lando Norris score in points during 2024?,driver_performance
+2,Tell me how many races Hulkenberg has finished on the podium,driver_performance
+3,Count the wins Max Verstappen collected at Zandvoort,driver_performance
+4,Where did Russell typically finish in 2022?,driver_performance
+5,Has Stroll ever won a race?,driver_performance
+6,What was Kimi's best result at Spa before 2010?,driver_performance
+7,How did Ferrari do in terms of points in 2018?,constructor_performance
+8,How often did Williams cars fail to finish between 2018 and 2020?,constructor_performance
+9,Number of Mercedes victories in 2016,constructor_performance
+10,What percentage of Alfa Romeo starts ended classified in 2019?,constructor_performance
+11,Give me Red Bull's podium count for 2021,constructor_performance
+12,What made Haas cars retire in 2019?,constructor_performance
+13,Vettel or Leclerc - who led the intra-team battle in 2019?,head_to_head
+14,Head to head between Massa and Raikkonen at Ferrari,head_to_head
+15,Who had more finishes ahead: Perez or Ocon in their Force India years?,head_to_head
+16,Contrast Hamilton's record with Alonso's at McLaren in 2007,head_to_head
+17,How often did Bottas finish ahead of Hamilton?,head_to_head
+18,Ricciardo vs Verstappen as Red Bull team-mates,head_to_head
+19,Which driver triumphed at the 2020 Styrian Grand Prix?,race_facts
+20,Who completed the top three at the 2017 Azerbaijan Grand Prix?,race_facts
+21,Which nation is Losail in?,race_facts
+22,Name the driver with the most victories at Hockenheim,race_facts
+23,How many Grands Prix took place at the Nurburgring?,race_facts
+24,Who won in Montreal in 2011?,race_facts
+25,Which driver started from pole at the 2018 Mexican Grand Prix?,qualifying_grid
+26,How many times did Verstappen qualify first in 2022?,qualifying_grid
+27,Biggest climber from his grid slot at the 2023 Miami Grand Prix,qualifying_grid
+28,Did Tsunoda make Q3 often in 2023?,qualifying_grid
+29,Which driver collected the most pole positions in 2010?,qualifying_grid
+30,What was Sainz's mean qualifying result in 2021?,qualifying_grid
+31,Which driver had the slowest stops at the 2021 Monaco Grand Prix?,pit_stops
+32,Shortest pit stop of the 2019 German Grand Prix,pit_stops
+33,How many stops did Leclerc make on average per race in 2022?,pit_stops
+34,Rank the teams by pit stop speed in 2024,pit_stops
+35,How many tyre stops were made in total at the 2020 Italian Grand Prix?,pit_stops
+36,Average pit stop count at the 2015 Chinese Grand Prix,pit_stops
+37,Who was crowned with the most points in 2005?,season_history
+38,Which constructors finished top of the standings in 2017?,season_history
+39,Who changed team between the 2023 and 2024 seasons?,season_history
+40,How many Grands Prix made up the 1950 season?,season_history
+41,Which drivers swapped constructors from 2012 to 2013?,season_history
+42,How big was the driver field in 2019?,season_history
+43,How old is Fernando Alonso?,driver_profile
+44,Which country does Nico Hulkenberg represent?,driver_profile
+45,List every team Kimi Raikkonen drove for,driver_profile
+46,Who drove alongside Max Verstappen in 2021?,driver_profile
+47,What is George Russell's racing number?,driver_profile
+48,Give me a profile of Alain Prost,driver_profile
+49,Does Norris have a podium chance at the 2024 Las Vegas Grand Prix?,podium_prediction
+50,Run a prediction for Gasly at the 2023 Dutch Grand Prix,podium_prediction
+51,Starting from P2 at Silverstone 2024 could Russell take a top-three finish?,podium_prediction
+52,Will Bottas end up on the podium at the 2021 Russian Grand Prix if he qualifies 16th?,podium_prediction
+53,Probability of a podium for Leclerc at the 2024 Monaco Grand Prix,podium_prediction
+54,How likely is it that Sainz finishes top 3 at the 2024 Mexico City Grand Prix?,podium_prediction
+55,What was the track temperature at Bahrain in 2023?,out_of_scope
+56,Which teams use Honda engines today?,out_of_scope
+57,Who won the 2023 Qatar sprint?,out_of_scope
+58,What's the population of Japan?,out_of_scope
+59,How much did Aston Martin spend in 2023?,out_of_scope
+60,Why was Hamilton penalised in Brazil 2021?,out_of_scope
